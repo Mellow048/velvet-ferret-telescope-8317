@@ -1,0 +1,1980 @@
+{
+  "version": 2,
+  "title": "Dan Stockwell \u2014 Twice a Hero (Zelva 1:1)",
+  "fps": 24,
+  "duration": 40.0,
+  "aspect": "9:16",
+  "allowRepeatedWords": [
+    "gunman",
+    "kids",
+    "principal",
+    "him",
+    "he",
+    "the",
+    "a",
+    "to",
+    "in",
+    "for",
+    "and",
+    "man",
+    "go"
+  ],
+  "idea": {
+    "premise": "Principal Dan Stockwell walks unarmed into a classroom gunman standoff to free 15 students, talks him down for 40 minutes until police disarm him, flashes back 28 years to his college ocean rescue, and earns his second Carnegie Hero medal.",
+    "world": "A blue locker school hallway opening into a golden-hour sunlit classroom with autumn-tree windows, fading to a 1970s retro-TV rocky coastline flashback and returning in full color to a grand auditorium medal ceremony.",
+    "signature": "1:1 Zelva Dan Stockwell multi-set recreation using 13 distinct character templates, multi-action choreography, panoramic sunset windows, retro-TV ocean rescue flashback, and dual-medal auditorium reveal"
+  },
+  "sets": {
+    "school_hall": {
+      "label": "School Locker Hallway",
+      "room": {
+        "size": [
+          13,
+          9.5,
+          28
+        ],
+        "wall": "#3c5e8a",
+        "floor": "#415266",
+        "ceiling": "#2d3f54",
+        "trim": "#26364a",
+        "arch": "industrial",
+        "floorPattern": "checker",
+        "sunbeam": false
+      },
+      "extras": [
+        {
+          "archetype": "bystander_sweater",
+          "x": -3.2,
+          "z": 5.5,
+          "action": "run",
+          "expr": "shock",
+          "forward": [
+            0.1,
+            0,
+            0.99
+          ]
+        },
+        {
+          "archetype": "bystander_cap",
+          "x": 3.2,
+          "z": -3.5,
+          "action": "run",
+          "expr": "shock",
+          "forward": [
+            -0.1,
+            0,
+            0.99
+          ]
+        }
+      ],
+      "props": [
+        {
+          "type": "locker",
+          "at": [
+            -5.6,
+            0,
+            6.0
+          ],
+          "rot": 90
+        },
+        {
+          "type": "locker",
+          "at": [
+            -5.6,
+            0,
+            -4.0
+          ],
+          "rot": 90
+        },
+        {
+          "type": "locker",
+          "at": [
+            5.6,
+            0,
+            6.0
+          ],
+          "rot": -90
+        },
+        {
+          "type": "locker",
+          "at": [
+            5.6,
+            0,
+            -4.0
+          ],
+          "rot": -90
+        },
+        {
+          "type": "clock",
+          "at": [
+            0.0,
+            0,
+            13.6
+          ],
+          "rot": 180
+        }
+      ]
+    },
+    "classroom": {
+      "label": "Sunlit Classroom",
+      "room": {
+        "size": [
+          22,
+          10.5,
+          20
+        ],
+        "wall": "#6b84a8",
+        "floor": "#c7a37e",
+        "ceiling": "#4f627a",
+        "trim": "#5a4938",
+        "arch": "studio",
+        "floorPattern": "planks",
+        "windows": "left",
+        "windowSky": "#f2b880",
+        "windowTrees": "#d97a38",
+        "sunbeam": true
+      },
+      "door": {
+        "width": 3.6,
+        "leafColor": "#8b6948"
+      },
+      "extras": [
+        {
+          "archetype": "kid_striped",
+          "x": -4.2,
+          "z": -3.6,
+          "action": "kneel_hostage",
+          "expr": "shock",
+          "forward": [
+            0.3,
+            0,
+            0.95
+          ]
+        },
+        {
+          "archetype": "kid_redhead",
+          "x": -2.4,
+          "z": -4.6,
+          "action": "kneel_hostage",
+          "expr": "shock",
+          "forward": [
+            0.2,
+            0,
+            0.98
+          ]
+        }
+      ],
+      "props": [
+        {
+          "type": "board",
+          "at": [
+            0.0,
+            0,
+            -9.6
+          ]
+        },
+        {
+          "type": "clock",
+          "at": [
+            0.0,
+            0,
+            -9.55
+          ],
+          "id": "class_clock"
+        },
+        {
+          "type": "desk",
+          "at": [
+            -6.2,
+            0,
+            2.2
+          ]
+        },
+        {
+          "type": "desk",
+          "at": [
+            6.4,
+            0,
+            2.2
+          ]
+        },
+        {
+          "type": "chair",
+          "at": [
+            5.4,
+            0,
+            -3.4
+          ],
+          "rot": -30
+        },
+        {
+          "type": "cabinet",
+          "at": [
+            9.4,
+            0,
+            -4.2
+          ],
+          "rot": -90
+        }
+      ]
+    },
+    "beach_1970s": {
+      "label": "1970s Rocky Coastline",
+      "room": {
+        "size": [
+          34,
+          12.0,
+          34
+        ],
+        "exterior": true,
+        "floor": "#8d8a84",
+        "ground": "#3c688a",
+        "horizon": "coast"
+      },
+      "door": false,
+      "fx": "ocean_waves",
+      "extras": [
+        {
+          "archetype": "beach_friend",
+          "x": -5.6,
+          "z": -9.8,
+          "action": "gasp_recoil",
+          "expr": "shock",
+          "forward": [
+            0.35,
+            0,
+            0.94
+          ]
+        }
+      ],
+      "props": [
+        {
+          "type": "rock",
+          "at": [
+            -6.8,
+            0,
+            -11.4
+          ]
+        },
+        {
+          "type": "rock",
+          "at": [
+            6.4,
+            0,
+            -10.8
+          ]
+        },
+        {
+          "type": "buoy",
+          "at": [
+            4.8,
+            0,
+            -14.2
+          ]
+        }
+      ]
+    },
+    "auditorium": {
+      "label": "Carnegie Hero Ceremony",
+      "room": {
+        "size": [
+          22,
+          12.5,
+          22
+        ],
+        "wall": "#314266",
+        "floor": "#947454",
+        "ceiling": "#222e48",
+        "trim": "#6c5640",
+        "arch": "gallery",
+        "floorPattern": "planks",
+        "sunbeam": true
+      },
+      "door": false,
+      "extras": [
+        {
+          "archetype": "parent_tall",
+          "x": -5.4,
+          "z": -5.4,
+          "action": "cheer",
+          "expr": "happy",
+          "forward": [
+            0.25,
+            0,
+            0.97
+          ]
+        },
+        {
+          "archetype": "parent_curly",
+          "x": 5.6,
+          "z": -5.2,
+          "action": "cheer",
+          "expr": "happy",
+          "forward": [
+            -0.25,
+            0,
+            0.97
+          ]
+        },
+        {
+          "archetype": "officer_young",
+          "x": -6.4,
+          "z": -1.6,
+          "action": "cheer",
+          "expr": "excited",
+          "forward": [
+            0.4,
+            0,
+            0.92
+          ]
+        }
+      ],
+      "props": [
+        {
+          "type": "podium",
+          "at": [
+            -4.4,
+            0,
+            -6.4
+          ],
+          "id": "stage_podium"
+        },
+        {
+          "type": "spotlight",
+          "at": [
+            -5.8,
+            0,
+            -8.2
+          ],
+          "rot": 35
+        },
+        {
+          "type": "speaker",
+          "at": [
+            6.8,
+            0,
+            -7.4
+          ],
+          "rot": -25
+        },
+        {
+          "type": "flag",
+          "at": [
+            -7.8,
+            0,
+            -8.8
+          ]
+        }
+      ]
+    }
+  },
+  "cast": {
+    "dan": {
+      "archetype": "principal",
+      "build": "broad_hero",
+      "start": {
+        "set": "school_hall",
+        "x": 0.0,
+        "z": 8.0
+      },
+      "forward": [
+        0.0,
+        0,
+        -1.0
+      ],
+      "visibility": [
+        {
+          "from": 0.0,
+          "to": 25.0
+        }
+      ]
+    },
+    "gunman": {
+      "archetype": "gunman_plaid",
+      "start": {
+        "set": "classroom",
+        "x": -2.4,
+        "z": -1.4
+      },
+      "forward": [
+        0.85,
+        0,
+        0.52
+      ],
+      "visibility": [
+        {
+          "from": 4.2,
+          "to": 25.0
+        }
+      ]
+    },
+    "kid_a": {
+      "archetype": "kid_pigtails",
+      "start": {
+        "set": "classroom",
+        "x": 0.2,
+        "z": -3.2
+      },
+      "forward": [
+        -0.25,
+        0,
+        0.97
+      ],
+      "visibility": [
+        {
+          "from": 4.2,
+          "to": 19.2
+        }
+      ]
+    },
+    "kid_b": {
+      "archetype": "kid_spiky",
+      "start": {
+        "set": "classroom",
+        "x": 2.0,
+        "z": -3.6
+      },
+      "forward": [
+        -0.3,
+        0,
+        0.95
+      ],
+      "visibility": [
+        {
+          "from": 4.2,
+          "to": 19.2
+        }
+      ]
+    },
+    "chief": {
+      "archetype": "police_chief",
+      "build": "stocky",
+      "start": {
+        "set": "classroom",
+        "x": -3.8,
+        "z": -3.4
+      },
+      "forward": [
+        0.35,
+        0,
+        0.94
+      ],
+      "visibility": [
+        {
+          "from": 22.0,
+          "to": 25.0
+        }
+      ]
+    },
+    "young_dan": {
+      "archetype": "young_dan",
+      "build": "broad_hero",
+      "start": {
+        "set": "beach_1970s",
+        "x": 0.2,
+        "z": -8.2
+      },
+      "forward": [
+        -0.2,
+        0,
+        0.98
+      ],
+      "visibility": [
+        {
+          "from": 24.8,
+          "to": 32.8
+        }
+      ]
+    },
+    "gf": {
+      "archetype": "beach_girlfriend",
+      "start": {
+        "set": "beach_1970s",
+        "x": -2.4,
+        "z": -7.8
+      },
+      "forward": [
+        0.45,
+        0,
+        0.89
+      ],
+      "visibility": [
+        {
+          "from": 24.8,
+          "to": 32.8
+        }
+      ]
+    },
+    "swimmer": {
+      "archetype": "drowning_man",
+      "start": {
+        "set": "beach_1970s",
+        "x": 3.0,
+        "z": -10.4
+      },
+      "forward": [
+        -0.3,
+        0,
+        0.95
+      ],
+      "visibility": [
+        {
+          "from": 24.8,
+          "to": 32.8
+        }
+      ]
+    },
+    "dan_medals": {
+      "archetype": "dan_medals",
+      "build": "broad_hero",
+      "start": {
+        "set": "auditorium",
+        "x": 0.0,
+        "z": -5.4
+      },
+      "forward": [
+        0.0,
+        0,
+        1.0
+      ],
+      "visibility": [
+        {
+          "from": 32.2,
+          "to": 40.0
+        }
+      ]
+    },
+    "mayor": {
+      "archetype": "mayor_presenter",
+      "start": {
+        "set": "auditorium",
+        "x": 2.6,
+        "z": -5.6
+      },
+      "forward": [
+        -0.45,
+        0,
+        0.89
+      ],
+      "visibility": [
+        {
+          "from": 32.2,
+          "to": 40.0
+        }
+      ]
+    }
+  },
+  "beats": [
+    {
+      "start": 0.0,
+      "end": 4.5,
+      "set": "school_hall",
+      "label": "Walking Into Danger",
+      "mood": "fear",
+      "words": [
+        "HE",
+        "WALKS",
+        "STRAIGHT",
+        "TOWARD",
+        "A",
+        "GUNMAN",
+        "WHILE",
+        "EVERYONE",
+        "RUNS",
+        "AWAY"
+      ],
+      "wordTimings": [
+        {
+          "word": "HE",
+          "start": 0.08,
+          "end": 0.328
+        },
+        {
+          "word": "WALKS",
+          "start": 0.328,
+          "end": 0.762
+        },
+        {
+          "word": "STRAIGHT",
+          "start": 0.762,
+          "end": 1.382
+        },
+        {
+          "word": "TOWARD",
+          "start": 1.382,
+          "end": 1.878
+        },
+        {
+          "word": "A",
+          "start": 1.878,
+          "end": 2.126
+        },
+        {
+          "word": "GUNMAN",
+          "start": 2.126,
+          "end": 2.622
+        },
+        {
+          "word": "WHILE",
+          "start": 2.622,
+          "end": 3.056
+        },
+        {
+          "word": "EVERYONE",
+          "start": 3.056,
+          "end": 3.676
+        },
+        {
+          "word": "RUNS",
+          "start": 3.676,
+          "end": 4.048
+        },
+        {
+          "word": "AWAY",
+          "start": 4.048,
+          "end": 4.42
+        }
+      ],
+      "camera": [
+        {
+          "move": "push",
+          "subject": "dan",
+          "azimuth": 14,
+          "azimuthTo": -8,
+          "elevation": 4,
+          "elevationTo": 2,
+          "size": "wide",
+          "sizeTo": "full",
+          "fov": 54,
+          "fovTo": 48,
+          "headroom": 0.24,
+          "dur": 1.5,
+          "blend": 0.45
+        },
+        {
+          "move": "track",
+          "subject": "dan",
+          "azimuth": -8,
+          "azimuthTo": 16,
+          "elevation": 2,
+          "elevationTo": 3,
+          "size": "full",
+          "sizeTo": "full",
+          "fov": 48,
+          "fovTo": 50,
+          "headroom": 0.24,
+          "dur": 1.5,
+          "blend": 0.55
+        },
+        {
+          "move": "orbit",
+          "subject": "dan",
+          "azimuth": 16,
+          "azimuthTo": 18,
+          "elevation": 3,
+          "elevationTo": 4,
+          "size": "full",
+          "sizeTo": "wide",
+          "fov": 50,
+          "fovTo": 54,
+          "headroom": 0.26,
+          "dur": 1.5,
+          "blend": 0.55
+        }
+      ],
+      "actors": [
+        {
+          "id": "dan",
+          "action": "walk",
+          "to": {
+            "set": "school_hall",
+            "x": 0.0,
+            "z": -8.2
+          },
+          "arriveAt": 3.8,
+          "actionAfter": "reach_door",
+          "expr": "neutral"
+        }
+      ]
+    },
+    {
+      "start": 4.5,
+      "end": 9.0,
+      "set": "classroom",
+      "label": "Inside the Classroom",
+      "mood": "fear",
+      "door": [
+        {
+          "id": "school_hall>classroom",
+          "openAt": 3.7,
+          "closeAt": 7.4
+        }
+      ],
+      "words": [
+        "INSIDE",
+        "A",
+        "CLASSROOM",
+        "A",
+        "BOY",
+        "WITH",
+        "A",
+        "RIFLE",
+        "HOLDS",
+        "FIFTEEN",
+        "KIDS"
+      ],
+      "wordTimings": [
+        {
+          "word": "INSIDE",
+          "start": 4.58,
+          "end": 5.069
+        },
+        {
+          "word": "A",
+          "start": 5.069,
+          "end": 5.314
+        },
+        {
+          "word": "CLASSROOM",
+          "start": 5.314,
+          "end": 5.986
+        },
+        {
+          "word": "A",
+          "start": 5.986,
+          "end": 6.23
+        },
+        {
+          "word": "BOY",
+          "start": 6.23,
+          "end": 6.536
+        },
+        {
+          "word": "WITH",
+          "start": 6.536,
+          "end": 6.903
+        },
+        {
+          "word": "A",
+          "start": 6.903,
+          "end": 7.147
+        },
+        {
+          "word": "RIFLE",
+          "start": 7.147,
+          "end": 7.575
+        },
+        {
+          "word": "HOLDS",
+          "start": 7.575,
+          "end": 8.003
+        },
+        {
+          "word": "FIFTEEN",
+          "start": 8.003,
+          "end": 8.553
+        },
+        {
+          "word": "KIDS",
+          "start": 8.553,
+          "end": 8.92
+        }
+      ],
+      "camera": [
+        {
+          "move": "through_door",
+          "subject": "dan",
+          "azimuth": 16,
+          "azimuthTo": 20,
+          "elevation": 4,
+          "size": "wide",
+          "sizeTo": "wide",
+          "fov": 56,
+          "headroom": 0.26,
+          "dur": 2.0
+        },
+        {
+          "move": "orbit",
+          "subject": "gunman",
+          "azimuth": 24,
+          "azimuthTo": -12,
+          "elevation": 5,
+          "elevationTo": 4,
+          "size": "full",
+          "sizeTo": "full",
+          "fov": 50,
+          "fovTo": 48,
+          "headroom": 0.24,
+          "dur": 2.5,
+          "blend": 0.75
+        }
+      ],
+      "actors": [
+        {
+          "id": "dan",
+          "action": "walk",
+          "to": {
+            "set": "classroom",
+            "x": 2.0,
+            "z": 1.6
+          },
+          "expr": "neutral"
+        },
+        {
+          "id": "gunman",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "aim_pistol",
+              "expr": "angry_vein",
+              "forward": [
+                0.65,
+                0,
+                0.76
+              ]
+            },
+            {
+              "at": 2.5,
+              "action": "point_explain",
+              "expr": "angry_vein",
+              "forward": [
+                0.55,
+                0,
+                0.84
+              ]
+            }
+          ]
+        },
+        {
+          "id": "kid_a",
+          "action": "kneel_hostage",
+          "expr": "shock"
+        },
+        {
+          "id": "kid_b",
+          "action": "kneel_hostage",
+          "expr": "shock"
+        }
+      ]
+    },
+    {
+      "start": 9.0,
+      "end": 15.0,
+      "set": "classroom",
+      "label": "The Principal Steps In",
+      "mood": "fear",
+      "words": [
+        "NO",
+        "PLAN",
+        "NO",
+        "WEAPON",
+        "TAKE",
+        "THE",
+        "PRINCIPAL",
+        "LET",
+        "THE",
+        "KIDS",
+        "GO"
+      ],
+      "wordTimings": [
+        {
+          "word": "NO",
+          "start": 9.08,
+          "end": 9.445
+        },
+        {
+          "word": "PLAN",
+          "start": 9.445,
+          "end": 9.992
+        },
+        {
+          "word": "NO",
+          "start": 9.992,
+          "end": 10.357
+        },
+        {
+          "word": "WEAPON",
+          "start": 10.357,
+          "end": 11.088
+        },
+        {
+          "word": "TAKE",
+          "start": 11.088,
+          "end": 11.635
+        },
+        {
+          "word": "THE",
+          "start": 11.635,
+          "end": 12.091
+        },
+        {
+          "word": "PRINCIPAL",
+          "start": 12.091,
+          "end": 13.095
+        },
+        {
+          "word": "LET",
+          "start": 13.095,
+          "end": 13.551
+        },
+        {
+          "word": "THE",
+          "start": 13.551,
+          "end": 14.008
+        },
+        {
+          "word": "KIDS",
+          "start": 14.008,
+          "end": 14.555
+        },
+        {
+          "word": "GO",
+          "start": 14.555,
+          "end": 14.92
+        }
+      ],
+      "camera": [
+        {
+          "move": "orbit",
+          "subject": {
+            "set": "classroom",
+            "x": 0.2,
+            "z": -1.0,
+            "h": 5.8
+          },
+          "azimuth": -10,
+          "azimuthTo": 18,
+          "elevation": 5,
+          "elevationTo": 4,
+          "size": "wide",
+          "sizeTo": "wide",
+          "fov": 58,
+          "fovTo": 54,
+          "headroom": 0.32,
+          "dur": 3.0,
+          "blend": 0.85
+        },
+        {
+          "move": "orbit",
+          "subject": {
+            "set": "classroom",
+            "x": 0.0,
+            "z": -0.6,
+            "h": 5.6
+          },
+          "azimuth": 18,
+          "azimuthTo": -14,
+          "elevation": 4,
+          "elevationTo": 5,
+          "size": "full",
+          "sizeTo": "wide",
+          "fov": 50,
+          "fovTo": 54,
+          "headroom": 0.26,
+          "dur": 3.0,
+          "blend": 0.85
+        }
+      ],
+      "actors": [
+        {
+          "id": "dan",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "hands_up",
+              "expr": "neutral",
+              "forward": [
+                -0.45,
+                0,
+                0.89
+              ]
+            },
+            {
+              "at": 2.2,
+              "action": "talk_plead",
+              "expr": "neutral",
+              "mouth": "talk",
+              "forward": [
+                -0.45,
+                0,
+                0.89
+              ]
+            },
+            {
+              "at": 4.0,
+              "action": "talk_plead",
+              "expr": "sad",
+              "mouth": "talk",
+              "forward": [
+                -0.55,
+                0,
+                0.84
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gunman",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "aim_pistol",
+              "expr": "angry_vein",
+              "forward": [
+                0.6,
+                0,
+                0.8
+              ]
+            },
+            {
+              "at": 3.2,
+              "action": "shout_call",
+              "expr": "angry_vein",
+              "mouth": "talk",
+              "forward": [
+                0.6,
+                0,
+                0.8
+              ]
+            }
+          ]
+        },
+        {
+          "id": "kid_a",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "hands_up",
+              "expr": "shock"
+            },
+            {
+              "at": 3.0,
+              "action": "gasp_recoil",
+              "expr": "shock"
+            }
+          ]
+        },
+        {
+          "id": "kid_b",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "hands_up",
+              "expr": "shock"
+            },
+            {
+              "at": 3.0,
+              "action": "gasp_recoil",
+              "expr": "shock"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "start": 15.0,
+      "end": 19.0,
+      "set": "classroom",
+      "label": "Freeing the Students",
+      "mood": "neutral",
+      "words": [
+        "THE",
+        "KIDS",
+        "RUN",
+        "OUT",
+        "NOW",
+        "JUST",
+        "HIM",
+        "AND",
+        "THE",
+        "GUNMAN"
+      ],
+      "wordTimings": [
+        {
+          "word": "THE",
+          "start": 15.08,
+          "end": 15.429
+        },
+        {
+          "word": "KIDS",
+          "start": 15.429,
+          "end": 15.848
+        },
+        {
+          "word": "RUN",
+          "start": 15.848,
+          "end": 16.197
+        },
+        {
+          "word": "OUT",
+          "start": 16.197,
+          "end": 16.546
+        },
+        {
+          "word": "NOW",
+          "start": 16.546,
+          "end": 16.895
+        },
+        {
+          "word": "JUST",
+          "start": 16.895,
+          "end": 17.314
+        },
+        {
+          "word": "HIM",
+          "start": 17.314,
+          "end": 17.663
+        },
+        {
+          "word": "AND",
+          "start": 17.663,
+          "end": 18.012
+        },
+        {
+          "word": "THE",
+          "start": 18.012,
+          "end": 18.361
+        },
+        {
+          "word": "GUNMAN",
+          "start": 18.361,
+          "end": 18.92
+        }
+      ],
+      "camera": [
+        {
+          "move": "orbit",
+          "subject": {
+            "set": "classroom",
+            "x": 0.0,
+            "z": 0.2,
+            "h": 5.4
+          },
+          "azimuth": -14,
+          "azimuthTo": 20,
+          "elevation": 5,
+          "elevationTo": 4,
+          "size": "wide",
+          "sizeTo": "wide",
+          "fov": 56,
+          "fovTo": 52,
+          "headroom": 0.26,
+          "dur": 4.0,
+          "blend": 0.85
+        }
+      ],
+      "actors": [
+        {
+          "id": "kid_a",
+          "action": "run",
+          "to": {
+            "set": "classroom",
+            "x": -0.8,
+            "z": 6.2
+          },
+          "expr": "shock"
+        },
+        {
+          "id": "kid_b",
+          "action": "run",
+          "to": {
+            "set": "classroom",
+            "x": 0.8,
+            "z": 6.4
+          },
+          "expr": "shock"
+        },
+        {
+          "id": "dan",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "point_explain",
+              "expr": "neutral",
+              "mouth": "talk",
+              "forward": [
+                -0.45,
+                0,
+                0.89
+              ]
+            },
+            {
+              "at": 2.0,
+              "action": "talk_plead",
+              "expr": "neutral",
+              "mouth": "talk",
+              "forward": [
+                -0.55,
+                0,
+                0.84
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gunman",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "aim_pistol",
+              "expr": "angry_vein",
+              "forward": [
+                0.6,
+                0,
+                0.8
+              ]
+            },
+            {
+              "at": 2.2,
+              "action": "gasp_recoil",
+              "expr": "shock",
+              "forward": [
+                0.5,
+                0,
+                0.87
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "start": 19.0,
+      "end": 25.0,
+      "set": "classroom",
+      "label": "40 Minutes & Takedown",
+      "mood": "positive",
+      "words": [
+        "FOR",
+        "FORTY",
+        "MINUTES",
+        "HE",
+        "TALKS",
+        "BY",
+        "THE",
+        "CLOCK",
+        "THEN",
+        "THE",
+        "CHIEF",
+        "BURSTS",
+        "IN"
+      ],
+      "wordTimings": [
+        {
+          "word": "FOR",
+          "start": 19.08,
+          "end": 19.454
+        },
+        {
+          "word": "FORTY",
+          "start": 19.454,
+          "end": 19.978
+        },
+        {
+          "word": "MINUTES",
+          "start": 19.978,
+          "end": 20.652
+        },
+        {
+          "word": "HE",
+          "start": 20.652,
+          "end": 20.952
+        },
+        {
+          "word": "TALKS",
+          "start": 20.952,
+          "end": 21.476
+        },
+        {
+          "word": "BY",
+          "start": 21.476,
+          "end": 21.775
+        },
+        {
+          "word": "THE",
+          "start": 21.775,
+          "end": 22.15
+        },
+        {
+          "word": "CLOCK",
+          "start": 22.15,
+          "end": 22.674
+        },
+        {
+          "word": "THEN",
+          "start": 22.674,
+          "end": 23.123
+        },
+        {
+          "word": "THE",
+          "start": 23.123,
+          "end": 23.497
+        },
+        {
+          "word": "CHIEF",
+          "start": 23.497,
+          "end": 24.022
+        },
+        {
+          "word": "BURSTS",
+          "start": 24.022,
+          "end": 24.621
+        },
+        {
+          "word": "IN",
+          "start": 24.621,
+          "end": 24.92
+        }
+      ],
+      "camera": [
+        {
+          "move": "orbit",
+          "subject": {
+            "set": "classroom",
+            "x": 0.4,
+            "z": -1.6,
+            "h": 5.6
+          },
+          "azimuth": 20,
+          "azimuthTo": -12,
+          "elevation": 5,
+          "elevationTo": 4,
+          "size": "wide",
+          "sizeTo": "full",
+          "fov": 56,
+          "fovTo": 50,
+          "headroom": 0.28,
+          "dur": 3.0,
+          "blend": 0.85
+        },
+        {
+          "move": "orbit",
+          "subject": {
+            "set": "classroom",
+            "x": -0.4,
+            "z": 0.6,
+            "h": 5.4
+          },
+          "azimuth": -12,
+          "azimuthTo": 18,
+          "elevation": 4,
+          "elevationTo": 5,
+          "size": "wide",
+          "sizeTo": "wide",
+          "fov": 56,
+          "fovTo": 54,
+          "headroom": 0.28,
+          "dur": 3.0,
+          "blend": 0.85
+        }
+      ],
+      "actors": [
+        {
+          "id": "dan",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "sit_chair",
+              "expr": "neutral",
+              "mouth": "talk",
+              "forward": [
+                -0.5,
+                0,
+                0.87
+              ]
+            },
+            {
+              "at": 2.0,
+              "action": "shout_call",
+              "expr": "excited",
+              "mouth": "talk",
+              "forward": [
+                -0.2,
+                0,
+                0.98
+              ]
+            },
+            {
+              "at": 4.2,
+              "action": "cheer",
+              "expr": "happy",
+              "forward": [
+                0.0,
+                0,
+                1.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "gunman",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "aim_pistol",
+              "expr": "shock",
+              "forward": [
+                0.55,
+                0,
+                0.84
+              ]
+            },
+            {
+              "at": 3.2,
+              "action": "hands_up",
+              "expr": "shock",
+              "forward": [
+                0.2,
+                0,
+                0.98
+              ]
+            }
+          ]
+        },
+        {
+          "id": "chief",
+          "actions": [
+            {
+              "at": 3.0,
+              "action": "run",
+              "to": {
+                "set": "classroom",
+                "x": -1.2,
+                "z": 0.4
+              },
+              "expr": "angry_vein"
+            },
+            {
+              "at": 4.6,
+              "action": "point_explain",
+              "expr": "excited",
+              "forward": [
+                -0.3,
+                0,
+                0.95
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "start": 25.0,
+      "end": 32.5,
+      "set": "beach_1970s",
+      "label": "28 Years Earlier",
+      "mood": "sadness",
+      "filter": "retro_tv",
+      "words": [
+        "TWENTY",
+        "EIGHT",
+        "YEARS",
+        "EARLIER",
+        "HIS",
+        "GIRLFRIEND",
+        "BEGGED",
+        "HIM",
+        "NOT",
+        "TO",
+        "GO",
+        "HE",
+        "PULLED",
+        "THE",
+        "MAN",
+        "BACK",
+        "ALIVE"
+      ],
+      "wordTimings": [
+        {
+          "word": "TWENTY",
+          "start": 25.08,
+          "end": 25.619
+        },
+        {
+          "word": "EIGHT",
+          "start": 25.619,
+          "end": 26.09
+        },
+        {
+          "word": "YEARS",
+          "start": 26.09,
+          "end": 26.561
+        },
+        {
+          "word": "EARLIER",
+          "start": 26.561,
+          "end": 27.168
+        },
+        {
+          "word": "HIS",
+          "start": 27.168,
+          "end": 27.504
+        },
+        {
+          "word": "GIRLFRIEND",
+          "start": 27.504,
+          "end": 28.312
+        },
+        {
+          "word": "BEGGED",
+          "start": 28.312,
+          "end": 28.851
+        },
+        {
+          "word": "HIM",
+          "start": 28.851,
+          "end": 29.188
+        },
+        {
+          "word": "NOT",
+          "start": 29.188,
+          "end": 29.524
+        },
+        {
+          "word": "TO",
+          "start": 29.524,
+          "end": 29.794
+        },
+        {
+          "word": "GO",
+          "start": 29.794,
+          "end": 30.063
+        },
+        {
+          "word": "HE",
+          "start": 30.063,
+          "end": 30.332
+        },
+        {
+          "word": "PULLED",
+          "start": 30.332,
+          "end": 30.871
+        },
+        {
+          "word": "THE",
+          "start": 30.871,
+          "end": 31.208
+        },
+        {
+          "word": "MAN",
+          "start": 31.208,
+          "end": 31.545
+        },
+        {
+          "word": "BACK",
+          "start": 31.545,
+          "end": 31.949
+        },
+        {
+          "word": "ALIVE",
+          "start": 31.949,
+          "end": 32.42
+        }
+      ],
+      "camera": [
+        {
+          "move": "fade",
+          "subject": {
+            "set": "beach_1970s",
+            "x": 0.2,
+            "z": -8.8,
+            "h": 5.4
+          },
+          "azimuth": 18,
+          "elevation": 6,
+          "size": "wide",
+          "fov": 54,
+          "headroom": 0.26,
+          "dur": 0.5
+        },
+        {
+          "move": "orbit",
+          "subject": {
+            "set": "beach_1970s",
+            "x": 0.2,
+            "z": -8.8,
+            "h": 5.4
+          },
+          "azimuth": 18,
+          "azimuthTo": -16,
+          "elevation": 6,
+          "elevationTo": 5,
+          "size": "wide",
+          "sizeTo": "full",
+          "fov": 54,
+          "fovTo": 50,
+          "headroom": 0.26,
+          "dur": 3.5,
+          "blend": 0.75
+        },
+        {
+          "move": "orbit",
+          "subject": "young_dan",
+          "azimuth": -16,
+          "azimuthTo": 18,
+          "elevation": 5,
+          "elevationTo": 4,
+          "size": "full",
+          "sizeTo": "wide",
+          "fov": 50,
+          "fovTo": 54,
+          "headroom": 0.26,
+          "dur": 3.5,
+          "blend": 0.75
+        }
+      ],
+      "actors": [
+        {
+          "id": "gf",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "talk_plead",
+              "expr": "sad",
+              "mouth": "talk",
+              "forward": [
+                0.45,
+                0,
+                0.89
+              ]
+            },
+            {
+              "at": 3.5,
+              "action": "gasp_recoil",
+              "expr": "shock",
+              "forward": [
+                0.45,
+                0,
+                0.89
+              ]
+            }
+          ]
+        },
+        {
+          "id": "young_dan",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "gasp_recoil",
+              "expr": "shock",
+              "forward": [
+                -0.2,
+                0,
+                0.98
+              ]
+            },
+            {
+              "at": 2.2,
+              "action": "pull_rope",
+              "expr": "angry_vein",
+              "forward": [
+                0.2,
+                0,
+                0.98
+              ]
+            },
+            {
+              "at": 5.0,
+              "action": "cheer",
+              "expr": "happy",
+              "forward": [
+                0.0,
+                0,
+                1.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "swimmer",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "hands_up",
+              "expr": "shock",
+              "forward": [
+                -0.3,
+                0,
+                0.95
+              ]
+            },
+            {
+              "at": 3.2,
+              "action": "walk",
+              "to": {
+                "set": "beach_1970s",
+                "x": 1.8,
+                "z": -8.4
+              },
+              "expr": "sad"
+            },
+            {
+              "at": 5.2,
+              "action": "sit_chair",
+              "expr": "happy",
+              "forward": [
+                -0.2,
+                0,
+                0.98
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "start": 32.5,
+      "end": 37.6,
+      "set": "auditorium",
+      "label": "Two Carnegie Medals",
+      "mood": "positive",
+      "flashAt": 36.45,
+      "words": [
+        "ONLY",
+        "SIX",
+        "PEOPLE",
+        "HAVE",
+        "EVER",
+        "WON",
+        "IT",
+        "TWICE!"
+      ],
+      "highlight": "TWICE!",
+      "wordTimings": [
+        {
+          "word": "ONLY",
+          "start": 32.75,
+          "end": 33.15
+        },
+        {
+          "word": "SIX",
+          "start": 33.15,
+          "end": 33.5
+        },
+        {
+          "word": "PEOPLE",
+          "start": 33.5,
+          "end": 34.05
+        },
+        {
+          "word": "HAVE",
+          "start": 34.05,
+          "end": 34.45
+        },
+        {
+          "word": "EVER",
+          "start": 34.45,
+          "end": 34.95
+        },
+        {
+          "word": "WON",
+          "start": 34.95,
+          "end": 35.45
+        },
+        {
+          "word": "IT",
+          "start": 35.45,
+          "end": 35.95
+        },
+        {
+          "word": "TWICE!",
+          "start": 36.5,
+          "end": 37.5
+        }
+      ],
+      "reveal": {
+        "word": "TWICE!",
+        "subject": "dan_medals",
+        "lead": 0.45,
+        "camera": {
+          "size": "full",
+          "sizeTo": "medium",
+          "azimuth": 14,
+          "azimuthTo": 4,
+          "elevation": 3,
+          "elevationTo": 1,
+          "fov": 44,
+          "fovTo": 36,
+          "headroom": 0.22,
+          "duration": 0.45
+        }
+      },
+      "camera": [
+        {
+          "move": "fade",
+          "subject": {
+            "set": "auditorium",
+            "x": 0.2,
+            "z": -5.4,
+            "h": 5.8
+          },
+          "azimuth": -14,
+          "elevation": 5,
+          "size": "wide",
+          "fov": 54,
+          "headroom": 0.28,
+          "dur": 0.5
+        },
+        {
+          "move": "orbit",
+          "subject": {
+            "set": "auditorium",
+            "x": 0.2,
+            "z": -5.4,
+            "h": 5.8
+          },
+          "azimuth": -14,
+          "azimuthTo": 14,
+          "elevation": 5,
+          "elevationTo": 3,
+          "size": "wide",
+          "sizeTo": "full",
+          "fov": 54,
+          "fovTo": 46,
+          "headroom": 0.28,
+          "dur": 4.6,
+          "blend": 0.75
+        }
+      ],
+      "actors": [
+        {
+          "id": "dan_medals",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "talk_plead",
+              "expr": "happy",
+              "mouth": "talk",
+              "forward": [
+                0.0,
+                0,
+                1.0
+              ]
+            },
+            {
+              "at": 3.4,
+              "action": "cheer",
+              "expr": "excited",
+              "forward": [
+                0.0,
+                0,
+                1.0
+              ]
+            }
+          ]
+        },
+        {
+          "id": "mayor",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "point_explain",
+              "expr": "happy",
+              "mouth": "talk",
+              "forward": [
+                -0.45,
+                0,
+                0.89
+              ]
+            },
+            {
+              "at": 3.4,
+              "action": "cheer",
+              "expr": "excited",
+              "forward": [
+                -0.35,
+                0,
+                0.94
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "start": 37.6,
+      "end": 40.0,
+      "set": "auditorium",
+      "label": "Dan Stockwell",
+      "mood": "positive",
+      "words": [
+        "HIS",
+        "NAME",
+        "WAS",
+        "DAN",
+        "STOCKWELL"
+      ],
+      "wordTimings": [
+        {
+          "word": "HIS",
+          "start": 37.68,
+          "end": 38.03
+        },
+        {
+          "word": "NAME",
+          "start": 38.03,
+          "end": 38.45
+        },
+        {
+          "word": "WAS",
+          "start": 38.45,
+          "end": 38.8
+        },
+        {
+          "word": "DAN",
+          "start": 38.8,
+          "end": 39.15
+        },
+        {
+          "word": "STOCKWELL",
+          "start": 39.15,
+          "end": 39.92
+        }
+      ],
+      "camera": [
+        {
+          "move": "pull_back",
+          "subject": {
+            "set": "auditorium",
+            "x": 0.0,
+            "z": -5.4,
+            "h": 6.0
+          },
+          "azimuth": 4,
+          "azimuthTo": -24,
+          "elevation": 2,
+          "elevationTo": 6,
+          "size": "full",
+          "sizeTo": "wide",
+          "fov": 42,
+          "fovTo": 56,
+          "headroom": 0.28,
+          "dur": 2.4,
+          "blend": 0.85
+        }
+      ],
+      "actors": [
+        {
+          "id": "dan_medals",
+          "action": "point_explain",
+          "expr": "happy",
+          "forward": [
+            0.0,
+            0,
+            1.0
+          ]
+        },
+        {
+          "id": "mayor",
+          "action": "cheer",
+          "expr": "happy",
+          "forward": [
+            -0.35,
+            0,
+            0.94
+          ]
+        }
+      ]
+    }
+  ]
+}

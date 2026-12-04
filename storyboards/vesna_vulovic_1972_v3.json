@@ -1,0 +1,193 @@
+{
+  "version": 3,
+  "title": "She Fell 33,330 Feet — And Lived (1972)",
+  "idea": "In January 1972, Serbian flight attendant Vesna Vulovic was mistakenly scheduled onto JAT Flight 367, survived a mid-air explosion at 33,330 feet pinned behind a food cart in the tail section, crashed into a snowy Czechoslovak mountain forest, was rescued by a former WWII medic, woke from a coma, and entered Guinness World Records.",
+  "allowRepeatedWords": ["vesna", "plane", "fell", "feet", "snow", "survived", "thirty", "three", "thousand", "cart", "crash", "hospital", "record", "deep", "after", "walk", "bed"],
+  "sets": {
+    "cabin": { "template": "airplane_cabin", "extras": 0 },
+    "mountain": { "template": "snow_mountain", "extras": 0 },
+    "ward": { "template": "hospital", "extras": 0 }
+  },
+  "cast": {
+    "vesna_cabin": { "archetype": "flight_attendant", "start": "cabin:center", "face": "front", "visibleFrom": 0, "visibleUntil": 22.6 },
+    "pilot": { "archetype": "pilot_uniform", "start": "cabin:back", "face": "front", "visibleFrom": 0, "visibleUntil": 10.2 },
+    "passenger": { "archetype": "commuter_coat", "start": "cabin:front", "face": "back", "visibleFrom": 0, "visibleUntil": 22.6 },
+    "vesna_snow": { "archetype": "flight_attendant", "start": "mountain:back", "face": "front", "visibleFrom": 22.6, "visibleUntil": 36.0 },
+    "woodsman": { "archetype": "hiker_jacket", "start": "mountain:front", "face": "back", "visibleFrom": 22.6, "visibleUntil": 36.0 },
+    "vesna_ward": { "archetype": "flight_attendant", "start": "ward:on_bed", "face": "right", "visibleFrom": 36.0, "visibleUntil": 60.0 },
+    "doctor": { "archetype": "doctor_coat", "start": "ward:right", "face": "left", "visibleFrom": 36.0, "visibleUntil": 60.0 }
+  },
+  "beats": [
+    {
+      "set": "cabin",
+      "mood": "neutral",
+      "dur": 2.4,
+      "narration": "Nineteen seventy-two: Vesna boarded a fateful flight.",
+      "camera": { "shot": "establishing", "subject": "vesna_cabin" },
+      "actors": [
+        { "id": "vesna_cabin", "action": "wave_hello", "expr": "happy", "face": "front", "lookAt": "passenger" },
+        { "id": "pilot", "action": "salute", "expr": "neutral", "react": { "at": 1.2, "action": "talk_plead" }, "face": "front" },
+        { "id": "passenger", "action": "sit_chair", "expr": "neutral", "face": "back" }
+      ]
+    },
+    {
+      "set": "cabin",
+      "mood": "neutral",
+      "dur": 3.6,
+      "narration": "The airline mixed up her name with another crew member.",
+      "camera": [
+        { "shot": "medium", "subject": "pilot", "dur": 1.6 },
+        { "shot": "medium", "subject": "vesna_cabin", "dur": 2.0 }
+      ],
+      "actors": [
+        { "id": "pilot", "action": "point_explain", "expr": "neutral", "react": { "at": 0.9, "expr": "awkward" }, "face": "front" },
+        { "id": "vesna_cabin", "action": "talk_plead", "expr": "happy", "react": { "at": 2.0, "expr": "awkward", "action": "think_chin" }, "face": "front" }
+      ]
+    },
+    {
+      "set": "cabin",
+      "mood": "neutral",
+      "dur": 4.2,
+      "narration": "Forty-six minutes later, she pushed the heavy food cart.",
+      "camera": { "shot": "medium", "subject": "vesna_cabin" },
+      "actors": [
+        { "id": "vesna_cabin", "action": "walk", "to": "cabin:by_food_cart", "expr": "awkward", "react": { "at": 1.5, "expr": "focused" }, "face": "front" }
+      ]
+    },
+    {
+      "set": "cabin",
+      "mood": "fear",
+      "dur": 3.8,
+      "narration": "Suddenly, a hidden briefcase bomb exploded in cargo.",
+      "flashAt": 11.8,
+      "camera": [
+        { "shot": "prop_closeup", "subject": "prop:briefcase", "dur": 1.4 },
+        { "shot": "reaction_closeup", "subject": "vesna_cabin", "dur": 2.4 }
+      ],
+      "actors": [
+        { "id": "vesna_cabin", "action": "shield_face", "expr": "focused", "react": { "at": 1.8, "expr": "terrified", "action": "blown_away" }, "face": "front" }
+      ]
+    },
+    {
+      "set": "cabin",
+      "mood": "fear",
+      "dur": 4.4,
+      "narration": "The jet tore apart thirty-three thousand feet up.",
+      "speedLines": true,
+      "camera": { "shot": "closeup", "subject": "vesna_cabin" },
+      "actors": [
+        { "id": "vesna_cabin", "action": "blown_away", "expr": "terrified", "react": { "at": 2.0, "expr": "shock", "action": "shield_face" }, "face": "front" }
+      ]
+    },
+    {
+      "set": "cabin",
+      "mood": "sadness",
+      "dur": 4.2,
+      "narration": "Pinned by the metal cart, she fainted mid-fall.",
+      "camera": { "shot": "medium", "subject": "vesna_cabin" },
+      "actors": [
+        { "id": "vesna_cabin", "action": "faint_drop", "expr": "shock", "react": { "at": 1.6, "expr": "dizzy", "action": "crawl_floor" }, "face": "front" }
+      ]
+    },
+    {
+      "set": "mountain",
+      "mood": "sadness",
+      "dur": 4.6,
+      "narration": "The tail section plunged into deep mountain snow.",
+      "camera": [
+        { "move": "fade", "subject": "mountain", "size": "wide", "dur": 0.6 },
+        { "shot": "establishing", "subject": "woodsman", "dur": 4.0 }
+      ],
+      "actors": [
+        { "id": "woodsman", "action": "walk", "to": "mountain:center", "expr": "neutral", "react": { "at": 2.0, "expr": "worried" }, "face": "left" },
+        { "id": "vesna_snow", "action": "crawl_floor", "expr": "dizzy", "face": "right" }
+      ]
+    },
+    {
+      "set": "mountain",
+      "mood": "fear",
+      "dur": 4.4,
+      "narration": "A local woodsman heard screams echoing through freezing timber.",
+      "camera": { "shot": "medium", "subject": "woodsman" },
+      "actors": [
+        { "id": "woodsman", "action": "shout_call", "expr": "worried", "react": { "at": 1.8, "expr": "shock", "action": "point_explain" }, "face": "vesna_snow" },
+        { "id": "vesna_snow", "action": "shield_face", "expr": "dizzy", "face": "right" }
+      ]
+    },
+    {
+      "set": "mountain",
+      "mood": "positive",
+      "dur": 4.4,
+      "narration": "Once a wartime medic, he rushed in and saved her.",
+      "camera": [
+        { "shot": "medium", "subject": "woodsman", "dur": 1.3 },
+        { "shot": "closeup", "subject": "vesna_snow", "dur": 3.1 }
+      ],
+      "actors": [
+        { "id": "woodsman", "action": "crouch_reach", "expr": "shock", "react": { "at": 1.1, "expr": "determined", "action": "talk_plead" }, "face": "vesna_snow", "lookAt": "vesna_snow" },
+        { "id": "vesna_snow", "action": "talk_plead", "expr": "dizzy", "react": { "at": 2.15, "expr": "relieved" }, "face": "front" }
+      ]
+    },
+    {
+      "set": "ward",
+      "mood": "sadness",
+      "dur": 4.4,
+      "narration": "At the hospital, Vesna lay asleep in a coma.",
+      "camera": [
+        { "move": "fade", "subject": "ward", "size": "wide", "dur": 0.6 },
+        { "shot": "bedside_sleep", "subject": "vesna_ward", "dur": 3.8 }
+      ],
+      "actors": [
+        { "id": "vesna_ward", "action": "sleep_bed", "expr": "asleep", "face": "right" },
+        { "id": "doctor", "action": "think_chin", "expr": "neutral", "face": "front" }
+      ]
+    },
+    {
+      "set": "ward",
+      "mood": "sadness",
+      "dur": 4.4,
+      "narration": "Doctors feared twenty broken bones meant paralysis forever.",
+      "camera": { "shot": "closeup", "subject": "doctor" },
+      "actors": [
+        { "id": "doctor", "action": "head_shake", "expr": "neutral", "react": { "at": 1.5, "expr": "sad", "action": "talk_plead" }, "face": "front", "lookAt": "vesna_ward" },
+        { "id": "vesna_ward", "action": "sleep_bed", "expr": "asleep", "face": "right" }
+      ]
+    },
+    {
+      "set": "ward",
+      "mood": "positive",
+      "dur": 4.6,
+      "narration": "Then one morning, she woke up on the bed.",
+      "camera": { "shot": "medium", "subject": "vesna_ward" },
+      "actors": [
+        { "id": "vesna_ward", "action": "wake_stretch", "expr": "asleep", "react": { "at": 2.0, "expr": "sleepy", "action": "sit_sofa" }, "face": "right" },
+        { "id": "doctor", "action": "point_explain", "expr": "worried", "face": "front" }
+      ]
+    },
+    {
+      "set": "ward",
+      "mood": "positive",
+      "dur": 4.6,
+      "narration": "Ten months on, she walked straight out alone.",
+      "camera": [
+        { "shot": "two_shot", "subject": "vesna_ward", "dur": 2.4 },
+        { "shot": "medium", "subject": "doctor", "dur": 2.2 }
+      ],
+      "actors": [
+        { "id": "vesna_ward", "action": "walk", "to": "ward:center", "expr": "sleepy", "react": { "at": 1.2, "expr": "determined" }, "face": "front" },
+        { "id": "doctor", "action": "point_explain", "expr": "worried", "react": { "at": 2.8, "expr": "excited", "action": "cheer" }, "face": "front" }
+      ]
+    },
+    {
+      "set": "ward",
+      "mood": "positive",
+      "dur": 5.0,
+      "narration": "She still holds the Guinness world record for surviving the highest fall.",
+      "camera": { "shot": "hero", "subject": "vesna_ward" },
+      "actors": [
+        { "id": "vesna_ward", "action": "celebrate_jump", "expr": "determined", "react": { "at": 1.4, "expr": "happy", "action": "wave_hello" }, "face": "front" },
+        { "id": "doctor", "action": "wave_hello", "expr": "excited", "face": "front" }
+      ]
+    }
+  ]
+}

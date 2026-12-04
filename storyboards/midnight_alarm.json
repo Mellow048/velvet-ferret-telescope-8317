@@ -1,0 +1,982 @@
+{
+  "version": 2,
+  "title": "The Calmest Teacher",
+  "fps": 24,
+  "duration": 22.0,
+  "aspect": "9:16",
+  "allowRepeatedWords": [
+    "class",
+    "out",
+    "safe"
+  ],
+  "idea": {
+    "premise": "When a classroom fire alarm trips, a calm teacher uses the exact steady leadership her own mentor taught her thirty years earlier to guide every student safely into the sunlit schoolyard.",
+    "world": "A sunlit full-color school classroom with panoramic tree-lined windows and chalkboard, linked to a deep open-air campus lawn with rolling autumn hills.",
+    "signature": "multi-action Zelva-style acting (gasp_recoil -> shout_call -> talk_plead -> cheer) paired with a 1900s retro-TV mentor flashback and full-color exterior payoff"
+  },
+  "sets": {
+    "classroom": {
+      "label": "Room 108 Classroom",
+      "room": {
+        "size": [
+          20,
+          10.5,
+          18
+        ],
+        "wall": "#dce6f2",
+        "floor": "#b99a74",
+        "ceiling": "#f3f5f8",
+        "trim": "#6c5844",
+        "arch": "studio",
+        "floorPattern": "planks",
+        "windows": "left",
+        "windowSky": "#8bc7f5",
+        "windowTrees": "#d48446",
+        "sunbeam": true
+      },
+      "extras": [
+        {
+          "archetype": "student_girl",
+          "x": 5.4,
+          "z": 2.4,
+          "action": "gasp_recoil",
+          "expr": "shock",
+          "forward": [
+            -0.4,
+            0,
+            -0.92
+          ]
+        }
+      ],
+      "props": [
+        {
+          "type": "board",
+          "at": [
+            0.0,
+            0,
+            -8.7
+          ]
+        },
+        {
+          "type": "clock",
+          "at": [
+            0.0,
+            0,
+            -8.65
+          ],
+          "id": "wall_clock"
+        },
+        {
+          "type": "desk",
+          "at": [
+            0.0,
+            0,
+            -4.6
+          ],
+          "id": "teacher_desk"
+        },
+        {
+          "type": "books",
+          "on": "teacher_desk",
+          "offset": [
+            -1.1,
+            0.1
+          ]
+        },
+        {
+          "type": "globe",
+          "on": "teacher_desk",
+          "offset": [
+            1.2,
+            0.0
+          ]
+        },
+        {
+          "type": "desk",
+          "at": [
+            -5.2,
+            0,
+            0.8
+          ]
+        },
+        {
+          "type": "desk",
+          "at": [
+            5.2,
+            0,
+            0.8
+          ]
+        },
+        {
+          "type": "cabinet",
+          "at": [
+            8.4,
+            0,
+            -3.2
+          ],
+          "rot": -90
+        }
+      ]
+    },
+    "campus_yard": {
+      "label": "Schoolyard Lawn",
+      "room": {
+        "size": [
+          32,
+          12.0,
+          34
+        ],
+        "exterior": true,
+        "floor": "#b9b4a4",
+        "ground": "#7c946b",
+        "horizon": "campus"
+      },
+      "door": false,
+      "extras": 0,
+      "props": [
+        {
+          "type": "tree",
+          "at": [
+            -5.2,
+            0,
+            -9.2
+          ]
+        },
+        {
+          "type": "bench",
+          "at": [
+            2.4,
+            0,
+            -11.0
+          ],
+          "rot": -15,
+          "id": "yard_bench"
+        },
+        {
+          "type": "flag",
+          "at": [
+            7.2,
+            0,
+            -7.8
+          ]
+        },
+        {
+          "type": "lamppost",
+          "at": [
+            -7.4,
+            0,
+            4.4
+          ]
+        },
+        {
+          "type": "tree",
+          "at": [
+            9.4,
+            0,
+            3.6
+          ]
+        }
+      ]
+    }
+  },
+  "cast": {
+    "teacher": {
+      "archetype": "expert",
+      "start": {
+        "set": "classroom",
+        "x": -1.4,
+        "z": -3.0
+      },
+      "forward": [
+        0.2,
+        0,
+        0.98
+      ]
+    },
+    "leo": {
+      "archetype": "student_boy",
+      "start": {
+        "set": "classroom",
+        "x": 1.8,
+        "z": -2.8
+      },
+      "forward": [
+        -0.25,
+        0,
+        0.97
+      ]
+    },
+    "mentor": {
+      "archetype": "principal",
+      "build": "broad_hero",
+      "start": {
+        "set": "campus_yard",
+        "x": 0.4,
+        "z": -9.6
+      },
+      "forward": [
+        -0.15,
+        0,
+        0.99
+      ],
+      "visibility": [
+        {
+          "from": 7.4,
+          "to": 14.2
+        }
+      ]
+    }
+  },
+  "beats": [
+    {
+      "start": 0.0,
+      "end": 1.9,
+      "set": "classroom",
+      "label": "The Alarm Trips",
+      "mood": "fear",
+      "words": [
+        "AT",
+        "TWO",
+        "THE",
+        "ALARM",
+        "RANG"
+      ],
+      "wordTimings": [
+        {
+          "word": "AT",
+          "start": 0.08,
+          "end": 0.338
+        },
+        {
+          "word": "TWO",
+          "start": 0.338,
+          "end": 0.66
+        },
+        {
+          "word": "THE",
+          "start": 0.66,
+          "end": 0.982
+        },
+        {
+          "word": "ALARM",
+          "start": 0.982,
+          "end": 1.433
+        },
+        {
+          "word": "RANG",
+          "start": 1.433,
+          "end": 1.82
+        }
+      ],
+      "camera": [
+        {
+          "move": "push",
+          "subject": "teacher",
+          "azimuth": -24,
+          "azimuthTo": -10,
+          "elevation": 6,
+          "elevationTo": 4,
+          "size": "wide",
+          "sizeTo": "full",
+          "fov": 56,
+          "fovTo": 50,
+          "headroom": 0.26,
+          "dur": 1.9,
+          "blend": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "id": "teacher",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "inspect_table",
+              "expr": "neutral",
+              "forward": [
+                0.2,
+                0,
+                0.98
+              ]
+            },
+            {
+              "at": 0.9,
+              "action": "gasp_recoil",
+              "expr": "shock",
+              "forward": [
+                0.2,
+                0,
+                0.98
+              ]
+            }
+          ]
+        },
+        {
+          "id": "leo",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "point_explain",
+              "expr": "neutral",
+              "forward": [
+                -0.25,
+                0,
+                0.97
+              ]
+            },
+            {
+              "at": 1.0,
+              "action": "gasp_recoil",
+              "expr": "shock",
+              "forward": [
+                -0.25,
+                0,
+                0.97
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "start": 1.9,
+      "end": 7.5,
+      "set": "classroom",
+      "label": "Steady Leadership",
+      "mood": "fear",
+      "words": [
+        "SHE",
+        "SHOUTED",
+        "STAY",
+        "CALM",
+        "AND",
+        "PLEADED",
+        "LINE",
+        "UP",
+        "NOW"
+      ],
+      "wordTimings": [
+        {
+          "word": "SHE",
+          "start": 1.98,
+          "end": 2.475
+        },
+        {
+          "word": "SHOUTED",
+          "start": 2.475,
+          "end": 3.365
+        },
+        {
+          "word": "STAY",
+          "start": 3.365,
+          "end": 3.958
+        },
+        {
+          "word": "CALM",
+          "start": 3.958,
+          "end": 4.552
+        },
+        {
+          "word": "AND",
+          "start": 4.552,
+          "end": 5.046
+        },
+        {
+          "word": "PLEADED",
+          "start": 5.046,
+          "end": 5.936
+        },
+        {
+          "word": "LINE",
+          "start": 5.936,
+          "end": 6.53
+        },
+        {
+          "word": "UP",
+          "start": 6.53,
+          "end": 6.925
+        },
+        {
+          "word": "NOW",
+          "start": 6.925,
+          "end": 7.42
+        }
+      ],
+      "camera": [
+        {
+          "move": "orbit",
+          "subject": "teacher",
+          "azimuth": -10,
+          "azimuthTo": 16,
+          "elevation": 4,
+          "elevationTo": 3,
+          "size": "full",
+          "sizeTo": "full",
+          "fov": 50,
+          "fovTo": 46,
+          "headroom": 0.26,
+          "dur": 1.8,
+          "blend": 0.65
+        },
+        {
+          "move": "orbit",
+          "subject": {
+            "set": "classroom",
+            "x": 0.0,
+            "z": -2.4,
+            "h": 5.4
+          },
+          "azimuth": 16,
+          "azimuthTo": -14,
+          "elevation": 5,
+          "elevationTo": 5,
+          "size": "wide",
+          "sizeTo": "full",
+          "fov": 54,
+          "fovTo": 50,
+          "headroom": 0.26,
+          "dur": 1.9,
+          "blend": 0.65
+        },
+        {
+          "move": "orbit",
+          "subject": "leo",
+          "azimuth": -14,
+          "azimuthTo": 18,
+          "elevation": 5,
+          "elevationTo": 4,
+          "size": "full",
+          "sizeTo": "full",
+          "fov": 50,
+          "fovTo": 48,
+          "headroom": 0.26,
+          "dur": 1.9,
+          "blend": 0.65
+        }
+      ],
+      "actors": [
+        {
+          "id": "teacher",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "shout_call",
+              "expr": "shock",
+              "mouth": "talk",
+              "forward": [
+                0.25,
+                0,
+                0.97
+              ]
+            },
+            {
+              "at": 2.0,
+              "action": "talk_plead",
+              "expr": "neutral",
+              "mouth": "talk",
+              "forward": [
+                0.25,
+                0,
+                0.97
+              ]
+            },
+            {
+              "at": 3.8,
+              "action": "point_explain",
+              "expr": "excited",
+              "mouth": "talk",
+              "forward": [
+                0.25,
+                0,
+                0.97
+              ]
+            }
+          ]
+        },
+        {
+          "id": "leo",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "hands_up",
+              "expr": "shock",
+              "forward": [
+                -0.25,
+                0,
+                0.97
+              ]
+            },
+            {
+              "at": 2.0,
+              "action": "walk",
+              "to": {
+                "set": "classroom",
+                "x": 1.4,
+                "z": -1.4
+              },
+              "expr": "neutral"
+            },
+            {
+              "at": 3.8,
+              "action": "talk_plead",
+              "expr": "neutral",
+              "mouth": "talk",
+              "forward": [
+                -0.25,
+                0,
+                0.97
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "start": 7.5,
+      "end": 14.0,
+      "set": "campus_yard",
+      "label": "30 Years Earlier",
+      "mood": "sadness",
+      "filter": "retro_tv",
+      "words": [
+        "THIRTY",
+        "YEARS",
+        "EARLIER",
+        "BY",
+        "THAT",
+        "BENCH",
+        "HER",
+        "MENTOR",
+        "CALLED",
+        "FOLLOW",
+        "ME"
+      ],
+      "wordTimings": [
+        {
+          "word": "THIRTY",
+          "start": 7.58,
+          "end": 8.265
+        },
+        {
+          "word": "YEARS",
+          "start": 8.265,
+          "end": 8.865
+        },
+        {
+          "word": "EARLIER",
+          "start": 8.865,
+          "end": 9.636
+        },
+        {
+          "word": "BY",
+          "start": 9.636,
+          "end": 9.979
+        },
+        {
+          "word": "THAT",
+          "start": 9.979,
+          "end": 10.493
+        },
+        {
+          "word": "BENCH",
+          "start": 10.493,
+          "end": 11.093
+        },
+        {
+          "word": "HER",
+          "start": 11.093,
+          "end": 11.521
+        },
+        {
+          "word": "MENTOR",
+          "start": 11.521,
+          "end": 12.206
+        },
+        {
+          "word": "CALLED",
+          "start": 12.206,
+          "end": 12.892
+        },
+        {
+          "word": "FOLLOW",
+          "start": 12.892,
+          "end": 13.577
+        },
+        {
+          "word": "ME",
+          "start": 13.577,
+          "end": 13.92
+        }
+      ],
+      "camera": [
+        {
+          "move": "fade",
+          "subject": {
+            "set": "campus_yard",
+            "x": 0.6,
+            "z": -8.6,
+            "h": 5.4
+          },
+          "azimuth": 20,
+          "elevation": 6,
+          "size": "full",
+          "fov": 54,
+          "headroom": 0.24,
+          "dur": 0.5
+        },
+        {
+          "move": "orbit",
+          "subject": {
+            "set": "campus_yard",
+            "x": 0.6,
+            "z": -8.6,
+            "h": 5.4
+          },
+          "azimuth": 20,
+          "azimuthTo": -14,
+          "elevation": 6,
+          "elevationTo": 5,
+          "size": "full",
+          "sizeTo": "full",
+          "fov": 54,
+          "fovTo": 50,
+          "headroom": 0.24,
+          "dur": 3.0,
+          "blend": 0.75
+        },
+        {
+          "move": "orbit",
+          "subject": "mentor",
+          "azimuth": -14,
+          "azimuthTo": 16,
+          "elevation": 5,
+          "elevationTo": 4,
+          "size": "full",
+          "sizeTo": "full",
+          "fov": 50,
+          "fovTo": 48,
+          "headroom": 0.26,
+          "dur": 3.0,
+          "blend": 0.75
+        }
+      ],
+      "actors": [
+        {
+          "id": "mentor",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "walk",
+              "to": {
+                "set": "campus_yard",
+                "x": 0.0,
+                "z": -8.2
+              },
+              "expr": "neutral"
+            },
+            {
+              "at": 2.2,
+              "action": "talk_plead",
+              "expr": "sad",
+              "mouth": "talk",
+              "forward": [
+                -0.15,
+                0,
+                0.99
+              ]
+            },
+            {
+              "at": 4.2,
+              "action": "shout_call",
+              "expr": "excited",
+              "mouth": "talk",
+              "forward": [
+                0.15,
+                0,
+                0.99
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "start": 14.0,
+      "end": 18.2,
+      "set": "classroom",
+      "label": "Every Kid Safe",
+      "mood": "positive",
+      "flashAt": 16.55,
+      "words": [
+        "AND",
+        "TODAY",
+        "EVERY",
+        "KID",
+        "WALKED",
+        "OUT",
+        "SAFE!"
+      ],
+      "highlight": "SAFE!",
+      "wordTimings": [
+        {
+          "word": "AND",
+          "start": 14.15,
+          "end": 14.45
+        },
+        {
+          "word": "TODAY",
+          "start": 14.45,
+          "end": 14.9
+        },
+        {
+          "word": "EVERY",
+          "start": 14.9,
+          "end": 15.3
+        },
+        {
+          "word": "KID",
+          "start": 15.3,
+          "end": 15.65
+        },
+        {
+          "word": "WALKED",
+          "start": 15.65,
+          "end": 16.05
+        },
+        {
+          "word": "OUT",
+          "start": 16.05,
+          "end": 16.4
+        },
+        {
+          "word": "SAFE!",
+          "start": 16.6,
+          "end": 18.05
+        }
+      ],
+      "reveal": {
+        "word": "SAFE!",
+        "subject": "teacher",
+        "lead": 0.45,
+        "camera": {
+          "size": "full",
+          "sizeTo": "medium",
+          "azimuth": 18,
+          "azimuthTo": 8,
+          "elevation": 5,
+          "elevationTo": 3,
+          "fov": 48,
+          "fovTo": 40,
+          "headroom": 0.24,
+          "duration": 0.45
+        }
+      },
+      "camera": [
+        {
+          "move": "fade",
+          "subject": {
+            "set": "classroom",
+            "x": 0.0,
+            "z": -2.2,
+            "h": 5.4
+          },
+          "azimuth": 22,
+          "elevation": 5,
+          "size": "wide",
+          "fov": 54,
+          "headroom": 0.26,
+          "dur": 0.5
+        },
+        {
+          "move": "orbit",
+          "subject": {
+            "set": "classroom",
+            "x": 0.0,
+            "z": -2.2,
+            "h": 5.4
+          },
+          "azimuth": 22,
+          "azimuthTo": 14,
+          "elevation": 5,
+          "elevationTo": 4,
+          "size": "wide",
+          "sizeTo": "full",
+          "fov": 54,
+          "fovTo": 48,
+          "headroom": 0.26,
+          "dur": 3.7,
+          "blend": 0.75
+        }
+      ],
+      "actors": [
+        {
+          "id": "teacher",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "talk_plead",
+              "expr": "happy",
+              "mouth": "talk",
+              "forward": [
+                0.2,
+                0,
+                0.98
+              ]
+            },
+            {
+              "at": 2.2,
+              "action": "cheer",
+              "expr": "excited",
+              "forward": [
+                0.2,
+                0,
+                0.98
+              ]
+            }
+          ]
+        },
+        {
+          "id": "leo",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "point_explain",
+              "expr": "happy",
+              "forward": [
+                -0.25,
+                0,
+                0.97
+              ]
+            },
+            {
+              "at": 2.2,
+              "action": "cheer",
+              "expr": "excited",
+              "forward": [
+                -0.25,
+                0,
+                0.97
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "start": 18.2,
+      "end": 22.0,
+      "set": "classroom",
+      "label": "Courage Passed On",
+      "mood": "positive",
+      "words": [
+        "COURAGE",
+        "ALWAYS",
+        "GETS",
+        "PASSED",
+        "ON"
+      ],
+      "wordTimings": [
+        {
+          "word": "COURAGE",
+          "start": 18.28,
+          "end": 19.216
+        },
+        {
+          "word": "ALWAYS",
+          "start": 19.216,
+          "end": 20.048
+        },
+        {
+          "word": "GETS",
+          "start": 20.048,
+          "end": 20.672
+        },
+        {
+          "word": "PASSED",
+          "start": 20.672,
+          "end": 21.504
+        },
+        {
+          "word": "ON",
+          "start": 21.504,
+          "end": 21.92
+        }
+      ],
+      "camera": [
+        {
+          "move": "pull_back",
+          "subject": {
+            "set": "classroom",
+            "x": 0.0,
+            "z": -1.8,
+            "h": 5.8
+          },
+          "azimuth": 12,
+          "azimuthTo": -24,
+          "elevation": 4,
+          "elevationTo": 7,
+          "size": "full",
+          "sizeTo": "wide",
+          "fov": 50,
+          "fovTo": 58,
+          "headroom": 0.28,
+          "dur": 3.8,
+          "blend": 0.9
+        }
+      ],
+      "actors": [
+        {
+          "id": "teacher",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "talk_plead",
+              "expr": "happy",
+              "mouth": "talk",
+              "forward": [
+                0.15,
+                0,
+                0.99
+              ]
+            },
+            {
+              "at": 1.9,
+              "action": "cheer",
+              "expr": "happy",
+              "forward": [
+                0.15,
+                0,
+                0.99
+              ]
+            }
+          ]
+        },
+        {
+          "id": "leo",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "cheer",
+              "expr": "excited",
+              "forward": [
+                -0.2,
+                0,
+                0.98
+              ]
+            },
+            {
+              "at": 2.0,
+              "action": "point_explain",
+              "expr": "happy",
+              "forward": [
+                -0.2,
+                0,
+                0.98
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1251 @@
+{
+  "version": 2,
+  "title": "The $3.5M Subway Busker (Joshua Bell, 2007)",
+  "fps": 24,
+  "duration": 26.0,
+  "aspect": "9:16",
+  "allowRepeatedWords": [
+    "the",
+    "a",
+    "he",
+    "his",
+    "to",
+    "in",
+    "by",
+    "case"
+  ],
+  "idea": {
+    "premise": "In January 2007, world-renowned violinist Joshua Bell played a $3.5M Stradivarius incognito in a Washington D.C. Metro station during rush hour\u2014over a thousand commuters walked past and only one child stopped, earning $32 just days after selling out Symphony Hall.",
+    "world": "A vaulted, sunlit checker-tiled Washington D.C. Metro concourse with benches, clock, ticket machines, and rushing commuters, transitioning to a soaring skylit wood-planked Symphony Hall stage with a grand piano and cheering crowd.",
+    "signature": "100% present-day IRL contrast (zero forced flashback) with exact noun-and-verb screen sync, rich 8-prop station scenery, and dramatic_stage $3.5M reveal"
+  },
+  "sets": {
+    "metro_concourse": {
+      "label": "L'Enfant Plaza Metro (D.C.)",
+      "room": {
+        "size": [
+          22,
+          11.5,
+          24
+        ],
+        "wall": "#c7ccd4",
+        "floor": "#a6acb5",
+        "ceiling": "#8a929e",
+        "trim": "#4b5563",
+        "arch": "vault",
+        "floorPattern": "checker",
+        "windows": "right",
+        "windowSky": "#9cd0f5",
+        "windowTrees": "#6f9c5e",
+        "lighting": "daylight",
+        "sunbeam": true
+      },
+      "extras": [
+        {
+          "archetype": "bystander_sweater",
+          "x": -6.2,
+          "z": -5.8,
+          "action": "walk",
+          "expr": "neutral",
+          "forward": [
+            0.3,
+            0,
+            0.95
+          ]
+        },
+        {
+          "archetype": "chef_apron",
+          "x": 6.4,
+          "z": -4.6,
+          "action": "point_explain",
+          "expr": "neutral",
+          "forward": [
+            -0.35,
+            0,
+            0.94
+          ]
+        }
+      ],
+      "props": [
+        {
+          "type": "bench",
+          "at": [
+            -3.4,
+            0,
+            -5.6
+          ],
+          "rot": 15,
+          "id": "metro_bench"
+        },
+        {
+          "type": "clock",
+          "at": [
+            0.0,
+            0,
+            -11.6
+          ],
+          "id": "metro_clock"
+        },
+        {
+          "type": "vending",
+          "at": [
+            -8.8,
+            0,
+            -6.2
+          ],
+          "rot": 90
+        },
+        {
+          "type": "sign",
+          "at": [
+            4.6,
+            0,
+            -8.8
+          ],
+          "rot": -15
+        },
+        {
+          "type": "lamppost",
+          "at": [
+            7.8,
+            0,
+            -2.2
+          ]
+        },
+        {
+          "type": "cabinet",
+          "at": [
+            -8.8,
+            0,
+            1.8
+          ],
+          "rot": 90
+        },
+        {
+          "type": "plant",
+          "at": [
+            8.4,
+            0,
+            -8.4
+          ]
+        },
+        {
+          "type": "briefcase",
+          "at": [
+            -0.8,
+            0,
+            -4.0
+          ],
+          "id": "open_case"
+        }
+      ]
+    },
+    "symphony_hall": {
+      "label": "Boston Symphony Hall",
+      "room": {
+        "size": [
+          22,
+          12.5,
+          22
+        ],
+        "wall": "#3c2e38",
+        "floor": "#9e7752",
+        "ceiling": "#281e26",
+        "trim": "#7c5e42",
+        "arch": "gallery",
+        "floorPattern": "planks",
+        "skylight": true,
+        "lighting": "dramatic_stage",
+        "sunbeam": true
+      },
+      "door": false,
+      "extras": [
+        {
+          "archetype": "parent_tall",
+          "x": -5.6,
+          "z": -5.2,
+          "action": "cheer",
+          "expr": "happy",
+          "forward": [
+            0.3,
+            0,
+            0.95
+          ]
+        },
+        {
+          "archetype": "parent_curly",
+          "x": 5.6,
+          "z": -5.0,
+          "action": "cheer",
+          "expr": "happy",
+          "forward": [
+            -0.3,
+            0,
+            0.95
+          ]
+        },
+        {
+          "archetype": "aunt_young",
+          "x": -6.2,
+          "z": -1.4,
+          "action": "cheer",
+          "expr": "excited",
+          "forward": [
+            0.4,
+            0,
+            0.92
+          ]
+        },
+        {
+          "archetype": "officer_young",
+          "x": 6.4,
+          "z": -1.2,
+          "action": "cheer",
+          "expr": "happy",
+          "forward": [
+            -0.4,
+            0,
+            0.92
+          ]
+        }
+      ],
+      "props": [
+        {
+          "type": "piano",
+          "at": [
+            -2.8,
+            0,
+            -7.4
+          ],
+          "rot": 22,
+          "id": "hall_piano"
+        },
+        {
+          "type": "podium",
+          "at": [
+            2.4,
+            0,
+            -6.4
+          ],
+          "id": "hall_podium"
+        },
+        {
+          "type": "spotlight",
+          "at": [
+            -6.4,
+            0,
+            -8.2
+          ],
+          "rot": 35,
+          "id": "hall_spot"
+        },
+        {
+          "type": "speaker",
+          "at": [
+            7.2,
+            0,
+            -7.4
+          ],
+          "rot": -25
+        },
+        {
+          "type": "mic_stand",
+          "at": [
+            1.8,
+            0,
+            -4.8
+          ]
+        },
+        {
+          "type": "picture",
+          "at": [
+            0.0,
+            0,
+            -10.7
+          ]
+        },
+        {
+          "type": "plant",
+          "at": [
+            7.8,
+            0,
+            -2.4
+          ]
+        }
+      ]
+    }
+  },
+  "cast": {
+    "bell": {
+      "archetype": "bystander_cap",
+      "start": {
+        "set": "metro_concourse",
+        "x": -0.6,
+        "z": -6.2
+      },
+      "forward": [
+        0.1,
+        0,
+        0.99
+      ],
+      "visibility": [
+        {
+          "from": 0.0,
+          "to": 17.4
+        }
+      ]
+    },
+    "commuter_a": {
+      "archetype": "commuter_coat",
+      "start": {
+        "set": "metro_concourse",
+        "x": -4.8,
+        "z": -2.8
+      },
+      "forward": [
+        0.55,
+        0,
+        0.84
+      ],
+      "visibility": [
+        {
+          "from": 0.0,
+          "to": 17.4
+        }
+      ]
+    },
+    "commuter_b": {
+      "archetype": "doctor_coat",
+      "start": {
+        "set": "metro_concourse",
+        "x": 4.8,
+        "z": -4.2
+      },
+      "forward": [
+        -0.55,
+        0,
+        0.84
+      ],
+      "visibility": [
+        {
+          "from": 0.0,
+          "to": 17.4
+        }
+      ]
+    },
+    "boy": {
+      "archetype": "kid_striped",
+      "start": {
+        "set": "metro_concourse",
+        "x": 3.8,
+        "z": -6.8
+      },
+      "forward": [
+        -0.35,
+        0,
+        0.94
+      ],
+      "visibility": [
+        {
+          "from": 0.0,
+          "to": 17.4
+        }
+      ]
+    },
+    "bell_stage": {
+      "archetype": "mayor_presenter",
+      "start": {
+        "set": "symphony_hall",
+        "x": 0.2,
+        "z": -5.2
+      },
+      "forward": [
+        0.0,
+        0,
+        1.0
+      ],
+      "visibility": [
+        {
+          "from": 17.0,
+          "to": 26.0
+        }
+      ]
+    }
+  },
+  "props": [
+    {
+      "id": "stradivarius",
+      "type": "guitar",
+      "heldBy": "bell",
+      "hand": "L"
+    }
+  ],
+  "beats": [
+    {
+      "start": 0.0,
+      "end": 3.8,
+      "set": "metro_concourse",
+      "label": "Incognito in the Metro",
+      "mood": "neutral",
+      "words": [
+        "AT",
+        "THE",
+        "SUBWAY",
+        "BENCH",
+        "BY",
+        "THE",
+        "CLOCK",
+        "HE",
+        "PLAYED"
+      ],
+      "wordTimings": [
+        {
+          "word": "AT",
+          "start": 0.08,
+          "end": 0.36
+        },
+        {
+          "word": "THE",
+          "start": 0.36,
+          "end": 0.71
+        },
+        {
+          "word": "SUBWAY",
+          "start": 0.71,
+          "end": 1.27
+        },
+        {
+          "word": "BENCH",
+          "start": 1.27,
+          "end": 1.76
+        },
+        {
+          "word": "BY",
+          "start": 1.76,
+          "end": 2.04
+        },
+        {
+          "word": "THE",
+          "start": 2.04,
+          "end": 2.39
+        },
+        {
+          "word": "CLOCK",
+          "start": 2.39,
+          "end": 2.88
+        },
+        {
+          "word": "HE",
+          "start": 2.88,
+          "end": 3.16
+        },
+        {
+          "word": "PLAYED",
+          "start": 3.16,
+          "end": 3.72
+        }
+      ],
+      "camera": [
+        {
+          "move": "push",
+          "subject": {
+            "set": "metro_concourse",
+            "x": -0.8,
+            "z": -5.6,
+            "h": 5.4
+          },
+          "azimuth": -16,
+          "azimuthTo": 10,
+          "elevation": 6,
+          "elevationTo": 4,
+          "size": "wide",
+          "sizeTo": "full",
+          "fov": 56,
+          "fovTo": 50,
+          "headroom": 0.26,
+          "dur": 1.9,
+          "blend": 0.45
+        },
+        {
+          "move": "orbit",
+          "subject": "bell",
+          "azimuth": 10,
+          "azimuthTo": -14,
+          "elevation": 4,
+          "elevationTo": 3,
+          "size": "full",
+          "sizeTo": "full",
+          "fov": 50,
+          "fovTo": 46,
+          "headroom": 0.24,
+          "dur": 1.9,
+          "blend": 0.65
+        }
+      ],
+      "actors": [
+        {
+          "id": "bell",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "hold_prop",
+              "expr": "neutral",
+              "forward": [
+                0.1,
+                0,
+                0.99
+              ]
+            },
+            {
+              "at": 1.9,
+              "action": "inspect_magnifier",
+              "expr": "happy",
+              "forward": [
+                0.1,
+                0,
+                0.99
+              ]
+            }
+          ]
+        },
+        {
+          "id": "commuter_a",
+          "action": "walk",
+          "to": {
+            "set": "metro_concourse",
+            "x": -2.2,
+            "z": -2.2
+          },
+          "expr": "neutral"
+        },
+        {
+          "id": "commuter_b",
+          "action": "walk",
+          "to": {
+            "set": "metro_concourse",
+            "x": 2.6,
+            "z": -1.6
+          },
+          "expr": "neutral"
+        },
+        {
+          "id": "boy",
+          "action": "walk",
+          "to": {
+            "set": "metro_concourse",
+            "x": 2.8,
+            "z": -5.6
+          },
+          "expr": "neutral"
+        }
+      ]
+    },
+    {
+      "start": 3.8,
+      "end": 8.6,
+      "set": "metro_concourse",
+      "label": "Ignored by Rush Hour",
+      "mood": "sadness",
+      "words": [
+        "OVER",
+        "A",
+        "THOUSAND",
+        "COMMUTERS",
+        "WALKED",
+        "RIGHT",
+        "PAST",
+        "HIS",
+        "CASE"
+      ],
+      "wordTimings": [
+        {
+          "word": "OVER",
+          "start": 3.88,
+          "end": 4.322
+        },
+        {
+          "word": "A",
+          "start": 4.322,
+          "end": 4.617
+        },
+        {
+          "word": "THOUSAND",
+          "start": 4.617,
+          "end": 5.353
+        },
+        {
+          "word": "COMMUTERS",
+          "start": 5.353,
+          "end": 6.163
+        },
+        {
+          "word": "WALKED",
+          "start": 6.163,
+          "end": 6.752
+        },
+        {
+          "word": "RIGHT",
+          "start": 6.752,
+          "end": 7.268
+        },
+        {
+          "word": "PAST",
+          "start": 7.268,
+          "end": 7.71
+        },
+        {
+          "word": "HIS",
+          "start": 7.71,
+          "end": 8.078
+        },
+        {
+          "word": "CASE",
+          "start": 8.078,
+          "end": 8.52
+        }
+      ],
+      "camera": [
+        {
+          "move": "orbit",
+          "subject": {
+            "set": "metro_concourse",
+            "x": 0.0,
+            "z": -3.2,
+            "h": 5.4
+          },
+          "azimuth": -14,
+          "azimuthTo": 18,
+          "elevation": 5,
+          "elevationTo": 5,
+          "size": "wide",
+          "sizeTo": "wide",
+          "fov": 56,
+          "fovTo": 54,
+          "headroom": 0.26,
+          "dur": 2.4,
+          "blend": 0.75
+        },
+        {
+          "move": "orbit",
+          "subject": {
+            "set": "metro_concourse",
+            "x": -0.4,
+            "z": -4.8,
+            "h": 5.6
+          },
+          "azimuth": 18,
+          "azimuthTo": -12,
+          "elevation": 6,
+          "elevationTo": 5,
+          "size": "wide",
+          "sizeTo": "wide",
+          "fov": 56,
+          "fovTo": 54,
+          "headroom": 0.3,
+          "dur": 2.4,
+          "blend": 0.75
+        }
+      ],
+      "actors": [
+        {
+          "id": "bell",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "hold_prop",
+              "expr": "neutral",
+              "forward": [
+                0.1,
+                0,
+                0.99
+              ]
+            },
+            {
+              "at": 2.4,
+              "action": "inspect_magnifier",
+              "expr": "sad",
+              "forward": [
+                0.1,
+                0,
+                0.99
+              ]
+            }
+          ]
+        },
+        {
+          "id": "commuter_a",
+          "action": "walk",
+          "to": {
+            "set": "metro_concourse",
+            "x": 1.8,
+            "z": 2.2
+          },
+          "expr": "neutral"
+        },
+        {
+          "id": "commuter_b",
+          "action": "walk",
+          "to": {
+            "set": "metro_concourse",
+            "x": -2.2,
+            "z": 2.6
+          },
+          "expr": "neutral"
+        },
+        {
+          "id": "boy",
+          "action": "walk",
+          "to": {
+            "set": "metro_concourse",
+            "x": 1.8,
+            "z": -4.2
+          },
+          "expr": "excited"
+        }
+      ]
+    },
+    {
+      "start": 8.6,
+      "end": 13.4,
+      "set": "metro_concourse",
+      "label": "Only One Child Stopped",
+      "mood": "positive",
+      "words": [
+        "ONLY",
+        "ONE",
+        "YOUNG",
+        "BOY",
+        "STOPPED",
+        "TO",
+        "LISTEN",
+        "IN",
+        "AWE"
+      ],
+      "wordTimings": [
+        {
+          "word": "ONLY",
+          "start": 8.68,
+          "end": 9.205
+        },
+        {
+          "word": "ONE",
+          "start": 9.205,
+          "end": 9.643
+        },
+        {
+          "word": "YOUNG",
+          "start": 9.643,
+          "end": 10.256
+        },
+        {
+          "word": "BOY",
+          "start": 10.256,
+          "end": 10.694
+        },
+        {
+          "word": "STOPPED",
+          "start": 10.694,
+          "end": 11.482
+        },
+        {
+          "word": "TO",
+          "start": 11.482,
+          "end": 11.832
+        },
+        {
+          "word": "LISTEN",
+          "start": 11.832,
+          "end": 12.532
+        },
+        {
+          "word": "IN",
+          "start": 12.532,
+          "end": 12.882
+        },
+        {
+          "word": "AWE",
+          "start": 12.882,
+          "end": 13.32
+        }
+      ],
+      "camera": [
+        {
+          "move": "orbit",
+          "subject": "face:boy",
+          "azimuth": -14,
+          "azimuthTo": 14,
+          "elevation": 3,
+          "elevationTo": 2,
+          "size": "medium",
+          "sizeTo": "full",
+          "fov": 44,
+          "fovTo": 48,
+          "headroom": 0.24,
+          "dur": 2.4,
+          "blend": 0.75
+        },
+        {
+          "move": "orbit",
+          "subject": {
+            "set": "metro_concourse",
+            "x": 0.6,
+            "z": -5.0,
+            "h": 5.4
+          },
+          "azimuth": 14,
+          "azimuthTo": -12,
+          "elevation": 5,
+          "elevationTo": 4,
+          "size": "full",
+          "sizeTo": "full",
+          "fov": 50,
+          "fovTo": 48,
+          "headroom": 0.26,
+          "dur": 2.4,
+          "blend": 0.75
+        }
+      ],
+      "actors": [
+        {
+          "id": "boy",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "gasp_recoil",
+              "expr": "shock",
+              "forward": [
+                -0.35,
+                0,
+                0.94
+              ]
+            },
+            {
+              "at": 1.8,
+              "action": "point_explain",
+              "expr": "excited",
+              "forward": [
+                -0.35,
+                0,
+                0.94
+              ]
+            },
+            {
+              "at": 3.4,
+              "action": "cheer",
+              "expr": "happy",
+              "forward": [
+                -0.25,
+                0,
+                0.97
+              ]
+            }
+          ]
+        },
+        {
+          "id": "bell",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "hold_prop",
+              "expr": "happy",
+              "forward": [
+                0.2,
+                0,
+                0.98
+              ]
+            },
+            {
+              "at": 2.4,
+              "action": "inspect_magnifier",
+              "expr": "happy",
+              "forward": [
+                0.2,
+                0,
+                0.98
+              ]
+            }
+          ]
+        },
+        {
+          "id": "commuter_a",
+          "action": "walk",
+          "to": {
+            "set": "metro_concourse",
+            "x": 4.2,
+            "z": 5.4
+          },
+          "expr": "neutral"
+        },
+        {
+          "id": "commuter_b",
+          "action": "walk",
+          "to": {
+            "set": "metro_concourse",
+            "x": -4.4,
+            "z": 5.8
+          },
+          "expr": "neutral"
+        }
+      ]
+    },
+    {
+      "start": 13.4,
+      "end": 17.2,
+      "set": "metro_concourse",
+      "label": "Just $32 in Tips",
+      "mood": "sadness",
+      "valuationFrom": 0,
+      "valuationTo": 32,
+      "words": [
+        "HE",
+        "EARNED",
+        "JUST",
+        "THIRTY",
+        "TWO",
+        "DOLLARS",
+        "TOTAL"
+      ],
+      "wordTimings": [
+        {
+          "word": "HE",
+          "start": 13.48,
+          "end": 13.79
+        },
+        {
+          "word": "EARNED",
+          "start": 13.79,
+          "end": 14.409
+        },
+        {
+          "word": "JUST",
+          "start": 14.409,
+          "end": 14.874
+        },
+        {
+          "word": "THIRTY",
+          "start": 14.874,
+          "end": 15.494
+        },
+        {
+          "word": "TWO",
+          "start": 15.494,
+          "end": 15.881
+        },
+        {
+          "word": "DOLLARS",
+          "start": 15.881,
+          "end": 16.578
+        },
+        {
+          "word": "TOTAL",
+          "start": 16.578,
+          "end": 17.12
+        }
+      ],
+      "camera": [
+        {
+          "move": "orbit",
+          "subject": "face:bell",
+          "azimuth": -12,
+          "azimuthTo": 14,
+          "elevation": 3,
+          "elevationTo": 2,
+          "size": "medium",
+          "sizeTo": "full",
+          "fov": 44,
+          "fovTo": 48,
+          "headroom": 0.24,
+          "dur": 3.8,
+          "blend": 0.75
+        }
+      ],
+      "actors": [
+        {
+          "id": "bell",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "hold_prop",
+              "expr": "sad",
+              "forward": [
+                0.1,
+                0,
+                0.99
+              ]
+            },
+            {
+              "at": 1.9,
+              "action": "inspect_magnifier",
+              "expr": "neutral",
+              "forward": [
+                0.1,
+                0,
+                0.99
+              ]
+            }
+          ]
+        },
+        {
+          "id": "boy",
+          "action": "talk_plead",
+          "expr": "happy",
+          "forward": [
+            -0.3,
+            0,
+            0.95
+          ]
+        }
+      ]
+    },
+    {
+      "start": 17.2,
+      "end": 22.4,
+      "set": "symphony_hall",
+      "label": "Sold-Out Symphony Hall",
+      "mood": "positive",
+      "lighting": "dramatic_stage",
+      "valuationFrom": 32,
+      "valuationTo": 3500000,
+      "flashAt": 20.85,
+      "words": [
+        "DAYS",
+        "BEFORE",
+        "BY",
+        "THE",
+        "PIANO",
+        "ON",
+        "STAGE",
+        "WORTH",
+        "MILLIONS!"
+      ],
+      "highlight": "MILLIONS!",
+      "wordTimings": [
+        {
+          "word": "DAYS",
+          "start": 17.4,
+          "end": 17.85
+        },
+        {
+          "word": "BEFORE",
+          "start": 17.85,
+          "end": 18.35
+        },
+        {
+          "word": "BY",
+          "start": 18.35,
+          "end": 18.6
+        },
+        {
+          "word": "THE",
+          "start": 18.6,
+          "end": 18.85
+        },
+        {
+          "word": "PIANO",
+          "start": 18.85,
+          "end": 19.45
+        },
+        {
+          "word": "ON",
+          "start": 19.45,
+          "end": 19.75
+        },
+        {
+          "word": "STAGE",
+          "start": 19.75,
+          "end": 20.3
+        },
+        {
+          "word": "WORTH",
+          "start": 20.3,
+          "end": 20.8
+        },
+        {
+          "word": "MILLIONS!",
+          "start": 20.9,
+          "end": 22.3
+        }
+      ],
+      "reveal": {
+        "word": "MILLIONS!",
+        "subject": "bell_stage",
+        "lead": 0.45,
+        "camera": {
+          "size": "full",
+          "sizeTo": "medium",
+          "azimuth": 14,
+          "azimuthTo": 4,
+          "elevation": 3,
+          "elevationTo": 1,
+          "fov": 44,
+          "fovTo": 36,
+          "headroom": 0.24,
+          "duration": 0.45
+        }
+      },
+      "camera": [
+        {
+          "move": "fade",
+          "subject": {
+            "set": "symphony_hall",
+            "x": -0.4,
+            "z": -5.4,
+            "h": 5.8
+          },
+          "azimuth": -16,
+          "elevation": 5,
+          "size": "wide",
+          "fov": 56,
+          "headroom": 0.28,
+          "dur": 0.5
+        },
+        {
+          "move": "orbit",
+          "subject": {
+            "set": "symphony_hall",
+            "x": -0.4,
+            "z": -5.4,
+            "h": 5.8
+          },
+          "azimuth": -16,
+          "azimuthTo": 14,
+          "elevation": 5,
+          "elevationTo": 3,
+          "size": "wide",
+          "sizeTo": "full",
+          "fov": 56,
+          "fovTo": 48,
+          "headroom": 0.28,
+          "dur": 4.7,
+          "blend": 0.75
+        }
+      ],
+      "actors": [
+        {
+          "id": "bell_stage",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "talk_plead",
+              "expr": "happy",
+              "mouth": "talk",
+              "forward": [
+                0.0,
+                0,
+                1.0
+              ]
+            },
+            {
+              "at": 2.6,
+              "action": "cheer",
+              "expr": "excited",
+              "forward": [
+                0.0,
+                0,
+                1.0
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "start": 22.4,
+      "end": 26.0,
+      "set": "symphony_hall",
+      "label": "Joshua Bell (2007)",
+      "mood": "positive",
+      "lighting": "dramatic_stage",
+      "valuation": 3500000,
+      "words": [
+        "NOBODY",
+        "KNEW",
+        "IT",
+        "WAS",
+        "JOSHUA",
+        "BELL"
+      ],
+      "wordTimings": [
+        {
+          "word": "NOBODY",
+          "start": 22.48,
+          "end": 23.224
+        },
+        {
+          "word": "KNEW",
+          "start": 23.224,
+          "end": 23.782
+        },
+        {
+          "word": "IT",
+          "start": 23.782,
+          "end": 24.154
+        },
+        {
+          "word": "WAS",
+          "start": 24.154,
+          "end": 24.618
+        },
+        {
+          "word": "JOSHUA",
+          "start": 24.618,
+          "end": 25.362
+        },
+        {
+          "word": "BELL",
+          "start": 25.362,
+          "end": 25.92
+        }
+      ],
+      "camera": [
+        {
+          "move": "pull_back",
+          "subject": {
+            "set": "symphony_hall",
+            "x": 0.0,
+            "z": -5.2,
+            "h": 6.0
+          },
+          "azimuth": 4,
+          "azimuthTo": -22,
+          "elevation": 2,
+          "elevationTo": 6,
+          "size": "full",
+          "sizeTo": "wide",
+          "fov": 44,
+          "fovTo": 56,
+          "headroom": 0.28,
+          "dur": 3.6,
+          "blend": 0.85
+        }
+      ],
+      "actors": [
+        {
+          "id": "bell_stage",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "point_explain",
+              "expr": "happy",
+              "forward": [
+                0.0,
+                0,
+                1.0
+              ]
+            },
+            {
+              "at": 1.8,
+              "action": "cheer",
+              "expr": "excited",
+              "forward": [
+                0.0,
+                0,
+                1.0
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

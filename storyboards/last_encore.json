@@ -1,0 +1,803 @@
+{
+  "version": 2,
+  "title": "The Last Encore",
+  "fps": 24,
+  "duration": 20.0,
+  "aspect": "9:16",
+  "splashAt": 13.35,
+  "allowRepeatedWords": [
+    "hall",
+    "her"
+  ],
+  "idea": {
+    "premise": "A nervous young musician hesitates outside a concert hall beside the courtyard fountain and statue, convinced nobody came\u2014until she opens the doors to a packed, cheering gallery hall.",
+    "world": "An open-air stone courtyard with a fountain and classical statue opening into a soaring, skylit wood-planked concert gallery.",
+    "signature": "open-air courtyard fountain and statue transition through tall doors into a skylit gallery hall bursting into color on PACKED!"
+  },
+  "sets": {
+    "courtyard": {
+      "label": "Twilight Courtyard",
+      "room": {
+        "size": [
+          26,
+          12.0,
+          22
+        ],
+        "exterior": true,
+        "floor": "#c9c2b2",
+        "floorPattern": "checker"
+      },
+      "extras": 0,
+      "props": [
+        {
+          "type": "fountain",
+          "at": [
+            -5.2,
+            0,
+            2.2
+          ],
+          "id": "plaza_fountain"
+        },
+        {
+          "type": "statue",
+          "at": [
+            5.0,
+            0,
+            -1.6
+          ],
+          "rot": -25,
+          "id": "plaza_statue"
+        },
+        {
+          "type": "lamppost",
+          "at": [
+            -6.8,
+            0,
+            -5.5
+          ]
+        },
+        {
+          "type": "lamppost",
+          "at": [
+            6.8,
+            0,
+            4.8
+          ]
+        },
+        {
+          "type": "bench",
+          "at": [
+            -6.4,
+            0,
+            6.4
+          ],
+          "rot": 60
+        },
+        {
+          "type": "tree",
+          "at": [
+            9.2,
+            0,
+            -6.4
+          ]
+        },
+        {
+          "type": "tree",
+          "at": [
+            -9.5,
+            0,
+            -4.2
+          ]
+        }
+      ]
+    },
+    "concert_hall": {
+      "label": "Grand Concert Gallery",
+      "room": {
+        "size": [
+          22,
+          12.5,
+          22
+        ],
+        "wall": "#e8dfd1",
+        "floor": "#9e7c58",
+        "ceiling": "#f5f0e6",
+        "trim": "#7c6248",
+        "arch": "gallery",
+        "floorPattern": "planks",
+        "skylight": true,
+        "sunbeam": true
+      },
+      "door": {
+        "width": 4.0,
+        "leafColor": "#6b4730"
+      },
+      "extras": [
+        {
+          "archetype": "student_boy",
+          "x": -6.2,
+          "z": 2.4,
+          "action": "cheer",
+          "expr": "happy",
+          "forward": [
+            0.45,
+            0,
+            0.89
+          ]
+        },
+        {
+          "archetype": "student_girl",
+          "x": 6.2,
+          "z": 2.0,
+          "action": "cheer",
+          "expr": "happy",
+          "forward": [
+            -0.45,
+            0,
+            0.89
+          ]
+        }
+      ],
+      "props": [
+        {
+          "type": "piano",
+          "at": [
+            -4.6,
+            0,
+            -4.8
+          ],
+          "rot": 25,
+          "id": "stage_piano"
+        },
+        {
+          "type": "mic_stand",
+          "at": [
+            0.0,
+            0,
+            -4.2
+          ],
+          "id": "stage_mic"
+        },
+        {
+          "type": "speaker",
+          "at": [
+            6.4,
+            0,
+            -5.8
+          ],
+          "rot": -25
+        },
+        {
+          "type": "spotlight",
+          "at": [
+            -6.6,
+            0,
+            -6.8
+          ],
+          "rot": 35
+        },
+        {
+          "type": "plant",
+          "at": [
+            7.6,
+            0,
+            -1.8
+          ]
+        },
+        {
+          "type": "picture",
+          "at": [
+            0.0,
+            0,
+            -10.7
+          ]
+        }
+      ]
+    }
+  },
+  "cast": {
+    "maya": {
+      "archetype": "girlfriend",
+      "start": {
+        "set": "courtyard",
+        "x": -0.8,
+        "z": 4.2
+      },
+      "forward": [
+        0.15,
+        0,
+        -0.99
+      ]
+    },
+    "mentor": {
+      "archetype": "principal",
+      "build": "broad_hero",
+      "start": {
+        "set": "concert_hall",
+        "x": -2.4,
+        "z": -1.2
+      },
+      "forward": [
+        0.25,
+        0,
+        0.97
+      ],
+      "visibility": [
+        {
+          "from": 9.2,
+          "to": 20.0
+        }
+      ]
+    },
+    "fan_a": {
+      "archetype": "aunt",
+      "start": {
+        "set": "concert_hall",
+        "x": 2.6,
+        "z": -1.6
+      },
+      "forward": [
+        -0.25,
+        0,
+        0.97
+      ],
+      "visibility": [
+        {
+          "from": 9.2,
+          "to": 20.0
+        }
+      ]
+    },
+    "fan_b": {
+      "archetype": "boyfriend",
+      "start": {
+        "set": "concert_hall",
+        "x": 4.4,
+        "z": 0.4
+      },
+      "forward": [
+        -0.4,
+        0,
+        0.92
+      ],
+      "visibility": [
+        {
+          "from": 9.2,
+          "to": 20.0
+        }
+      ]
+    }
+  },
+  "props": [
+    {
+      "id": "maya_guitar",
+      "type": "guitar",
+      "heldBy": "maya",
+      "hand": "L"
+    }
+  ],
+  "beats": [
+    {
+      "start": 0.0,
+      "end": 2.0,
+      "set": "courtyard",
+      "label": "Outside the Hall",
+      "mood": "sadness",
+      "words": [
+        "OUTSIDE",
+        "BY",
+        "THE",
+        "FOUNTAIN"
+      ],
+      "wordTimings": [
+        {
+          "word": "OUTSIDE",
+          "start": 0.08,
+          "end": 0.671
+        },
+        {
+          "word": "BY",
+          "start": 0.671,
+          "end": 0.934
+        },
+        {
+          "word": "THE",
+          "start": 0.934,
+          "end": 1.263
+        },
+        {
+          "word": "FOUNTAIN",
+          "start": 1.263,
+          "end": 1.92
+        }
+      ],
+      "camera": [
+        {
+          "move": "push",
+          "subject": "prop:plaza_fountain",
+          "azimuth": 32,
+          "azimuthTo": 18,
+          "elevation": 10,
+          "elevationTo": 6,
+          "size": "wide",
+          "sizeTo": "full",
+          "fov": 52,
+          "fovTo": 48,
+          "headroom": 0.22,
+          "dur": 2.0,
+          "blend": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "id": "maya",
+          "action": "hold_prop",
+          "forward": [
+            0.25,
+            0,
+            0.97
+          ],
+          "expr": "sad"
+        }
+      ]
+    },
+    {
+      "start": 2.0,
+      "end": 4.0,
+      "set": "courtyard",
+      "label": "The Marble Statue",
+      "mood": "sadness",
+      "words": [
+        "PAST",
+        "THE",
+        "MARBLE",
+        "STATUE"
+      ],
+      "wordTimings": [
+        {
+          "word": "PAST",
+          "start": 2.08,
+          "end": 2.489
+        },
+        {
+          "word": "THE",
+          "start": 2.489,
+          "end": 2.83
+        },
+        {
+          "word": "MARBLE",
+          "start": 2.83,
+          "end": 3.375
+        },
+        {
+          "word": "STATUE",
+          "start": 3.375,
+          "end": 3.92
+        }
+      ],
+      "camera": [
+        {
+          "move": "orbit",
+          "subject": "prop:plaza_statue",
+          "azimuth": -18,
+          "azimuthTo": 14,
+          "elevation": 6,
+          "elevationTo": 4,
+          "size": "full",
+          "sizeTo": "wide",
+          "fov": 48,
+          "fovTo": 50,
+          "headroom": 0.2,
+          "dur": 2.0,
+          "blend": 0.65
+        }
+      ],
+      "actors": [
+        {
+          "id": "maya",
+          "action": "walk_hold",
+          "to": {
+            "set": "courtyard",
+            "x": -0.4,
+            "z": -0.6
+          },
+          "expr": "sad"
+        }
+      ]
+    },
+    {
+      "start": 4.0,
+      "end": 7.2,
+      "set": "courtyard",
+      "label": "Second Thoughts",
+      "mood": "sadness",
+      "words": [
+        "SHE",
+        "THOUGHT",
+        "NOBODY",
+        "CAME",
+        "TONIGHT"
+      ],
+      "wordTimings": [
+        {
+          "word": "SHE",
+          "start": 4.08,
+          "end": 4.491
+        },
+        {
+          "word": "THOUGHT",
+          "start": 4.491,
+          "end": 5.23
+        },
+        {
+          "word": "NOBODY",
+          "start": 5.23,
+          "end": 5.888
+        },
+        {
+          "word": "CAME",
+          "start": 5.888,
+          "end": 6.381
+        },
+        {
+          "word": "TONIGHT",
+          "start": 6.381,
+          "end": 7.12
+        }
+      ],
+      "camera": [
+        {
+          "move": "orbit",
+          "subject": "maya",
+          "azimuth": 26,
+          "azimuthTo": -18,
+          "elevation": 5,
+          "elevationTo": 4,
+          "size": "full",
+          "sizeTo": "full",
+          "fov": 46,
+          "fovTo": 44,
+          "headroom": 0.22,
+          "dur": 3.2,
+          "blend": 0.75
+        }
+      ],
+      "actors": [
+        {
+          "id": "maya",
+          "action": "walk_hold",
+          "to": {
+            "set": "courtyard",
+            "x": -0.3,
+            "z": -6.8
+          },
+          "arriveAt": 6.5,
+          "actionAfter": "reach_door",
+          "expr": "sad"
+        }
+      ]
+    },
+    {
+      "start": 7.2,
+      "end": 10.5,
+      "set": "concert_hall",
+      "label": "Opening the Doors",
+      "mood": "neutral",
+      "door": [
+        {
+          "id": "courtyard>concert_hall",
+          "openAt": 6.4,
+          "closeAt": 11.4
+        }
+      ],
+      "words": [
+        "SHE",
+        "PUSHED",
+        "THE",
+        "DOORS",
+        "OPEN"
+      ],
+      "wordTimings": [
+        {
+          "word": "SHE",
+          "start": 7.28,
+          "end": 7.786
+        },
+        {
+          "word": "PUSHED",
+          "start": 7.786,
+          "end": 8.597
+        },
+        {
+          "word": "THE",
+          "start": 8.597,
+          "end": 9.103
+        },
+        {
+          "word": "DOORS",
+          "start": 9.103,
+          "end": 9.812
+        },
+        {
+          "word": "OPEN",
+          "start": 9.812,
+          "end": 10.42
+        }
+      ],
+      "camera": [
+        {
+          "move": "through_door",
+          "subject": "maya",
+          "azimuth": 16,
+          "azimuthTo": 20,
+          "elevation": 4,
+          "size": "wide",
+          "sizeTo": "full",
+          "fov": 54,
+          "headroom": 0.24,
+          "dur": 3.3
+        }
+      ],
+      "actors": [
+        {
+          "id": "maya",
+          "action": "walk_hold",
+          "to": {
+            "set": "courtyard",
+            "x": -0.2,
+            "z": -9.2
+          },
+          "expr": "neutral"
+        }
+      ]
+    },
+    {
+      "start": 10.5,
+      "end": 15.5,
+      "set": "concert_hall",
+      "label": "A Packed Gallery",
+      "mood": "positive",
+      "flashAt": 13.85,
+      "words": [
+        "THE",
+        "PIANO",
+        "WAITED",
+        "THE",
+        "HALL",
+        "WAS",
+        "PACKED!"
+      ],
+      "highlight": "PACKED!",
+      "wordTimings": [
+        {
+          "word": "THE",
+          "start": 10.6,
+          "end": 10.9
+        },
+        {
+          "word": "PIANO",
+          "start": 10.9,
+          "end": 11.6
+        },
+        {
+          "word": "WAITED",
+          "start": 11.6,
+          "end": 12.25
+        },
+        {
+          "word": "THE",
+          "start": 12.25,
+          "end": 12.5
+        },
+        {
+          "word": "HALL",
+          "start": 12.5,
+          "end": 13.0
+        },
+        {
+          "word": "WAS",
+          "start": 13.0,
+          "end": 13.45
+        },
+        {
+          "word": "PACKED!",
+          "start": 13.9,
+          "end": 15.35
+        }
+      ],
+      "reveal": {
+        "word": "PACKED!",
+        "subject": {
+          "set": "concert_hall",
+          "x": 0.6,
+          "z": -1.2,
+          "h": 5.8
+        },
+        "lead": 0.45,
+        "camera": {
+          "size": "wide",
+          "sizeTo": "wide",
+          "azimuth": 18,
+          "azimuthTo": 8,
+          "elevation": 5,
+          "elevationTo": 4,
+          "fov": 54,
+          "fovTo": 50,
+          "headroom": 0.28,
+          "duration": 0.45
+        }
+      },
+      "camera": [
+        {
+          "move": "orbit",
+          "subject": "prop:stage_piano",
+          "azimuth": 28,
+          "azimuthTo": 18,
+          "elevation": 6,
+          "elevationTo": 5,
+          "size": "wide",
+          "sizeTo": "wide",
+          "fov": 54,
+          "fovTo": 52,
+          "headroom": 0.24,
+          "dur": 5.0,
+          "blend": 0.9
+        }
+      ],
+      "actors": [
+        {
+          "id": "maya",
+          "action": "walk_hold",
+          "to": {
+            "set": "concert_hall",
+            "x": -0.2,
+            "z": 5.2
+          },
+          "arriveAt": 13.2,
+          "actionAfter": "hold_prop",
+          "forward": [
+            0.1,
+            0,
+            -0.99
+          ],
+          "expr": "neutral",
+          "exprAfter": "shock",
+          "exprAt": 13.4
+        },
+        {
+          "id": "mentor",
+          "action": "cheer",
+          "expr": "happy"
+        },
+        {
+          "id": "fan_a",
+          "action": "cheer",
+          "expr": "happy"
+        },
+        {
+          "id": "fan_b",
+          "action": "cheer",
+          "expr": "excited"
+        }
+      ]
+    },
+    {
+      "start": 15.5,
+      "end": 20.0,
+      "set": "concert_hall",
+      "label": "Standing Ovation",
+      "mood": "positive",
+      "words": [
+        "EVERY",
+        "SEAT",
+        "WAS",
+        "FILLED",
+        "FOR",
+        "HER"
+      ],
+      "wordTimings": [
+        {
+          "word": "EVERY",
+          "start": 15.58,
+          "end": 16.424
+        },
+        {
+          "word": "SEAT",
+          "start": 16.424,
+          "end": 17.147
+        },
+        {
+          "word": "WAS",
+          "start": 17.147,
+          "end": 17.75
+        },
+        {
+          "word": "FILLED",
+          "start": 17.75,
+          "end": 18.714
+        },
+        {
+          "word": "FOR",
+          "start": 18.714,
+          "end": 19.317
+        },
+        {
+          "word": "HER",
+          "start": 19.317,
+          "end": 19.92
+        }
+      ],
+      "camera": [
+        {
+          "move": "orbit",
+          "subject": "maya",
+          "azimuth": 28,
+          "azimuthTo": -14,
+          "elevation": 5,
+          "elevationTo": 4,
+          "size": "full",
+          "sizeTo": "full",
+          "fov": 48,
+          "fovTo": 50,
+          "headroom": 0.26,
+          "dur": 2.1,
+          "blend": 0.9
+        },
+        {
+          "move": "pull_back",
+          "subject": {
+            "set": "concert_hall",
+            "x": 0.0,
+            "z": 0.2,
+            "h": 6.4
+          },
+          "azimuth": -12,
+          "azimuthTo": 18,
+          "elevation": 5,
+          "elevationTo": 7,
+          "size": "wide",
+          "sizeTo": "wide",
+          "fov": 56,
+          "fovTo": 54,
+          "headroom": 0.3,
+          "dur": 2.4,
+          "blend": 0.9
+        }
+      ],
+      "actors": [
+        {
+          "id": "maya",
+          "action": "walk_hold",
+          "to": {
+            "set": "concert_hall",
+            "x": -0.2,
+            "z": 2.2
+          },
+          "arriveAt": 17.6,
+          "actionAfter": "hold_prop",
+          "forward": [
+            0.15,
+            0,
+            0.99
+          ],
+          "expr": "excited"
+        },
+        {
+          "id": "mentor",
+          "action": "cheer",
+          "expr": "happy"
+        },
+        {
+          "id": "fan_a",
+          "action": "cheer",
+          "expr": "happy"
+        },
+        {
+          "id": "fan_b",
+          "action": "cheer",
+          "expr": "excited"
+        }
+      ]
+    }
+  ]
+}

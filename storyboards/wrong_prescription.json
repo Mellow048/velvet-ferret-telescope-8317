@@ -1,0 +1,1081 @@
+{
+  "version": 2,
+  "title": "The Wrong Prescription",
+  "fps": 24,
+  "duration": 22.0,
+  "aspect": "9:16",
+  "splashAt": 15.35,
+  "allowRepeatedWords": [
+    "dose",
+    "nurse",
+    "bottle",
+    "ward"
+  ],
+  "idea": {
+    "premise": "A hospital pharmacist catches a lethal dosage error on a lab chart and sprints down the clinic corridor to intercept a nurse before she gives the bottle to a patient.",
+    "world": "A hospital pharmacy lab connected through a tiled clinic corridor to an elderly patient's hospital ward.",
+    "signature": "shared-lane corridor sprint ends with the nurse dropping the lethal bottle on the ward floor as color splashes in"
+  },
+  "sets": {
+    "pharmacy": {
+      "label": "Hospital Pharmacy Lab",
+      "room": {
+        "size": [
+          15,
+          9.5,
+          16
+        ],
+        "wall": "#d6e2e8",
+        "floor": "#b4c0c7",
+        "ceiling": "#eef3f6",
+        "sunbeam": true
+      },
+      "extras": [
+        {
+          "archetype": "vendor",
+          "x": 4.2,
+          "z": 2.6,
+          "action": "point_desk",
+          "expr": "neutral",
+          "forward": [
+            -0.65,
+            0,
+            0.76
+          ]
+        }
+      ],
+      "props": [
+        {
+          "type": "table",
+          "at": [
+            -4.4,
+            0,
+            -1.8
+          ],
+          "rot": 90,
+          "id": "lab_table"
+        },
+        {
+          "type": "microscope",
+          "on": "lab_table",
+          "offset": [
+            0.0,
+            0.3
+          ],
+          "id": "lab_microscope"
+        },
+        {
+          "type": "clipboard",
+          "on": "lab_table",
+          "offset": [
+            0.1,
+            -0.7
+          ]
+        },
+        {
+          "type": "cabinet",
+          "at": [
+            -5.8,
+            0,
+            4.4
+          ],
+          "rot": 90
+        },
+        {
+          "type": "fridge",
+          "at": [
+            5.8,
+            0,
+            -4.6
+          ],
+          "rot": -90
+        },
+        {
+          "type": "clock",
+          "at": [
+            0.0,
+            0,
+            7.6
+          ],
+          "rot": 180
+        },
+        {
+          "type": "plant",
+          "at": [
+            5.8,
+            0,
+            5.4
+          ]
+        }
+      ]
+    },
+    "clinic_hall": {
+      "label": "Clinic Corridor",
+      "room": {
+        "size": [
+          14,
+          9.5,
+          16
+        ],
+        "wall": "#c2d4de",
+        "floor": "#8d9ea8",
+        "ceiling": "#e4ecef",
+        "sunbeam": false
+      },
+      "door": {
+        "width": 3.6,
+        "leafColor": "#5c7a8c"
+      },
+      "extras": 0,
+      "props": [
+        {
+          "type": "gurney",
+          "at": [
+            -5.4,
+            0,
+            2.2
+          ]
+        },
+        {
+          "type": "cabinet",
+          "at": [
+            5.6,
+            0,
+            3.4
+          ],
+          "rot": -90
+        },
+        {
+          "type": "bench",
+          "at": [
+            -5.6,
+            0,
+            -4.2
+          ],
+          "rot": 90
+        },
+        {
+          "type": "sign",
+          "at": [
+            5.5,
+            0,
+            -4.6
+          ],
+          "rot": -90,
+          "id": "ward_sign"
+        },
+        {
+          "type": "clock",
+          "at": [
+            0.0,
+            0,
+            7.6
+          ],
+          "rot": 180
+        }
+      ]
+    },
+    "patient_ward": {
+      "label": "Patient Ward 4B",
+      "room": {
+        "size": [
+          16,
+          9.5,
+          16
+        ],
+        "wall": "#dce6df",
+        "floor": "#a6b5ac",
+        "ceiling": "#f0f5f2",
+        "sunbeam": true
+      },
+      "door": {
+        "width": 3.6,
+        "leafColor": "#638a7a"
+      },
+      "extras": 0,
+      "props": [
+        {
+          "type": "hospital_bed",
+          "at": [
+            -5.2,
+            0,
+            -3.6
+          ],
+          "rot": 0,
+          "id": "ward_bed"
+        },
+        {
+          "type": "table",
+          "at": [
+            5.2,
+            0,
+            -3.6
+          ],
+          "rot": -90,
+          "id": "ward_table"
+        },
+        {
+          "type": "cup",
+          "on": "ward_table",
+          "offset": [
+            0.0,
+            0.2
+          ]
+        },
+        {
+          "type": "chair",
+          "at": [
+            5.2,
+            0,
+            1.4
+          ],
+          "rot": -90
+        },
+        {
+          "type": "plant",
+          "at": [
+            -6.4,
+            0,
+            4.4
+          ]
+        },
+        {
+          "type": "window",
+          "at": [
+            0.0,
+            0,
+            -7.7
+          ]
+        }
+      ]
+    }
+  },
+  "cast": {
+    "pharmacist": {
+      "archetype": "expert",
+      "start": {
+        "set": "pharmacy",
+        "x": -2.2,
+        "z": -1.8
+      },
+      "forward": [
+        0.35,
+        0,
+        -0.94
+      ]
+    },
+    "nurse": {
+      "archetype": "girlfriend",
+      "start": {
+        "set": "clinic_hall",
+        "x": 1.6,
+        "z": 5.2
+      },
+      "forward": [
+        0.0,
+        0,
+        -1.0
+      ]
+    },
+    "patient": {
+      "archetype": "aunt",
+      "start": {
+        "set": "patient_ward",
+        "x": -1.2,
+        "z": -2.8
+      },
+      "forward": [
+        0.3,
+        0,
+        0.95
+      ],
+      "visibility": [
+        {
+          "from": 12.8,
+          "to": 22.0
+        }
+      ]
+    }
+  },
+  "props": [
+    {
+      "id": "rx_bottle",
+      "type": "bottle",
+      "heldBy": "nurse",
+      "hand": "L"
+    }
+  ],
+  "beats": [
+    {
+      "start": 0.0,
+      "end": 1.75,
+      "set": "pharmacy",
+      "label": "The Fatal Lab Error",
+      "mood": "neutral",
+      "words": [
+        "AT",
+        "THE",
+        "LAB",
+        "SHE"
+      ],
+      "wordTimings": [
+        {
+          "word": "AT",
+          "start": 0.08,
+          "end": 0.415
+        },
+        {
+          "word": "THE",
+          "start": 0.415,
+          "end": 0.833
+        },
+        {
+          "word": "LAB",
+          "start": 0.833,
+          "end": 1.252
+        },
+        {
+          "word": "SHE",
+          "start": 1.252,
+          "end": 1.67
+        }
+      ],
+      "camera": [
+        {
+          "move": "push",
+          "subject": "prop:lab_microscope",
+          "azimuth": 68,
+          "azimuthTo": 52,
+          "elevation": 10,
+          "elevationTo": 6,
+          "size": "wide",
+          "sizeTo": "full",
+          "fov": 48,
+          "fovTo": 42,
+          "headroom": 0.18,
+          "dur": 1.75,
+          "blend": 0.45
+        }
+      ],
+      "actors": [
+        {
+          "id": "pharmacist",
+          "action": "inspect_magnifier",
+          "expr": "neutral",
+          "exprAfter": "shock",
+          "exprAt": 1.4
+        },
+        {
+          "id": "nurse",
+          "action": "hold_prop",
+          "expr": "neutral"
+        }
+      ]
+    },
+    {
+      "start": 1.75,
+      "end": 3.5,
+      "set": "pharmacy",
+      "label": "Spotting the Lethal Dose",
+      "mood": "fear",
+      "words": [
+        "SPOTTED",
+        "A",
+        "LETHAL",
+        "DOSE"
+      ],
+      "wordTimings": [
+        {
+          "word": "SPOTTED",
+          "start": 1.83,
+          "end": 2.36
+        },
+        {
+          "word": "A",
+          "start": 2.36,
+          "end": 2.596
+        },
+        {
+          "word": "LETHAL",
+          "start": 2.596,
+          "end": 3.067
+        },
+        {
+          "word": "DOSE",
+          "start": 3.067,
+          "end": 3.42
+        }
+      ],
+      "camera": [
+        {
+          "move": "orbit",
+          "subject": "pharmacist",
+          "azimuth": 44,
+          "azimuthTo": 14,
+          "elevation": 6,
+          "elevationTo": 4,
+          "size": "full",
+          "sizeTo": "full",
+          "fov": 46,
+          "fovTo": 42,
+          "headroom": 0.18,
+          "dur": 1.75,
+          "blend": 0.55
+        }
+      ],
+      "actors": [
+        {
+          "id": "pharmacist",
+          "action": "walk",
+          "to": {
+            "set": "pharmacy",
+            "x": -0.4,
+            "z": -4.6
+          },
+          "arriveAt": 2.95,
+          "actionAfter": "reach_door",
+          "expr": "shock"
+        },
+        {
+          "id": "nurse",
+          "action": "hold_prop",
+          "expr": "neutral"
+        }
+      ]
+    },
+    {
+      "start": 3.5,
+      "end": 5.25,
+      "set": "clinic_hall",
+      "label": "Racing Into the Hall",
+      "mood": "fear",
+      "door": [
+        {
+          "id": "pharmacy>clinic_hall",
+          "openAt": 2.85,
+          "closeAt": 7.1
+        }
+      ],
+      "words": [
+        "THE",
+        "NURSE",
+        "ALREADY",
+        "LEFT",
+        "WITH",
+        "IT"
+      ],
+      "wordTimings": [
+        {
+          "word": "THE",
+          "start": 3.58,
+          "end": 3.795
+        },
+        {
+          "word": "NURSE",
+          "start": 3.795,
+          "end": 4.096
+        },
+        {
+          "word": "ALREADY",
+          "start": 4.096,
+          "end": 4.482
+        },
+        {
+          "word": "LEFT",
+          "start": 4.482,
+          "end": 4.74
+        },
+        {
+          "word": "WITH",
+          "start": 4.74,
+          "end": 4.998
+        },
+        {
+          "word": "IT",
+          "start": 4.998,
+          "end": 5.17
+        }
+      ],
+      "camera": [
+        {
+          "move": "through_door",
+          "subject": "pharmacist",
+          "azimuth": 14,
+          "azimuthTo": 18,
+          "elevation": 3,
+          "size": "wide",
+          "sizeTo": "wide",
+          "fov": 56,
+          "headroom": 0.26,
+          "dur": 1.75
+        }
+      ],
+      "actors": [
+        {
+          "id": "pharmacist",
+          "action": "walk",
+          "to": {
+            "set": "pharmacy",
+            "x": -0.4,
+            "z": -6.2
+          },
+          "expr": "shock"
+        },
+        {
+          "id": "nurse",
+          "action": "walk_hold",
+          "to": {
+            "set": "clinic_hall",
+            "x": 1.8,
+            "z": 2.2
+          },
+          "expr": "neutral"
+        }
+      ]
+    },
+    {
+      "start": 5.25,
+      "end": 10.75,
+      "set": "clinic_hall",
+      "label": "Corridor Interception",
+      "mood": "fear",
+      "speedLines": true,
+      "words": [
+        "SHE",
+        "SPRINTED",
+        "DOWN",
+        "THE",
+        "HALL",
+        "CHASING",
+        "THAT",
+        "BOTTLE",
+        "TO",
+        "WARD",
+        "FOUR"
+      ],
+      "wordTimings": [
+        {
+          "word": "SHE",
+          "start": 5.33,
+          "end": 5.706
+        },
+        {
+          "word": "SPRINTED",
+          "start": 5.706,
+          "end": 6.458
+        },
+        {
+          "word": "DOWN",
+          "start": 6.458,
+          "end": 6.909
+        },
+        {
+          "word": "THE",
+          "start": 6.909,
+          "end": 7.285
+        },
+        {
+          "word": "HALL",
+          "start": 7.285,
+          "end": 7.737
+        },
+        {
+          "word": "CHASING",
+          "start": 7.737,
+          "end": 8.414
+        },
+        {
+          "word": "THAT",
+          "start": 8.414,
+          "end": 8.865
+        },
+        {
+          "word": "BOTTLE",
+          "start": 8.865,
+          "end": 9.467
+        },
+        {
+          "word": "TO",
+          "start": 9.467,
+          "end": 9.767
+        },
+        {
+          "word": "WARD",
+          "start": 9.767,
+          "end": 10.219
+        },
+        {
+          "word": "FOUR",
+          "start": 10.219,
+          "end": 10.67
+        }
+      ],
+      "camera": [
+        {
+          "move": "orbit",
+          "subject": {
+            "set": "clinic_hall",
+            "x": 0.0,
+            "z": 1.2,
+            "h": 5.8
+          },
+          "azimuth": 166,
+          "azimuthTo": 176,
+          "elevation": 5,
+          "elevationTo": 4,
+          "size": "wide",
+          "sizeTo": "wide",
+          "fov": 58,
+          "fovTo": 56,
+          "headroom": 0.18,
+          "dur": 2.75,
+          "blend": 0.85
+        },
+        {
+          "move": "orbit",
+          "subject": {
+            "set": "clinic_hall",
+            "x": 0.6,
+            "z": -3.2,
+            "h": 6.0
+          },
+          "azimuth": 176,
+          "azimuthTo": 184,
+          "elevation": 3,
+          "elevationTo": 2,
+          "size": "wide",
+          "sizeTo": "wide",
+          "fov": 58,
+          "fovTo": 56,
+          "headroom": 0.26,
+          "dur": 2.75,
+          "blend": 0.85
+        }
+      ],
+      "actors": [
+        {
+          "id": "nurse",
+          "action": "walk_hold",
+          "to": {
+            "set": "clinic_hall",
+            "x": 1.8,
+            "z": -4.6
+          },
+          "arriveAt": 9.8,
+          "actionAfter": "reach_door",
+          "expr": "neutral"
+        },
+        {
+          "id": "pharmacist",
+          "action": "run",
+          "to": {
+            "set": "clinic_hall",
+            "x": -1.8,
+            "z": -1.0
+          },
+          "expr": "shock"
+        }
+      ]
+    },
+    {
+      "start": 10.75,
+      "end": 13.0,
+      "set": "patient_ward",
+      "label": "Entering Ward 4B",
+      "mood": "fear",
+      "door": [
+        {
+          "id": "clinic_hall>patient_ward",
+          "openAt": 9.9,
+          "closeAt": 15.2
+        }
+      ],
+      "words": [
+        "SECONDS",
+        "BEFORE",
+        "THE",
+        "PATIENT",
+        "DRANK"
+      ],
+      "wordTimings": [
+        {
+          "word": "SECONDS",
+          "start": 10.83,
+          "end": 11.325
+        },
+        {
+          "word": "BEFORE",
+          "start": 11.325,
+          "end": 11.765
+        },
+        {
+          "word": "THE",
+          "start": 11.765,
+          "end": 12.04
+        },
+        {
+          "word": "PATIENT",
+          "start": 12.04,
+          "end": 12.535
+        },
+        {
+          "word": "DRANK",
+          "start": 12.535,
+          "end": 12.92
+        }
+      ],
+      "camera": [
+        {
+          "move": "through_door",
+          "subject": "nurse",
+          "azimuth": 14,
+          "azimuthTo": 18,
+          "elevation": 3,
+          "size": "wide",
+          "sizeTo": "full",
+          "fov": 54,
+          "headroom": 0.24,
+          "dur": 2.25
+        }
+      ],
+      "actors": [
+        {
+          "id": "nurse",
+          "action": "walk_hold",
+          "to": {
+            "set": "clinic_hall",
+            "x": 0.4,
+            "z": -6.6
+          },
+          "expr": "neutral"
+        },
+        {
+          "id": "pharmacist",
+          "action": "run",
+          "to": {
+            "set": "clinic_hall",
+            "x": -1.4,
+            "z": -4.0
+          },
+          "expr": "shock"
+        }
+      ]
+    },
+    {
+      "start": 13.0,
+      "end": 17.5,
+      "set": "patient_ward",
+      "label": "Just in Time",
+      "mood": "positive",
+      "flashAt": 15.85,
+      "words": [
+        "AT",
+        "THE",
+        "BEDSIDE",
+        "SHE",
+        "YELLED",
+        "STOP!",
+        "AND",
+        "KNOCKED",
+        "IT",
+        "AWAY"
+      ],
+      "highlight": "STOP!",
+      "wordTimings": [
+        {
+          "word": "AT",
+          "start": 13.1,
+          "end": 13.4
+        },
+        {
+          "word": "THE",
+          "start": 13.4,
+          "end": 13.6
+        },
+        {
+          "word": "BEDSIDE",
+          "start": 13.6,
+          "end": 14.2
+        },
+        {
+          "word": "SHE",
+          "start": 14.2,
+          "end": 14.55
+        },
+        {
+          "word": "YELLED",
+          "start": 14.55,
+          "end": 15.2
+        },
+        {
+          "word": "STOP!",
+          "start": 15.9,
+          "end": 16.55
+        },
+        {
+          "word": "AND",
+          "start": 16.55,
+          "end": 16.75
+        },
+        {
+          "word": "KNOCKED",
+          "start": 16.75,
+          "end": 17.05
+        },
+        {
+          "word": "IT",
+          "start": 17.05,
+          "end": 17.2
+        },
+        {
+          "word": "AWAY",
+          "start": 17.2,
+          "end": 17.45
+        }
+      ],
+      "reveal": {
+        "word": "STOP!",
+        "subject": "nurse",
+        "lead": 0.45,
+        "camera": {
+          "size": "full",
+          "sizeTo": "medium",
+          "azimuth": 20,
+          "azimuthTo": 10,
+          "elevation": 4,
+          "elevationTo": 2,
+          "fov": 44,
+          "fovTo": 34,
+          "duration": 0.45
+        }
+      },
+      "camera": [
+        {
+          "move": "orbit",
+          "subject": "patient",
+          "azimuth": 14,
+          "azimuthTo": 22,
+          "elevation": 5,
+          "elevationTo": 4,
+          "size": "full",
+          "sizeTo": "full",
+          "fov": 46,
+          "fovTo": 44,
+          "headroom": 0.16,
+          "dur": 4.5,
+          "blend": 0.85
+        }
+      ],
+      "props": [
+        {
+          "id": "rx_bottle",
+          "type": "bottle",
+          "drop": {
+            "from": {
+              "set": "patient_ward",
+              "x": 1.4,
+              "y": 2.8,
+              "z": 4.0
+            },
+            "to": {
+              "set": "patient_ward",
+              "x": 2.6,
+              "y": 0.0,
+              "z": 1.4
+            },
+            "at": 15.85,
+            "dur": 0.55,
+            "arc": 1.0
+          }
+        }
+      ],
+      "actors": [
+        {
+          "id": "nurse",
+          "action": "walk_hold",
+          "to": {
+            "set": "patient_ward",
+            "x": 1.4,
+            "z": 4.0
+          },
+          "arriveAt": 14.9,
+          "actionAfter": "hands_up",
+          "forward": [
+            -0.3,
+            0,
+            0.95
+          ],
+          "expr": "neutral",
+          "exprAfter": "shock",
+          "exprAt": 15.5
+        },
+        {
+          "id": "pharmacist",
+          "action": "run",
+          "to": {
+            "set": "patient_ward",
+            "x": -1.4,
+            "z": 4.0
+          },
+          "arriveAt": 15.4,
+          "actionAfter": "point_desk",
+          "forward": [
+            0.35,
+            0,
+            -0.94
+          ],
+          "expr": "shock",
+          "exprAfter": "excited",
+          "exprAt": 16.2
+        },
+        {
+          "id": "patient",
+          "action": "walk",
+          "to": {
+            "set": "patient_ward",
+            "x": -0.6,
+            "z": -1.8
+          },
+          "arriveAt": 15.6,
+          "actionAfter": "hands_up",
+          "forward": [
+            0.3,
+            0,
+            0.95
+          ],
+          "expr": "neutral",
+          "exprAfter": "shock",
+          "exprAt": 15.6
+        }
+      ]
+    },
+    {
+      "start": 17.5,
+      "end": 22.0,
+      "set": "patient_ward",
+      "label": "A Life Saved",
+      "mood": "positive",
+      "words": [
+        "ONE",
+        "SECOND",
+        "LATER",
+        "WOULD",
+        "HAVE",
+        "BEEN",
+        "TOO",
+        "LATE"
+      ],
+      "wordTimings": [
+        {
+          "word": "ONE",
+          "start": 17.58,
+          "end": 18.014
+        },
+        {
+          "word": "SECOND",
+          "start": 18.014,
+          "end": 18.708
+        },
+        {
+          "word": "LATER",
+          "start": 18.708,
+          "end": 19.316
+        },
+        {
+          "word": "WOULD",
+          "start": 19.316,
+          "end": 19.924
+        },
+        {
+          "word": "HAVE",
+          "start": 19.924,
+          "end": 20.444
+        },
+        {
+          "word": "BEEN",
+          "start": 20.444,
+          "end": 20.965
+        },
+        {
+          "word": "TOO",
+          "start": 20.965,
+          "end": 21.399
+        },
+        {
+          "word": "LATE",
+          "start": 21.399,
+          "end": 21.92
+        }
+      ],
+      "camera": [
+        {
+          "move": "orbit",
+          "subject": "patient",
+          "azimuth": 42,
+          "azimuthTo": 26,
+          "elevation": 5,
+          "elevationTo": 4,
+          "size": "full",
+          "sizeTo": "full",
+          "fov": 46,
+          "fovTo": 48,
+          "headroom": 0.24,
+          "dur": 2.1,
+          "blend": 0.9
+        },
+        {
+          "move": "pull_back",
+          "subject": {
+            "set": "patient_ward",
+            "x": 0.0,
+            "z": 1.2,
+            "h": 6.4
+          },
+          "azimuth": 38,
+          "azimuthTo": 18,
+          "elevation": 4,
+          "elevationTo": 5,
+          "size": "full",
+          "sizeTo": "wide",
+          "fov": 52,
+          "fovTo": 50,
+          "headroom": 0.28,
+          "dur": 2.4,
+          "blend": 0.9
+        }
+      ],
+      "actors": [
+        {
+          "id": "patient",
+          "action": "cheer",
+          "forward": [
+            0.2,
+            0,
+            0.98
+          ],
+          "expr": "happy"
+        },
+        {
+          "id": "nurse",
+          "action": "cheer",
+          "forward": [
+            -0.2,
+            0,
+            0.98
+          ],
+          "expr": "happy"
+        },
+        {
+          "id": "pharmacist",
+          "action": "cheer",
+          "forward": [
+            0.15,
+            0,
+            0.99
+          ],
+          "expr": "excited"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,2404 @@
+{
+  "version": 3,
+  "title": "He Swallowed the Stone That Would Have Killed Him (1:1)",
+  "fps": 24,
+  "duration": 93.8,
+  "aspect": "9:16",
+  "allowRepeatedWords": [
+    "old",
+    "man",
+    "white",
+    "stone",
+    "stones",
+    "bag",
+    "die",
+    "dies",
+    "treasurer",
+    "black",
+    "king",
+    "kings",
+    "court",
+    "idea",
+    "draw",
+    "walk",
+    "cheat",
+    "reaches",
+    "hand",
+    "knows",
+    "wasnt",
+    "smiles",
+    "pebbles",
+    "rigged",
+    "game",
+    "one",
+    "two",
+    "look",
+    "both",
+    "say",
+    "admit",
+    "left",
+    "free",
+    "version",
+    "new",
+    "lateral",
+    "thinking",
+    "must",
+    "mine",
+    "been",
+    "mans",
+    "nerves",
+    "majesty",
+    "harm",
+    "done",
+    "everyone",
+    "watching",
+    "never",
+    "weak",
+    "spot",
+    "whole",
+    "forgive"
+  ],
+  "idea": {
+    "premise": "An old man forced to draw a white stone from a rigged bag containing two black stones swallows one without showing it, forcing the royal treasurer to reveal the remaining black stone and proving lateral thinking.",
+    "world": "A grand indigo-stone royal palace court with an ornate teal-and-gold throne, wooden court table, velvet cushion, purple stone bag, golden candle stands, and silent palace guards; plus Edward de Bono's candlelit 1967 study with open notebook and pebbles.",
+    "signature": "1:1 93.8s recreation with custom royal archetypes (old_sage, royal_king, royal_treasurer, palace_guard), bow_respect + swallow_stone + whisper_scheme poses, on-camera elastic head-bounce reactions, and the forgotten white stone floor reveal"
+  },
+  "sets": {
+    "court": {
+      "template": "palace_court",
+      "extras": 0
+    },
+    "study": {
+      "template": "debono_study",
+      "extras": 0
+    }
+  },
+  "cast": {
+    "old_man": {
+      "archetype": "old_sage",
+      "start": {
+        "set": "court",
+        "x": 3.4,
+        "z": -1.8
+      },
+      "face": "front"
+    },
+    "king": {
+      "archetype": "royal_king",
+      "start": {
+        "set": "court",
+        "x": -4.6,
+        "z": -3.6
+      },
+      "face": "front"
+    },
+    "treasurer": {
+      "archetype": "royal_treasurer",
+      "start": {
+        "set": "court",
+        "x": -0.6,
+        "z": -5.6
+      },
+      "face": "front"
+    },
+    "guard_1": {
+      "archetype": "palace_guard",
+      "start": {
+        "set": "court",
+        "x": -7.2,
+        "z": -9.2
+      },
+      "face": "front"
+    },
+    "guard_2": {
+      "archetype": "palace_guard",
+      "start": {
+        "set": "court",
+        "x": 6.8,
+        "z": -9.2
+      },
+      "face": "front"
+    },
+    "debono": {
+      "archetype": "doctor_coat",
+      "start": {
+        "set": "study",
+        "x": 0.0,
+        "z": -5.2
+      },
+      "face": "front",
+      "visibleFrom": 80.5,
+      "visibleUntil": 88.0
+    }
+  },
+  "beats": [
+    {
+      "start": 0.0,
+      "end": 4.5,
+      "set": "court",
+      "mood": "neutral",
+      "words": [
+        "An",
+        "old",
+        "man",
+        "has",
+        "to",
+        "pull",
+        "a",
+        "white",
+        "stone",
+        "from",
+        "a",
+        "bag",
+        "or",
+        "die."
+      ],
+      "wordTimings": [
+        {
+          "word": "An",
+          "start": 0.06,
+          "end": 0.303
+        },
+        {
+          "word": "old",
+          "start": 0.303,
+          "end": 0.608
+        },
+        {
+          "word": "man",
+          "start": 0.608,
+          "end": 0.912
+        },
+        {
+          "word": "has",
+          "start": 0.912,
+          "end": 1.216
+        },
+        {
+          "word": "to",
+          "start": 1.216,
+          "end": 1.459
+        },
+        {
+          "word": "pull",
+          "start": 1.459,
+          "end": 1.824
+        },
+        {
+          "word": "a",
+          "start": 1.824,
+          "end": 2.068
+        },
+        {
+          "word": "white",
+          "start": 2.068,
+          "end": 2.493
+        },
+        {
+          "word": "stone",
+          "start": 2.493,
+          "end": 2.919
+        },
+        {
+          "word": "from",
+          "start": 2.919,
+          "end": 3.284
+        },
+        {
+          "word": "a",
+          "start": 3.284,
+          "end": 3.528
+        },
+        {
+          "word": "bag",
+          "start": 3.528,
+          "end": 3.832
+        },
+        {
+          "word": "or",
+          "start": 3.832,
+          "end": 4.075
+        },
+        {
+          "word": "die.",
+          "start": 4.075,
+          "end": 4.44
+        }
+      ],
+      "camera": [
+        {
+          "shot": "establishing",
+          "subject": "old_man",
+          "dur": 1.8
+        },
+        {
+          "shot": "prop_closeup",
+          "subject": "prop:purple_bag",
+          "dur": 1.3
+        },
+        {
+          "shot": "medium",
+          "subject": "old_man",
+          "dur": 1.4
+        }
+      ],
+      "actors": [
+        {
+          "id": "old_man",
+          "action": "reach_grab",
+          "expr": "neutral",
+          "face": "front",
+          "lookAt": "prop:purple_bag",
+          "react": {
+            "at": 1.0,
+            "expr": "worried"
+          }
+        },
+        {
+          "id": "king",
+          "action": "sit_chair",
+          "expr": "smug",
+          "face": "front"
+        },
+        {
+          "id": "treasurer",
+          "action": "think_chin",
+          "expr": "smug",
+          "face": "front"
+        },
+        {
+          "id": "guard_1",
+          "action": "idle",
+          "expr": "neutral",
+          "face": "front"
+        },
+        {
+          "id": "guard_2",
+          "action": "idle",
+          "expr": "neutral",
+          "face": "front"
+        }
+      ]
+    },
+    {
+      "start": 4.5,
+      "end": 8.2,
+      "set": "court",
+      "mood": "fear",
+      "words": [
+        "And",
+        "he",
+        "just",
+        "watched",
+        "the",
+        "treasurer",
+        "drop",
+        "in",
+        "two",
+        "black",
+        "ones."
+      ],
+      "wordTimings": [
+        {
+          "word": "And",
+          "start": 4.56,
+          "end": 4.819
+        },
+        {
+          "word": "he",
+          "start": 4.819,
+          "end": 5.027
+        },
+        {
+          "word": "just",
+          "start": 5.027,
+          "end": 5.338
+        },
+        {
+          "word": "watched",
+          "start": 5.338,
+          "end": 5.805
+        },
+        {
+          "word": "the",
+          "start": 5.805,
+          "end": 6.065
+        },
+        {
+          "word": "treasurer",
+          "start": 6.065,
+          "end": 6.635
+        },
+        {
+          "word": "drop",
+          "start": 6.635,
+          "end": 6.947
+        },
+        {
+          "word": "in",
+          "start": 6.947,
+          "end": 7.154
+        },
+        {
+          "word": "two",
+          "start": 7.154,
+          "end": 7.414
+        },
+        {
+          "word": "black",
+          "start": 7.414,
+          "end": 7.777
+        },
+        {
+          "word": "ones.",
+          "start": 7.777,
+          "end": 8.14
+        }
+      ],
+      "camera": [
+        {
+          "shot": "medium",
+          "subject": "treasurer",
+          "dur": 2.0
+        },
+        {
+          "shot": "prop_closeup",
+          "subject": "prop:black_stone_1",
+          "dur": 1.7
+        }
+      ],
+      "actors": [
+        {
+          "id": "treasurer",
+          "action": "crouch_reach",
+          "expr": "smug",
+          "face": "front",
+          "lookAt": "prop:purple_bag",
+          "react": {
+            "at": 1.0,
+            "expr": "focused"
+          }
+        },
+        {
+          "id": "old_man",
+          "action": "gasp_recoil",
+          "expr": "worried",
+          "face": "front",
+          "lookAt": "treasurer"
+        }
+      ]
+    },
+    {
+      "start": 8.2,
+      "end": 12.7,
+      "set": "court",
+      "mood": "fear",
+      "words": [
+        "As",
+        "the",
+        "tale",
+        "goes,",
+        "he",
+        "made",
+        "a",
+        "fool",
+        "of",
+        "the",
+        "king",
+        "in",
+        "front",
+        "of",
+        "his",
+        "whole",
+        "court."
+      ],
+      "wordTimings": [
+        {
+          "word": "As",
+          "start": 8.26,
+          "end": 8.45
+        },
+        {
+          "word": "the",
+          "start": 8.45,
+          "end": 8.688
+        },
+        {
+          "word": "tale",
+          "start": 8.688,
+          "end": 8.974
+        },
+        {
+          "word": "goes,",
+          "start": 8.974,
+          "end": 9.307
+        },
+        {
+          "word": "he",
+          "start": 9.307,
+          "end": 9.498
+        },
+        {
+          "word": "made",
+          "start": 9.498,
+          "end": 9.783
+        },
+        {
+          "word": "a",
+          "start": 9.783,
+          "end": 9.974
+        },
+        {
+          "word": "fool",
+          "start": 9.974,
+          "end": 10.26
+        },
+        {
+          "word": "of",
+          "start": 10.26,
+          "end": 10.45
+        },
+        {
+          "word": "the",
+          "start": 10.45,
+          "end": 10.688
+        },
+        {
+          "word": "king",
+          "start": 10.688,
+          "end": 10.974
+        },
+        {
+          "word": "in",
+          "start": 10.974,
+          "end": 11.164
+        },
+        {
+          "word": "front",
+          "start": 11.164,
+          "end": 11.497
+        },
+        {
+          "word": "of",
+          "start": 11.497,
+          "end": 11.688
+        },
+        {
+          "word": "his",
+          "start": 11.688,
+          "end": 11.926
+        },
+        {
+          "word": "whole",
+          "start": 11.926,
+          "end": 12.259
+        },
+        {
+          "word": "court.",
+          "start": 12.259,
+          "end": 12.64
+        }
+      ],
+      "camera": [
+        {
+          "shot": "closeup",
+          "subject": "king",
+          "dur": 2.3
+        },
+        {
+          "shot": "two_shot",
+          "subject": "old_man",
+          "dur": 2.2
+        }
+      ],
+      "actors": [
+        {
+          "id": "king",
+          "action": "point_explain",
+          "expr": "smug",
+          "react": {
+            "at": 1.1,
+            "expr": "angry_vein",
+            "action": "shout_call"
+          },
+          "face": "front",
+          "lookAt": "old_man"
+        },
+        {
+          "id": "old_man",
+          "action": "talk_plead",
+          "expr": "worried",
+          "face": "front",
+          "lookAt": "king",
+          "react": {
+            "at": 3.0,
+            "expr": "sad"
+          }
+        }
+      ]
+    },
+    {
+      "start": 12.7,
+      "end": 19.2,
+      "set": "court",
+      "mood": "neutral",
+      "words": [
+        "Kings",
+        "don't",
+        "forgive",
+        "that.",
+        "But",
+        "a",
+        "king",
+        "has",
+        "to",
+        "look",
+        "fair.",
+        "So",
+        "his",
+        "treasurer",
+        "has",
+        "an",
+        "idea."
+      ],
+      "wordTimings": [
+        {
+          "word": "Kings",
+          "start": 12.76,
+          "end": 13.194
+        },
+        {
+          "word": "don't",
+          "start": 13.194,
+          "end": 13.627
+        },
+        {
+          "word": "forgive",
+          "start": 13.627,
+          "end": 14.185
+        },
+        {
+          "word": "that.",
+          "start": 14.185,
+          "end": 14.618
+        },
+        {
+          "word": "But",
+          "start": 14.618,
+          "end": 14.928
+        },
+        {
+          "word": "a",
+          "start": 14.928,
+          "end": 15.176
+        },
+        {
+          "word": "king",
+          "start": 15.176,
+          "end": 15.547
+        },
+        {
+          "word": "has",
+          "start": 15.547,
+          "end": 15.857
+        },
+        {
+          "word": "to",
+          "start": 15.857,
+          "end": 16.105
+        },
+        {
+          "word": "look",
+          "start": 16.105,
+          "end": 16.477
+        },
+        {
+          "word": "fair.",
+          "start": 16.477,
+          "end": 16.91
+        },
+        {
+          "word": "So",
+          "start": 16.91,
+          "end": 17.158
+        },
+        {
+          "word": "his",
+          "start": 17.158,
+          "end": 17.468
+        },
+        {
+          "word": "treasurer",
+          "start": 17.468,
+          "end": 18.149
+        },
+        {
+          "word": "has",
+          "start": 18.149,
+          "end": 18.459
+        },
+        {
+          "word": "an",
+          "start": 18.459,
+          "end": 18.706
+        },
+        {
+          "word": "idea.",
+          "start": 18.706,
+          "end": 19.14
+        }
+      ],
+      "camera": [
+        {
+          "shot": "medium",
+          "subject": "king",
+          "dur": 3.2
+        },
+        {
+          "shot": "medium",
+          "subject": "treasurer",
+          "dur": 3.3
+        }
+      ],
+      "actors": [
+        {
+          "id": "king",
+          "action": "head_shake",
+          "expr": "angry_vein",
+          "react": {
+            "at": 1.8,
+            "expr": "smug",
+            "action": "think_chin"
+          },
+          "face": "front"
+        },
+        {
+          "id": "treasurer",
+          "action": "whisper_scheme",
+          "expr": "smug",
+          "react": {
+            "at": 4.2,
+            "expr": "excited",
+            "action": "talk_plead"
+          },
+          "face": "front",
+          "lookAt": "king"
+        }
+      ]
+    },
+    {
+      "start": 19.2,
+      "end": 27.5,
+      "set": "court",
+      "mood": "neutral",
+      "words": [
+        "Let",
+        "the",
+        "stones",
+        "decide.",
+        "One",
+        "white,",
+        "one",
+        "black.",
+        "Draw",
+        "the",
+        "white",
+        "and",
+        "you",
+        "walk",
+        "free.",
+        "Draw",
+        "the",
+        "black",
+        "and",
+        "you",
+        "die."
+      ],
+      "wordTimings": [
+        {
+          "word": "Let",
+          "start": 19.26,
+          "end": 19.58
+        },
+        {
+          "word": "the",
+          "start": 19.58,
+          "end": 19.899
+        },
+        {
+          "word": "stones",
+          "start": 19.899,
+          "end": 20.41
+        },
+        {
+          "word": "decide.",
+          "start": 20.41,
+          "end": 20.985
+        },
+        {
+          "word": "One",
+          "start": 20.985,
+          "end": 21.305
+        },
+        {
+          "word": "white,",
+          "start": 21.305,
+          "end": 21.816
+        },
+        {
+          "word": "one",
+          "start": 21.816,
+          "end": 22.136
+        },
+        {
+          "word": "black.",
+          "start": 22.136,
+          "end": 22.647
+        },
+        {
+          "word": "Draw",
+          "start": 22.647,
+          "end": 23.03
+        },
+        {
+          "word": "the",
+          "start": 23.03,
+          "end": 23.35
+        },
+        {
+          "word": "white",
+          "start": 23.35,
+          "end": 23.797
+        },
+        {
+          "word": "and",
+          "start": 23.797,
+          "end": 24.117
+        },
+        {
+          "word": "you",
+          "start": 24.117,
+          "end": 24.436
+        },
+        {
+          "word": "walk",
+          "start": 24.436,
+          "end": 24.82
+        },
+        {
+          "word": "free.",
+          "start": 24.82,
+          "end": 25.267
+        },
+        {
+          "word": "Draw",
+          "start": 25.267,
+          "end": 25.651
+        },
+        {
+          "word": "the",
+          "start": 25.651,
+          "end": 25.97
+        },
+        {
+          "word": "black",
+          "start": 25.97,
+          "end": 26.417
+        },
+        {
+          "word": "and",
+          "start": 26.417,
+          "end": 26.737
+        },
+        {
+          "word": "you",
+          "start": 26.737,
+          "end": 27.057
+        },
+        {
+          "word": "die.",
+          "start": 27.057,
+          "end": 27.44
+        }
+      ],
+      "camera": [
+        {
+          "shot": "prop_closeup",
+          "subject": "prop:velvet_pillow",
+          "dur": 2.8
+        },
+        {
+          "shot": "medium",
+          "subject": "treasurer",
+          "dur": 2.7
+        },
+        {
+          "shot": "medium",
+          "subject": "old_man",
+          "dur": 2.8
+        }
+      ],
+      "actors": [
+        {
+          "id": "treasurer",
+          "action": "point_explain",
+          "expr": "excited",
+          "react": {
+            "at": 3.8,
+            "expr": "smug",
+            "action": "talk_plead"
+          },
+          "face": "front",
+          "lookAt": "old_man"
+        },
+        {
+          "id": "old_man",
+          "action": "think_chin",
+          "expr": "sad",
+          "react": {
+            "at": 6.4,
+            "expr": "focused"
+          },
+          "face": "front",
+          "lookAt": "treasurer"
+        }
+      ]
+    },
+    {
+      "start": 27.5,
+      "end": 35.5,
+      "set": "court",
+      "mood": "fear",
+      "words": [
+        "The",
+        "treasurer",
+        "half",
+        "turns",
+        "away",
+        "to",
+        "fill",
+        "the",
+        "bag.",
+        "But",
+        "the",
+        "old",
+        "man",
+        "sees",
+        "his",
+        "fingers,",
+        "black",
+        "and",
+        "black."
+      ],
+      "wordTimings": [
+        {
+          "word": "The",
+          "start": 27.56,
+          "end": 27.897
+        },
+        {
+          "word": "treasurer",
+          "start": 27.897,
+          "end": 28.638
+        },
+        {
+          "word": "half",
+          "start": 28.638,
+          "end": 29.042
+        },
+        {
+          "word": "turns",
+          "start": 29.042,
+          "end": 29.513
+        },
+        {
+          "word": "away",
+          "start": 29.513,
+          "end": 29.917
+        },
+        {
+          "word": "to",
+          "start": 29.917,
+          "end": 30.187
+        },
+        {
+          "word": "fill",
+          "start": 30.187,
+          "end": 30.591
+        },
+        {
+          "word": "the",
+          "start": 30.591,
+          "end": 30.928
+        },
+        {
+          "word": "bag.",
+          "start": 30.928,
+          "end": 31.332
+        },
+        {
+          "word": "But",
+          "start": 31.332,
+          "end": 31.668
+        },
+        {
+          "word": "the",
+          "start": 31.668,
+          "end": 32.005
+        },
+        {
+          "word": "old",
+          "start": 32.005,
+          "end": 32.342
+        },
+        {
+          "word": "man",
+          "start": 32.342,
+          "end": 32.679
+        },
+        {
+          "word": "sees",
+          "start": 32.679,
+          "end": 33.083
+        },
+        {
+          "word": "his",
+          "start": 33.083,
+          "end": 33.419
+        },
+        {
+          "word": "fingers,",
+          "start": 33.419,
+          "end": 34.093
+        },
+        {
+          "word": "black",
+          "start": 34.093,
+          "end": 34.564
+        },
+        {
+          "word": "and",
+          "start": 34.564,
+          "end": 34.901
+        },
+        {
+          "word": "black.",
+          "start": 34.901,
+          "end": 35.44
+        }
+      ],
+      "camera": [
+        {
+          "shot": "medium",
+          "subject": "treasurer",
+          "dur": 2.1
+        },
+        {
+          "shot": "prop_closeup",
+          "subject": "prop:purple_bag",
+          "dur": 2.9
+        },
+        {
+          "shot": "closeup",
+          "subject": "old_man",
+          "dur": 3.0
+        }
+      ],
+      "actors": [
+        {
+          "id": "treasurer",
+          "action": "crouch_reach",
+          "expr": "smug",
+          "face": "front",
+          "react": {
+            "at": 2.4,
+            "action": "think_chin"
+          }
+        },
+        {
+          "id": "old_man",
+          "action": "inspect_magnifier",
+          "expr": "focused",
+          "react": {
+            "at": 5.8,
+            "expr": "shock"
+          },
+          "face": "front",
+          "lookAt": "treasurer"
+        }
+      ]
+    },
+    {
+      "start": 35.5,
+      "end": 43.2,
+      "set": "court",
+      "mood": "fear",
+      "words": [
+        "If",
+        "he",
+        "draws,",
+        "he",
+        "dies.",
+        "If",
+        "he",
+        "refuses,",
+        "he",
+        "dies.",
+        "If",
+        "he",
+        "calls",
+        "the",
+        "king",
+        "a",
+        "cheat,",
+        "he",
+        "dies",
+        "faster."
+      ],
+      "wordTimings": [
+        {
+          "word": "If",
+          "start": 35.56,
+          "end": 35.828
+        },
+        {
+          "word": "he",
+          "start": 35.828,
+          "end": 36.097
+        },
+        {
+          "word": "draws,",
+          "start": 36.097,
+          "end": 36.633
+        },
+        {
+          "word": "he",
+          "start": 36.633,
+          "end": 36.902
+        },
+        {
+          "word": "dies.",
+          "start": 36.902,
+          "end": 37.371
+        },
+        {
+          "word": "If",
+          "start": 37.371,
+          "end": 37.639
+        },
+        {
+          "word": "he",
+          "start": 37.639,
+          "end": 37.908
+        },
+        {
+          "word": "refuses,",
+          "start": 37.908,
+          "end": 38.579
+        },
+        {
+          "word": "he",
+          "start": 38.579,
+          "end": 38.847
+        },
+        {
+          "word": "dies.",
+          "start": 38.847,
+          "end": 39.316
+        },
+        {
+          "word": "If",
+          "start": 39.316,
+          "end": 39.585
+        },
+        {
+          "word": "he",
+          "start": 39.585,
+          "end": 39.853
+        },
+        {
+          "word": "calls",
+          "start": 39.853,
+          "end": 40.323
+        },
+        {
+          "word": "the",
+          "start": 40.323,
+          "end": 40.658
+        },
+        {
+          "word": "king",
+          "start": 40.658,
+          "end": 41.061
+        },
+        {
+          "word": "a",
+          "start": 41.061,
+          "end": 41.329
+        },
+        {
+          "word": "cheat,",
+          "start": 41.329,
+          "end": 41.865
+        },
+        {
+          "word": "he",
+          "start": 41.865,
+          "end": 42.134
+        },
+        {
+          "word": "dies",
+          "start": 42.134,
+          "end": 42.536
+        },
+        {
+          "word": "faster.",
+          "start": 42.536,
+          "end": 43.14
+        }
+      ],
+      "camera": [
+        {
+          "shot": "medium",
+          "subject": "old_man",
+          "dur": 3.8
+        },
+        {
+          "shot": "closeup",
+          "subject": "old_man",
+          "dur": 3.9
+        }
+      ],
+      "actors": [
+        {
+          "id": "old_man",
+          "face": "front",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "think_chin",
+              "expr": "shock",
+              "face": "front"
+            },
+            {
+              "at": 2.2,
+              "action": "head_shake",
+              "expr": "worried",
+              "face": "front"
+            },
+            {
+              "at": 5.2,
+              "action": "think_chin",
+              "expr": "focused",
+              "face": "front"
+            }
+          ]
+        },
+        {
+          "id": "king",
+          "action": "sit_chair",
+          "expr": "smug",
+          "face": "front"
+        }
+      ]
+    },
+    {
+      "start": 43.2,
+      "end": 51.4,
+      "set": "court",
+      "mood": "neutral",
+      "words": [
+        "So",
+        "he",
+        "bows.",
+        "He",
+        "reaches",
+        "in.",
+        "He",
+        "takes",
+        "a",
+        "stone,",
+        "keeps",
+        "it",
+        "hidden",
+        "in",
+        "his",
+        "fist,",
+        "and",
+        "swallows",
+        "it."
+      ],
+      "wordTimings": [
+        {
+          "word": "So",
+          "start": 43.26,
+          "end": 43.551
+        },
+        {
+          "word": "he",
+          "start": 43.551,
+          "end": 43.842
+        },
+        {
+          "word": "bows.",
+          "start": 43.842,
+          "end": 44.352
+        },
+        {
+          "word": "He",
+          "start": 44.352,
+          "end": 44.643
+        },
+        {
+          "word": "reaches",
+          "start": 44.643,
+          "end": 45.298
+        },
+        {
+          "word": "in.",
+          "start": 45.298,
+          "end": 45.662
+        },
+        {
+          "word": "He",
+          "start": 45.662,
+          "end": 45.953
+        },
+        {
+          "word": "takes",
+          "start": 45.953,
+          "end": 46.463
+        },
+        {
+          "word": "a",
+          "start": 46.463,
+          "end": 46.754
+        },
+        {
+          "word": "stone,",
+          "start": 46.754,
+          "end": 47.336
+        },
+        {
+          "word": "keeps",
+          "start": 47.336,
+          "end": 47.846
+        },
+        {
+          "word": "it",
+          "start": 47.846,
+          "end": 48.137
+        },
+        {
+          "word": "hidden",
+          "start": 48.137,
+          "end": 48.719
+        },
+        {
+          "word": "in",
+          "start": 48.719,
+          "end": 49.011
+        },
+        {
+          "word": "his",
+          "start": 49.011,
+          "end": 49.375
+        },
+        {
+          "word": "fist,",
+          "start": 49.375,
+          "end": 49.884
+        },
+        {
+          "word": "and",
+          "start": 49.884,
+          "end": 50.248
+        },
+        {
+          "word": "swallows",
+          "start": 50.248,
+          "end": 50.976
+        },
+        {
+          "word": "it.",
+          "start": 50.976,
+          "end": 51.34
+        }
+      ],
+      "camera": [
+        {
+          "shot": "medium",
+          "subject": "old_man",
+          "dur": 2.5
+        },
+        {
+          "shot": "prop_closeup",
+          "subject": "prop:purple_bag",
+          "dur": 2.2
+        },
+        {
+          "shot": "closeup",
+          "subject": "old_man",
+          "dur": 3.5
+        }
+      ],
+      "actors": [
+        {
+          "id": "old_man",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "bow_respect",
+              "expr": "focused",
+              "face": "front"
+            },
+            {
+              "at": 2.4,
+              "action": "reach_grab",
+              "expr": "focused",
+              "face": "front"
+            },
+            {
+              "at": 5.3,
+              "action": "swallow_stone",
+              "expr": "determined",
+              "face": "front"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "start": 51.4,
+      "end": 54.4,
+      "set": "court",
+      "mood": "fear",
+      "words": [
+        "The",
+        "whole",
+        "court",
+        "gasps."
+      ],
+      "wordTimings": [
+        {
+          "word": "The",
+          "start": 51.46,
+          "end": 51.993
+        },
+        {
+          "word": "whole",
+          "start": 51.993,
+          "end": 52.74
+        },
+        {
+          "word": "court",
+          "start": 52.74,
+          "end": 53.487
+        },
+        {
+          "word": "gasps.",
+          "start": 53.487,
+          "end": 54.34
+        }
+      ],
+      "camera": [
+        {
+          "shot": "closeup",
+          "subject": "king",
+          "dur": 1.5
+        },
+        {
+          "shot": "closeup",
+          "subject": "treasurer",
+          "dur": 1.5
+        }
+      ],
+      "actors": [
+        {
+          "id": "king",
+          "action": "gasp_recoil",
+          "expr": "smug",
+          "react": {
+            "at": 0.6,
+            "expr": "shock"
+          },
+          "face": "front"
+        },
+        {
+          "id": "treasurer",
+          "action": "gasp_recoil",
+          "expr": "smug",
+          "react": {
+            "at": 2.0,
+            "expr": "shock"
+          },
+          "face": "front"
+        },
+        {
+          "id": "old_man",
+          "action": "idle",
+          "expr": "determined",
+          "face": "front"
+        }
+      ]
+    },
+    {
+      "start": 54.4,
+      "end": 59.8,
+      "set": "court",
+      "mood": "positive",
+      "words": [
+        "Forgive",
+        "an",
+        "old",
+        "man's",
+        "nerves,",
+        "Majesty,",
+        "but",
+        "no",
+        "harm",
+        "done.",
+        "Just",
+        "look",
+        "at",
+        "the",
+        "stone",
+        "that's",
+        "left."
+      ],
+      "wordTimings": [
+        {
+          "word": "Forgive",
+          "start": 54.46,
+          "end": 54.896
+        },
+        {
+          "word": "an",
+          "start": 54.896,
+          "end": 55.09
+        },
+        {
+          "word": "old",
+          "start": 55.09,
+          "end": 55.332
+        },
+        {
+          "word": "man's",
+          "start": 55.332,
+          "end": 55.671
+        },
+        {
+          "word": "nerves,",
+          "start": 55.671,
+          "end": 56.107
+        },
+        {
+          "word": "Majesty,",
+          "start": 56.107,
+          "end": 56.591
+        },
+        {
+          "word": "but",
+          "start": 56.591,
+          "end": 56.834
+        },
+        {
+          "word": "no",
+          "start": 56.834,
+          "end": 57.027
+        },
+        {
+          "word": "harm",
+          "start": 57.027,
+          "end": 57.318
+        },
+        {
+          "word": "done.",
+          "start": 57.318,
+          "end": 57.657
+        },
+        {
+          "word": "Just",
+          "start": 57.657,
+          "end": 57.948
+        },
+        {
+          "word": "look",
+          "start": 57.948,
+          "end": 58.238
+        },
+        {
+          "word": "at",
+          "start": 58.238,
+          "end": 58.432
+        },
+        {
+          "word": "the",
+          "start": 58.432,
+          "end": 58.674
+        },
+        {
+          "word": "stone",
+          "start": 58.674,
+          "end": 59.013
+        },
+        {
+          "word": "that's",
+          "start": 59.013,
+          "end": 59.401
+        },
+        {
+          "word": "left.",
+          "start": 59.401,
+          "end": 59.74
+        }
+      ],
+      "camera": [
+        {
+          "shot": "closeup",
+          "subject": "old_man",
+          "dur": 3.2
+        },
+        {
+          "shot": "prop_closeup",
+          "subject": "prop:purple_bag",
+          "dur": 2.2
+        }
+      ],
+      "actors": [
+        {
+          "id": "old_man",
+          "action": "talk_plead",
+          "expr": "determined",
+          "react": {
+            "at": 1.3,
+            "expr": "smug",
+            "action": "point_explain"
+          },
+          "face": "front",
+          "lookAt": "king"
+        }
+      ]
+    },
+    {
+      "start": 59.8,
+      "end": 65.0,
+      "set": "court",
+      "mood": "fear",
+      "words": [
+        "With",
+        "everyone",
+        "watching,",
+        "the",
+        "treasurer",
+        "has",
+        "to",
+        "reach",
+        "in.",
+        "Black."
+      ],
+      "wordTimings": [
+        {
+          "word": "With",
+          "start": 59.86,
+          "end": 60.283
+        },
+        {
+          "word": "everyone",
+          "start": 60.283,
+          "end": 60.989
+        },
+        {
+          "word": "watching,",
+          "start": 60.989,
+          "end": 61.765
+        },
+        {
+          "word": "the",
+          "start": 61.765,
+          "end": 62.118
+        },
+        {
+          "word": "treasurer",
+          "start": 62.118,
+          "end": 62.894
+        },
+        {
+          "word": "has",
+          "start": 62.894,
+          "end": 63.247
+        },
+        {
+          "word": "to",
+          "start": 63.247,
+          "end": 63.529
+        },
+        {
+          "word": "reach",
+          "start": 63.529,
+          "end": 64.023
+        },
+        {
+          "word": "in.",
+          "start": 64.023,
+          "end": 64.376
+        },
+        {
+          "word": "Black.",
+          "start": 64.376,
+          "end": 64.94
+        }
+      ],
+      "camera": [
+        {
+          "shot": "medium",
+          "subject": "treasurer",
+          "dur": 3.0
+        },
+        {
+          "shot": "prop_closeup",
+          "subject": "prop:black_stone_2",
+          "dur": 2.2
+        }
+      ],
+      "actors": [
+        {
+          "id": "treasurer",
+          "action": "reach_grab",
+          "expr": "shock",
+          "react": {
+            "at": 1.4,
+            "expr": "terrified",
+            "action": "hold_prop"
+          },
+          "face": "front",
+          "lookAt": "prop:purple_bag"
+        }
+      ]
+    },
+    {
+      "start": 65.0,
+      "end": 70.0,
+      "set": "court",
+      "mood": "positive",
+      "words": [
+        "Then",
+        "mine",
+        "must",
+        "have",
+        "been",
+        "the",
+        "white",
+        "one.",
+        "The",
+        "king",
+        "knows",
+        "it",
+        "wasn't."
+      ],
+      "wordTimings": [
+        {
+          "word": "Then",
+          "start": 65.06,
+          "end": 65.431
+        },
+        {
+          "word": "mine",
+          "start": 65.431,
+          "end": 65.801
+        },
+        {
+          "word": "must",
+          "start": 65.801,
+          "end": 66.172
+        },
+        {
+          "word": "have",
+          "start": 66.172,
+          "end": 66.543
+        },
+        {
+          "word": "been",
+          "start": 66.543,
+          "end": 66.913
+        },
+        {
+          "word": "the",
+          "start": 66.913,
+          "end": 67.222
+        },
+        {
+          "word": "white",
+          "start": 67.222,
+          "end": 67.654
+        },
+        {
+          "word": "one.",
+          "start": 67.654,
+          "end": 68.025
+        },
+        {
+          "word": "The",
+          "start": 68.025,
+          "end": 68.334
+        },
+        {
+          "word": "king",
+          "start": 68.334,
+          "end": 68.705
+        },
+        {
+          "word": "knows",
+          "start": 68.705,
+          "end": 69.137
+        },
+        {
+          "word": "it",
+          "start": 69.137,
+          "end": 69.384
+        },
+        {
+          "word": "wasn't.",
+          "start": 69.384,
+          "end": 69.94
+        }
+      ],
+      "camera": [
+        {
+          "shot": "closeup",
+          "subject": "old_man",
+          "dur": 2.5
+        },
+        {
+          "shot": "closeup",
+          "subject": "king",
+          "dur": 2.5
+        }
+      ],
+      "actors": [
+        {
+          "id": "old_man",
+          "action": "talk_plead",
+          "expr": "smug",
+          "react": {
+            "at": 1.0,
+            "expr": "happy"
+          },
+          "face": "front",
+          "lookAt": "king"
+        },
+        {
+          "id": "king",
+          "action": "think_chin",
+          "expr": "shock",
+          "react": {
+            "at": 3.4,
+            "expr": "angry_vein"
+          },
+          "face": "front",
+          "lookAt": "old_man"
+        }
+      ]
+    },
+    {
+      "start": 70.0,
+      "end": 75.5,
+      "set": "court",
+      "mood": "fear",
+      "words": [
+        "The",
+        "treasurer",
+        "knows",
+        "it",
+        "wasn't.",
+        "But",
+        "to",
+        "say",
+        "so,",
+        "they'd",
+        "have",
+        "to",
+        "admit",
+        "both",
+        "stones",
+        "were",
+        "black."
+      ],
+      "wordTimings": [
+        {
+          "word": "The",
+          "start": 70.06,
+          "end": 70.309
+        },
+        {
+          "word": "treasurer",
+          "start": 70.309,
+          "end": 70.857
+        },
+        {
+          "word": "knows",
+          "start": 70.857,
+          "end": 71.206
+        },
+        {
+          "word": "it",
+          "start": 71.206,
+          "end": 71.405
+        },
+        {
+          "word": "wasn't.",
+          "start": 71.405,
+          "end": 71.853
+        },
+        {
+          "word": "But",
+          "start": 71.853,
+          "end": 72.102
+        },
+        {
+          "word": "to",
+          "start": 72.102,
+          "end": 72.302
+        },
+        {
+          "word": "say",
+          "start": 72.302,
+          "end": 72.551
+        },
+        {
+          "word": "so,",
+          "start": 72.551,
+          "end": 72.8
+        },
+        {
+          "word": "they'd",
+          "start": 72.8,
+          "end": 73.198
+        },
+        {
+          "word": "have",
+          "start": 73.198,
+          "end": 73.497
+        },
+        {
+          "word": "to",
+          "start": 73.497,
+          "end": 73.696
+        },
+        {
+          "word": "admit",
+          "start": 73.696,
+          "end": 74.045
+        },
+        {
+          "word": "both",
+          "start": 74.045,
+          "end": 74.344
+        },
+        {
+          "word": "stones",
+          "start": 74.344,
+          "end": 74.743
+        },
+        {
+          "word": "were",
+          "start": 74.743,
+          "end": 75.041
+        },
+        {
+          "word": "black.",
+          "start": 75.041,
+          "end": 75.44
+        }
+      ],
+      "camera": [
+        {
+          "shot": "closeup",
+          "subject": "treasurer",
+          "dur": 2.8
+        },
+        {
+          "shot": "medium",
+          "subject": "king",
+          "dur": 2.7
+        }
+      ],
+      "actors": [
+        {
+          "id": "treasurer",
+          "action": "head_shake",
+          "expr": "terrified",
+          "react": {
+            "at": 1.2,
+            "expr": "awkward",
+            "action": "talk_plead"
+          },
+          "face": "front",
+          "lookAt": "king"
+        },
+        {
+          "id": "king",
+          "action": "head_shake",
+          "expr": "angry_vein",
+          "react": {
+            "at": 3.7,
+            "expr": "worried"
+          },
+          "face": "front",
+          "lookAt": "treasurer"
+        },
+        {
+          "id": "guard_1",
+          "action": "salute",
+          "expr": "neutral",
+          "face": "front",
+          "react": {
+            "at": 2.6,
+            "action": "idle"
+          }
+        }
+      ]
+    },
+    {
+      "start": 75.5,
+      "end": 80.5,
+      "set": "court",
+      "mood": "positive",
+      "words": [
+        "So",
+        "the",
+        "king",
+        "smiles",
+        "with",
+        "all",
+        "his",
+        "teeth",
+        "and",
+        "lets",
+        "him",
+        "go."
+      ],
+      "wordTimings": [
+        {
+          "word": "So",
+          "start": 75.56,
+          "end": 75.851
+        },
+        {
+          "word": "the",
+          "start": 75.851,
+          "end": 76.216
+        },
+        {
+          "word": "king",
+          "start": 76.216,
+          "end": 76.653
+        },
+        {
+          "word": "smiles",
+          "start": 76.653,
+          "end": 77.235
+        },
+        {
+          "word": "with",
+          "start": 77.235,
+          "end": 77.672
+        },
+        {
+          "word": "all",
+          "start": 77.672,
+          "end": 78.036
+        },
+        {
+          "word": "his",
+          "start": 78.036,
+          "end": 78.401
+        },
+        {
+          "word": "teeth",
+          "start": 78.401,
+          "end": 78.91
+        },
+        {
+          "word": "and",
+          "start": 78.91,
+          "end": 79.275
+        },
+        {
+          "word": "lets",
+          "start": 79.275,
+          "end": 79.712
+        },
+        {
+          "word": "him",
+          "start": 79.712,
+          "end": 80.076
+        },
+        {
+          "word": "go.",
+          "start": 80.076,
+          "end": 80.44
+        }
+      ],
+      "camera": [
+        {
+          "shot": "closeup",
+          "subject": "king",
+          "dur": 2.4
+        },
+        {
+          "shot": "medium",
+          "subject": "old_man",
+          "dur": 2.6
+        }
+      ],
+      "actors": [
+        {
+          "id": "king",
+          "action": "wave_hello",
+          "expr": "worried",
+          "react": {
+            "at": 1.0,
+            "expr": "happy"
+          },
+          "face": "front",
+          "lookAt": "old_man"
+        },
+        {
+          "id": "old_man",
+          "action": "walk",
+          "to": {
+            "set": "court",
+            "x": 4.2,
+            "z": 6.5
+          },
+          "expr": "happy",
+          "face": "front",
+          "react": {
+            "at": 3.2,
+            "expr": "smug"
+          }
+        },
+        {
+          "id": "guard_1",
+          "action": "salute",
+          "expr": "neutral",
+          "face": "front"
+        }
+      ]
+    },
+    {
+      "start": 80.5,
+      "end": 88.0,
+      "set": "study",
+      "mood": "neutral",
+      "words": [
+        "In",
+        "1967,",
+        "a",
+        "doctor",
+        "named",
+        "Edward",
+        "De",
+        "Bono",
+        "told",
+        "a",
+        "version",
+        "with",
+        "pebbles",
+        "to",
+        "explain",
+        "his",
+        "new",
+        "idea:",
+        "lateral",
+        "thinking."
+      ],
+      "wordTimings": [
+        {
+          "word": "In",
+          "start": 80.56,
+          "end": 80.784
+        },
+        {
+          "word": "1967,",
+          "start": 80.784,
+          "end": 81.175
+        },
+        {
+          "word": "a",
+          "start": 81.175,
+          "end": 81.399
+        },
+        {
+          "word": "doctor",
+          "start": 81.399,
+          "end": 81.846
+        },
+        {
+          "word": "named",
+          "start": 81.846,
+          "end": 82.237
+        },
+        {
+          "word": "Edward",
+          "start": 82.237,
+          "end": 82.685
+        },
+        {
+          "word": "De",
+          "start": 82.685,
+          "end": 82.908
+        },
+        {
+          "word": "Bono",
+          "start": 82.908,
+          "end": 83.244
+        },
+        {
+          "word": "told",
+          "start": 83.244,
+          "end": 83.579
+        },
+        {
+          "word": "a",
+          "start": 83.579,
+          "end": 83.803
+        },
+        {
+          "word": "version",
+          "start": 83.803,
+          "end": 84.306
+        },
+        {
+          "word": "with",
+          "start": 84.306,
+          "end": 84.641
+        },
+        {
+          "word": "pebbles",
+          "start": 84.641,
+          "end": 85.145
+        },
+        {
+          "word": "to",
+          "start": 85.145,
+          "end": 85.368
+        },
+        {
+          "word": "explain",
+          "start": 85.368,
+          "end": 85.871
+        },
+        {
+          "word": "his",
+          "start": 85.871,
+          "end": 86.151
+        },
+        {
+          "word": "new",
+          "start": 86.151,
+          "end": 86.43
+        },
+        {
+          "word": "idea:",
+          "start": 86.43,
+          "end": 86.822
+        },
+        {
+          "word": "lateral",
+          "start": 86.822,
+          "end": 87.325
+        },
+        {
+          "word": "thinking.",
+          "start": 87.325,
+          "end": 87.94
+        }
+      ],
+      "camera": [
+        {
+          "move": "fade",
+          "subject": "debono",
+          "size": "medium",
+          "dur": 0.6
+        },
+        {
+          "shot": "prop_closeup",
+          "subject": "prop:pebble_1",
+          "dur": 4.2
+        },
+        {
+          "shot": "medium",
+          "subject": "debono",
+          "dur": 2.7
+        }
+      ],
+      "actors": [
+        {
+          "id": "debono",
+          "face": "front",
+          "lookAt": "prop:debono_book",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "think_chin",
+              "expr": "focused",
+              "face": "front",
+              "lookAt": "prop:debono_book"
+            },
+            {
+              "at": 2.8,
+              "action": "point_explain",
+              "expr": "focused",
+              "face": "front",
+              "lookAt": "prop:debono_book"
+            },
+            {
+              "at": 5.5,
+              "action": "talk_plead",
+              "expr": "happy",
+              "face": "front",
+              "lookAt": "prop:debono_book"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "start": 88.0,
+      "end": 93.8,
+      "set": "court",
+      "mood": "neutral",
+      "words": [
+        "A",
+        "rigged",
+        "game",
+        "has",
+        "one",
+        "weak",
+        "spot.",
+        "The",
+        "cheat",
+        "can",
+        "never",
+        "say",
+        "it's",
+        "rigged."
+      ],
+      "wordTimings": [
+        {
+          "word": "A",
+          "start": 88.06,
+          "end": 88.327
+        },
+        {
+          "word": "rigged",
+          "start": 88.327,
+          "end": 88.862
+        },
+        {
+          "word": "game",
+          "start": 88.862,
+          "end": 89.263
+        },
+        {
+          "word": "has",
+          "start": 89.263,
+          "end": 89.597
+        },
+        {
+          "word": "one",
+          "start": 89.597,
+          "end": 89.931
+        },
+        {
+          "word": "weak",
+          "start": 89.931,
+          "end": 90.332
+        },
+        {
+          "word": "spot.",
+          "start": 90.332,
+          "end": 90.8
+        },
+        {
+          "word": "The",
+          "start": 90.8,
+          "end": 91.134
+        },
+        {
+          "word": "cheat",
+          "start": 91.134,
+          "end": 91.602
+        },
+        {
+          "word": "can",
+          "start": 91.602,
+          "end": 91.936
+        },
+        {
+          "word": "never",
+          "start": 91.936,
+          "end": 92.404
+        },
+        {
+          "word": "say",
+          "start": 92.404,
+          "end": 92.738
+        },
+        {
+          "word": "it's",
+          "start": 92.738,
+          "end": 93.139
+        },
+        {
+          "word": "rigged.",
+          "start": 93.139,
+          "end": 93.74
+        }
+      ],
+      "camera": [
+        {
+          "move": "fade",
+          "subject": "king",
+          "size": "full",
+          "dur": 0.6
+        },
+        {
+          "shot": "medium",
+          "subject": "treasurer",
+          "dur": 2.2
+        },
+        {
+          "shot": "prop_closeup",
+          "subject": "prop:floor_white_stone",
+          "dur": 3.0
+        }
+      ],
+      "actors": [
+        {
+          "id": "king",
+          "action": "sit_chair",
+          "expr": "happy",
+          "face": "front",
+          "react": {
+            "at": 0.8,
+            "expr": "awkward"
+          }
+        },
+        {
+          "id": "treasurer",
+          "action": "think_chin",
+          "expr": "awkward",
+          "react": {
+            "at": 1.5,
+            "expr": "embarrassed",
+            "action": "head_shake"
+          },
+          "face": "front"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,985 @@
+{
+  "version": 2,
+  "title": "8:07 AM in Hawaii (True 3D Screens + Natural Acting)",
+  "fps": 24,
+  "duration": 25.0,
+  "aspect": "9:16",
+  "allowRepeatedWords": [
+    "the",
+    "his",
+    "on",
+    "to",
+    "a",
+    "alert",
+    "phone",
+    "tv",
+    "eight"
+  ],
+  "idea": {
+    "premise": "On January 13, 2018, Alex wakes up in Honolulu, checks his 3D phone on the nightstand as it lights up with an 8:07 AM missile alert, turns to watch the live animated 3D TV news broadcast with his roommate, and finally sees the 8:45 AM false-alarm correction appear on the 3D screens.",
+    "world": "A sunlit Honolulu bedroom with panoramic windows, bed, nightstand holding a live 3D smartphone, and a live 3D TV stand\u2014characters naturally face the phone, the TV, and each other as if no camera exists.",
+    "signature": "zero 2D HUD overlays: 3D camera physically dollies right up to the live CanvasTexture 3D phone and 3D TV while characters act naturally in side profile and over-the-shoulder views"
+  },
+  "sets": {
+    "bedroom": {
+      "label": "Honolulu Bedroom (Jan 13, 2018)",
+      "room": {
+        "size": [
+          20,
+          10.5,
+          18
+        ],
+        "wall": "#dce8f0",
+        "floor": "#c2a27c",
+        "ceiling": "#f4f6f8",
+        "trim": "#7a624a",
+        "arch": "studio",
+        "floorPattern": "planks",
+        "windows": "left",
+        "windowSky": "#7ec8f5",
+        "windowTrees": "#5fa156",
+        "lighting": "daylight",
+        "sunbeam": true
+      },
+      "extras": 0,
+      "props": [
+        {
+          "type": "bed",
+          "at": [
+            -5.2,
+            0,
+            -4.4
+          ],
+          "id": "hero_bed"
+        },
+        {
+          "type": "table",
+          "at": [
+            -0.8,
+            0,
+            -6.0
+          ],
+          "id": "nightstand"
+        },
+        {
+          "type": "phone",
+          "on": "nightstand",
+          "offset": [
+            0.0,
+            0.25
+          ],
+          "scale": 1.45,
+          "id": "hero_phone"
+        },
+        {
+          "type": "screen",
+          "at": [
+            4.4,
+            0,
+            -6.8
+          ],
+          "rot": -18,
+          "scale": 1.15,
+          "id": "bedroom_tv"
+        },
+        {
+          "type": "clock",
+          "at": [
+            -0.8,
+            0,
+            -8.65
+          ],
+          "id": "wall_clock"
+        },
+        {
+          "type": "floor_lamp",
+          "at": [
+            -7.8,
+            0,
+            2.2
+          ]
+        },
+        {
+          "type": "plant",
+          "at": [
+            7.8,
+            0,
+            -6.6
+          ]
+        },
+        {
+          "type": "cabinet",
+          "at": [
+            7.8,
+            0,
+            1.4
+          ],
+          "rot": -90
+        }
+      ]
+    }
+  },
+  "cast": {
+    "alex": {
+      "archetype": "beach_friend",
+      "start": {
+        "set": "bedroom",
+        "x": -1.8,
+        "z": -3.2
+      },
+      "forward": [
+        0.35,
+        0,
+        -0.94
+      ]
+    },
+    "maya": {
+      "archetype": "beach_girlfriend",
+      "start": {
+        "set": "bedroom",
+        "x": 4.4,
+        "z": -1.8
+      },
+      "forward": [
+        -0.92,
+        0,
+        -0.39
+      ]
+    }
+  },
+  "beats": [
+    {
+      "start": 0.0,
+      "end": 4.8,
+      "set": "bedroom",
+      "label": "8:07 AM on the Nightstand",
+      "mood": "fear",
+      "screens": {
+        "hero_phone": {
+          "mode": "lockscreen",
+          "onAt": 1.3,
+          "time": "8:07 AM",
+          "date": "SAT, JAN 13",
+          "bannerTitle": "EMERGENCY ALERT",
+          "banner": "MISSILE INBOUND|NOT A DRILL",
+          "bannerColor": "#dc2626"
+        },
+        "bedroom_tv": {
+          "mode": "lockscreen",
+          "onAt": 99
+        }
+      },
+      "words": [
+        "AT",
+        "EIGHT",
+        "OH",
+        "SEVEN",
+        "HIS",
+        "PHONE",
+        "LIT",
+        "UP",
+        "RED"
+      ],
+      "wordTimings": [
+        {
+          "word": "AT",
+          "start": 0.08,
+          "end": 0.467
+        },
+        {
+          "word": "EIGHT",
+          "start": 0.467,
+          "end": 1.143
+        },
+        {
+          "word": "OH",
+          "start": 1.143,
+          "end": 1.53
+        },
+        {
+          "word": "SEVEN",
+          "start": 1.53,
+          "end": 2.207
+        },
+        {
+          "word": "HIS",
+          "start": 2.207,
+          "end": 2.69
+        },
+        {
+          "word": "PHONE",
+          "start": 2.69,
+          "end": 3.367
+        },
+        {
+          "word": "LIT",
+          "start": 3.367,
+          "end": 3.85
+        },
+        {
+          "word": "UP",
+          "start": 3.85,
+          "end": 4.237
+        },
+        {
+          "word": "RED",
+          "start": 4.237,
+          "end": 4.72
+        }
+      ],
+      "camera": [
+        {
+          "move": "orbit",
+          "subject": "alex",
+          "azimuth": 115,
+          "azimuthTo": 85,
+          "elevation": 6,
+          "elevationTo": 4,
+          "size": "full",
+          "sizeTo": "full",
+          "fov": 50,
+          "fovTo": 46,
+          "headroom": 0.24,
+          "dur": 1.6,
+          "blend": 0.45
+        },
+        {
+          "move": "push",
+          "subject": "prop:hero_phone",
+          "azimuth": 10,
+          "azimuthTo": 2,
+          "elevation": 3,
+          "elevationTo": 1,
+          "size": "close",
+          "sizeTo": "close",
+          "fov": 34,
+          "fovTo": 26,
+          "headroom": 0.14,
+          "dur": 1.6,
+          "blend": 0.65
+        },
+        {
+          "move": "orbit",
+          "subject": "prop:hero_phone",
+          "azimuth": 2,
+          "azimuthTo": -6,
+          "elevation": 1,
+          "elevationTo": 0,
+          "size": "close",
+          "sizeTo": "close",
+          "fov": 26,
+          "fovTo": 22,
+          "headroom": 0.14,
+          "dur": 1.6,
+          "blend": 0.55
+        }
+      ],
+      "actors": [
+        {
+          "id": "alex",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "inspect_table",
+              "expr": "neutral",
+              "forward": [
+                0.35,
+                0,
+                -0.94
+              ]
+            },
+            {
+              "at": 1.8,
+              "action": "gasp_recoil",
+              "expr": "shock",
+              "forward": [
+                0.35,
+                0,
+                -0.94
+              ]
+            }
+          ]
+        },
+        {
+          "id": "maya",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "walk",
+              "to": {
+                "set": "bedroom",
+                "x": 1.0,
+                "z": -2.4
+              },
+              "expr": "neutral"
+            },
+            {
+              "at": 2.2,
+              "action": "point_explain",
+              "expr": "shock",
+              "forward": [
+                -0.95,
+                0,
+                -0.3
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "start": 4.8,
+      "end": 10.0,
+      "set": "bedroom",
+      "label": "Live 3D TV Broadcast",
+      "mood": "fear",
+      "screens": {
+        "hero_phone": {
+          "mode": "lockscreen",
+          "onAt": 0,
+          "time": "8:07 AM",
+          "date": "SAT, JAN 13",
+          "bannerTitle": "EMERGENCY ALERT",
+          "banner": "MISSILE INBOUND|NOT A DRILL",
+          "bannerColor": "#dc2626"
+        },
+        "bedroom_tv": {
+          "mode": "tv_broadcast",
+          "headline": "BALLISTIC MISSILE THREAT",
+          "ticker": "SEEK IMMEDIATE SHELTER \u2014 THIS IS NOT A DRILL"
+        }
+      },
+      "words": [
+        "THEY",
+        "TURNED",
+        "ON",
+        "THE",
+        "TV",
+        "LIVE",
+        "NEWS",
+        "SAID",
+        "SEEK",
+        "SHELTER"
+      ],
+      "wordTimings": [
+        {
+          "word": "THEY",
+          "start": 4.88,
+          "end": 5.384
+        },
+        {
+          "word": "TURNED",
+          "start": 5.384,
+          "end": 6.056
+        },
+        {
+          "word": "ON",
+          "start": 6.056,
+          "end": 6.392
+        },
+        {
+          "word": "THE",
+          "start": 6.392,
+          "end": 6.812
+        },
+        {
+          "word": "TV",
+          "start": 6.812,
+          "end": 7.148
+        },
+        {
+          "word": "LIVE",
+          "start": 7.148,
+          "end": 7.652
+        },
+        {
+          "word": "NEWS",
+          "start": 7.652,
+          "end": 8.156
+        },
+        {
+          "word": "SAID",
+          "start": 8.156,
+          "end": 8.66
+        },
+        {
+          "word": "SEEK",
+          "start": 8.66,
+          "end": 9.164
+        },
+        {
+          "word": "SHELTER",
+          "start": 9.164,
+          "end": 9.92
+        }
+      ],
+      "camera": [
+        {
+          "move": "orbit",
+          "subject": {
+            "set": "bedroom",
+            "x": 1.8,
+            "z": -4.4,
+            "h": 5.6
+          },
+          "azimuth": -16,
+          "azimuthTo": 8,
+          "elevation": 4,
+          "elevationTo": 3,
+          "size": "wide",
+          "sizeTo": "full",
+          "fov": 52,
+          "fovTo": 46,
+          "headroom": 0.28,
+          "dur": 2.0,
+          "blend": 0.75
+        },
+        {
+          "move": "push",
+          "subject": "prop:bedroom_tv",
+          "azimuth": 4,
+          "azimuthTo": 0,
+          "elevation": 2,
+          "elevationTo": 0,
+          "size": "full",
+          "sizeTo": "medium",
+          "fov": 38,
+          "fovTo": 30,
+          "headroom": 0.26,
+          "dur": 3.2,
+          "blend": 0.75
+        }
+      ],
+      "actors": [
+        {
+          "id": "alex",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "walk",
+              "to": {
+                "set": "bedroom",
+                "x": -1.2,
+                "z": -3.0
+              },
+              "expr": "shock"
+            },
+            {
+              "at": 1.6,
+              "action": "point_explain",
+              "expr": "shock",
+              "forward": [
+                0.68,
+                0,
+                -0.73
+              ]
+            }
+          ]
+        },
+        {
+          "id": "maya",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "gasp_recoil",
+              "expr": "shock",
+              "forward": [
+                0.35,
+                0,
+                -0.94
+              ]
+            },
+            {
+              "at": 2.4,
+              "action": "hands_up",
+              "expr": "shock",
+              "forward": [
+                0.35,
+                0,
+                -0.94
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "start": 10.0,
+      "end": 15.2,
+      "set": "bedroom",
+      "label": "Panic Across the Island",
+      "mood": "sadness",
+      "screens": {
+        "hero_phone": {
+          "mode": "social_feed",
+          "caption": "#HawaiiAlert IS THIS REAL?!",
+          "caption2": "Everyone running outside!!",
+          "likes": "94.2K"
+        },
+        "bedroom_tv": {
+          "mode": "tv_broadcast",
+          "headline": "BALLISTIC MISSILE THREAT",
+          "ticker": "SEEK IMMEDIATE SHELTER \u2014 THIS IS NOT A DRILL"
+        }
+      },
+      "words": [
+        "SHE",
+        "BEGGED",
+        "HIM",
+        "TO",
+        "HIDE",
+        "AS",
+        "PHONES",
+        "BLEW",
+        "UP"
+      ],
+      "wordTimings": [
+        {
+          "word": "SHE",
+          "start": 10.08,
+          "end": 10.584
+        },
+        {
+          "word": "BEGGED",
+          "start": 10.584,
+          "end": 11.39
+        },
+        {
+          "word": "HIM",
+          "start": 11.39,
+          "end": 11.894
+        },
+        {
+          "word": "TO",
+          "start": 11.894,
+          "end": 12.298
+        },
+        {
+          "word": "HIDE",
+          "start": 12.298,
+          "end": 12.902
+        },
+        {
+          "word": "AS",
+          "start": 12.902,
+          "end": 13.306
+        },
+        {
+          "word": "PHONES",
+          "start": 13.306,
+          "end": 14.112
+        },
+        {
+          "word": "BLEW",
+          "start": 14.112,
+          "end": 14.717
+        },
+        {
+          "word": "UP",
+          "start": 14.717,
+          "end": 15.12
+        }
+      ],
+      "camera": [
+        {
+          "move": "orbit",
+          "subject": "alex",
+          "azimuth": -16,
+          "azimuthTo": 16,
+          "elevation": 5,
+          "elevationTo": 4,
+          "size": "wide",
+          "sizeTo": "wide",
+          "fov": 56,
+          "fovTo": 54,
+          "headroom": 0.34,
+          "dur": 2.8,
+          "blend": 0.75
+        },
+        {
+          "move": "push",
+          "subject": "prop:hero_phone",
+          "azimuth": 6,
+          "azimuthTo": 0,
+          "elevation": 1,
+          "elevationTo": 0,
+          "size": "full",
+          "sizeTo": "medium",
+          "fov": 36,
+          "fovTo": 28,
+          "headroom": 0.28,
+          "dur": 2.4,
+          "blend": 0.75
+        }
+      ],
+      "actors": [
+        {
+          "id": "alex",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "talk_plead",
+              "expr": "sad",
+              "mouth": "talk",
+              "forward": [
+                0.94,
+                0,
+                0.34
+              ]
+            },
+            {
+              "at": 2.6,
+              "action": "hands_up",
+              "expr": "shock",
+              "forward": [
+                0.94,
+                0,
+                0.34
+              ]
+            }
+          ]
+        },
+        {
+          "id": "maya",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "talk_plead",
+              "expr": "sad",
+              "mouth": "talk",
+              "forward": [
+                -0.94,
+                0,
+                -0.34
+              ]
+            },
+            {
+              "at": 2.6,
+              "action": "gasp_recoil",
+              "expr": "shock",
+              "forward": [
+                -0.94,
+                0,
+                -0.34
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "start": 15.2,
+      "end": 20.0,
+      "set": "bedroom",
+      "label": "8:45 AM \u2014 False Alarm",
+      "mood": "positive",
+      "lighting": "golden_hour",
+      "flashAt": 18.65,
+      "screens": {
+        "hero_phone": {
+          "mode": "lockscreen",
+          "onAt": 0,
+          "time": "8:45 AM",
+          "date": "SAT, JAN 13",
+          "bannerTitle": "FALSE ALARM",
+          "banner": "NO MISSILE THREAT|ALL CLEAR",
+          "bannerColor": "#16a34a"
+        },
+        "bedroom_tv": {
+          "mode": "radar_alert",
+          "clear": true,
+          "headline": "8:45 AM \u2014 FALSE ALARM"
+        }
+      },
+      "words": [
+        "THIRTY",
+        "EIGHT",
+        "MINUTES",
+        "LATER",
+        "THE",
+        "TV",
+        "FLASHED",
+        "FALSE!"
+      ],
+      "highlight": "FALSE!",
+      "wordTimings": [
+        {
+          "word": "THIRTY",
+          "start": 15.4,
+          "end": 15.85
+        },
+        {
+          "word": "EIGHT",
+          "start": 15.85,
+          "end": 16.25
+        },
+        {
+          "word": "MINUTES",
+          "start": 16.25,
+          "end": 16.8
+        },
+        {
+          "word": "LATER",
+          "start": 16.8,
+          "end": 17.25
+        },
+        {
+          "word": "THE",
+          "start": 17.25,
+          "end": 17.5
+        },
+        {
+          "word": "TV",
+          "start": 17.5,
+          "end": 17.95
+        },
+        {
+          "word": "FLASHED",
+          "start": 17.95,
+          "end": 18.55
+        },
+        {
+          "word": "FALSE!",
+          "start": 18.7,
+          "end": 19.9
+        }
+      ],
+      "reveal": {
+        "word": "FALSE!",
+        "subject": "prop:bedroom_tv",
+        "lead": 0.45,
+        "camera": {
+          "size": "full",
+          "sizeTo": "medium",
+          "azimuth": 4,
+          "azimuthTo": 0,
+          "elevation": 1,
+          "elevationTo": 0,
+          "fov": 38,
+          "fovTo": 30,
+          "headroom": 0.26,
+          "duration": 0.45
+        }
+      },
+      "camera": [
+        {
+          "move": "orbit",
+          "subject": {
+            "set": "bedroom",
+            "x": 1.6,
+            "z": -4.2,
+            "h": 5.6
+          },
+          "azimuth": 14,
+          "azimuthTo": -10,
+          "elevation": 4,
+          "elevationTo": 3,
+          "size": "wide",
+          "sizeTo": "full",
+          "fov": 52,
+          "fovTo": 46,
+          "headroom": 0.28,
+          "dur": 4.8,
+          "blend": 0.75
+        }
+      ],
+      "actors": [
+        {
+          "id": "alex",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "point_explain",
+              "expr": "excited",
+              "forward": [
+                0.65,
+                0,
+                -0.76
+              ]
+            },
+            {
+              "at": 3.2,
+              "action": "cheer",
+              "expr": "happy",
+              "forward": [
+                0.85,
+                0,
+                0.52
+              ]
+            }
+          ]
+        },
+        {
+          "id": "maya",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "gasp_recoil",
+              "expr": "shock",
+              "forward": [
+                0.3,
+                0,
+                -0.95
+              ]
+            },
+            {
+              "at": 3.2,
+              "action": "cheer",
+              "expr": "happy",
+              "forward": [
+                -0.85,
+                0,
+                -0.52
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "start": 20.0,
+      "end": 25.0,
+      "set": "bedroom",
+      "label": "January 13, 2018",
+      "mood": "positive",
+      "lighting": "golden_hour",
+      "screens": {
+        "hero_phone": {
+          "mode": "lockscreen",
+          "onAt": 0,
+          "time": "8:45 AM",
+          "date": "SAT, JAN 13",
+          "bannerTitle": "FALSE ALARM",
+          "banner": "NO MISSILE THREAT|ALL CLEAR",
+          "bannerColor": "#16a34a"
+        },
+        "bedroom_tv": {
+          "mode": "radar_alert",
+          "clear": true,
+          "headline": "8:45 AM \u2014 FALSE ALARM"
+        }
+      },
+      "words": [
+        "ONE",
+        "WRONG",
+        "CLICK",
+        "SHOOK",
+        "ALL",
+        "OF",
+        "HAWAII"
+      ],
+      "wordTimings": [
+        {
+          "word": "ONE",
+          "start": 20.08,
+          "end": 20.643
+        },
+        {
+          "word": "WRONG",
+          "start": 20.643,
+          "end": 21.431
+        },
+        {
+          "word": "CLICK",
+          "start": 21.431,
+          "end": 22.219
+        },
+        {
+          "word": "SHOOK",
+          "start": 22.219,
+          "end": 23.007
+        },
+        {
+          "word": "ALL",
+          "start": 23.007,
+          "end": 23.569
+        },
+        {
+          "word": "OF",
+          "start": 23.569,
+          "end": 24.02
+        },
+        {
+          "word": "HAWAII",
+          "start": 24.02,
+          "end": 24.92
+        }
+      ],
+      "camera": [
+        {
+          "move": "pull_back",
+          "subject": {
+            "set": "bedroom",
+            "x": 1.2,
+            "z": -3.6,
+            "h": 5.6
+          },
+          "azimuth": -12,
+          "azimuthTo": 18,
+          "elevation": 3,
+          "elevationTo": 6,
+          "size": "full",
+          "sizeTo": "wide",
+          "fov": 44,
+          "fovTo": 56,
+          "headroom": 0.28,
+          "dur": 5.0,
+          "blend": 0.85
+        }
+      ],
+      "actors": [
+        {
+          "id": "alex",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "cheer",
+              "expr": "happy",
+              "forward": [
+                0.85,
+                0,
+                0.52
+              ]
+            },
+            {
+              "at": 2.2,
+              "action": "talk_plead",
+              "expr": "happy",
+              "mouth": "talk",
+              "forward": [
+                0.85,
+                0,
+                0.52
+              ]
+            }
+          ]
+        },
+        {
+          "id": "maya",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "cheer",
+              "expr": "excited",
+              "forward": [
+                -0.85,
+                0,
+                -0.52
+              ]
+            },
+            {
+              "at": 2.2,
+              "action": "point_explain",
+              "expr": "happy",
+              "forward": [
+                -0.85,
+                0,
+                -0.52
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+  "version": 3,
+  "title": "The Subway Hero (New York, 2007)",
+  "idea": "On January 2, 2007, construction worker Wesley Autrey saw a stranger collapse onto the NYC subway tracks as a train roared into 137th Street station, jumped down to pin him flat in the drainage trough with less than an inch to spare, and saved his life.",
+  "allowRepeatedWords": ["train", "tracks", "wesley", "subway", "inch", "man", "alive", "hero"],
+  "sets": {
+    "station": { "template": "subway_station", "extras": 0 }
+  },
+  "cast": {
+    "wesley": { "archetype": "parent_tall", "start": { "set": "station", "x": 1.2, "z": 1.0 }, "face": "front" },
+    "daughter": { "archetype": "kid_pigtails", "start": { "set": "station", "x": 3.8, "z": 6.2 }, "face": "front" },
+    "cameron": { "archetype": "student_boy", "start": { "set": "station", "x": -1.8, "z": -1.5 }, "face": "front" },
+    "commuter": { "archetype": "commuter_coat", "start": { "set": "station", "x": 5.2, "z": -5.5 }, "face": "left" }
+  },
+  "beats": [
+    {
+      "set": "station",
+      "mood": "neutral",
+      "dur": 2.4,
+      "narration": "In two thousand seven, Wesley waited for the Manhattan subway.",
+      "camera": { "shot": "establishing", "subject": "wesley" },
+      "actors": [
+        { "id": "wesley", "action": "wave_hello", "expr": "happy", "face": "front", "lookAt": "daughter" },
+        { "id": "daughter", "action": "skip", "expr": "happy", "face": "front", "lookAt": "wesley" },
+        { "id": "cameron", "action": "think_chin", "expr": "neutral", "face": "front" },
+        { "id": "commuter", "action": "check_phone", "expr": "neutral", "face": "left" }
+      ]
+    },
+    {
+      "set": "station",
+      "mood": "fear",
+      "dur": 4.0,
+      "narration": "Suddenly, a young man suffered a seizure and fell onto the tracks.",
+      "camera": [
+        { "shot": "medium", "subject": "cameron", "dur": 2.0 },
+        { "shot": "reaction_closeup", "subject": "wesley", "dur": 2.0 }
+      ],
+      "actors": [
+        { "id": "cameron", "action": "faint_drop", "expr": "neutral", "react": { "at": 3.4, "expr": "dizzy", "action": "trip_fall" }, "face": "front" },
+        { "id": "wesley", "action": "gasp_recoil", "expr": "happy", "react": { "at": 5.2, "expr": "shock" }, "face": "front", "lookAt": "cameron" },
+        { "id": "daughter", "action": "gasp_recoil", "expr": "happy", "face": "front" },
+        { "id": "commuter", "action": "point_explain", "expr": "neutral", "face": "left" }
+      ]
+    },
+    {
+      "set": "station",
+      "mood": "fear",
+      "dur": 4.4,
+      "narration": "Down the tunnel, a speeding subway train roared straight toward him.",
+      "speedLines": true,
+      "camera": [
+        { "shot": "macro_spectacle", "subject": "prop:subway_train", "dur": 2.6 },
+        { "shot": "closeup", "subject": "wesley", "dur": 1.8 }
+      ],
+      "setPieces": {
+        "subway_train": { "anim": "drive_forward", "at": 0.0, "dur": 4.4, "distance": 12.0 }
+      },
+      "actors": [
+        { "id": "wesley", "action": "point_explain", "expr": "shock", "react": { "at": 9.8, "expr": "determined" }, "face": "front", "lookAt": "cameron" },
+        { "id": "cameron", "action": "crawl_floor", "expr": "dizzy", "face": "front" }
+      ]
+    },
+    {
+      "set": "station",
+      "mood": "fear",
+      "dur": 4.4,
+      "narration": "With seconds left, Wesley dove down and pinned him flat.",
+      "speedLines": true,
+      "camera": [
+        { "shot": "establishing", "subject": "cameron", "dur": 2.0 },
+        { "shot": "two_shot", "subject": "wesley", "dur": 2.4 }
+      ],
+      "setPieces": {
+        "subway_train": { "anim": "drive_forward", "at": 0.0, "dur": 4.4, "distance": 16.5 }
+      },
+      "actors": [
+        { "id": "wesley", "action": "walk", "to": { "set": "station", "x": -0.6, "z": -1.2 }, "arriveAt": 12.4, "actionAfter": "crawl_floor", "expr": "determined", "react": { "at": 13.4, "expr": "terrified" }, "face": "front" },
+        { "id": "cameron", "action": "shield_face", "expr": "dizzy", "react": { "at": 13.8, "expr": "terrified", "action": "crawl_floor" }, "face": "front" }
+      ]
+    },
+    {
+      "set": "station",
+      "mood": "fear",
+      "dur": 4.0,
+      "narration": "The heavy train thundered overhead with less than an inch to spare.",
+      "flashAt": 16.4,
+      "camera": [
+        { "shot": "macro_wide", "subject": "prop:subway_train", "dur": 2.0 },
+        { "shot": "reaction_closeup", "subject": "daughter", "dur": 2.0 }
+      ],
+      "setPieces": {
+        "subway_train": { "anim": "drive_forward", "at": 0.0, "dur": 2.5, "distance": 17.5 }
+      },
+      "actors": [
+        { "id": "wesley", "action": "shield_face", "expr": "terrified", "face": "front" },
+        { "id": "daughter", "action": "shield_face", "expr": "happy", "react": { "at": 18.0, "expr": "worried" }, "face": "front" },
+        { "id": "commuter", "action": "gasp_recoil", "expr": "neutral", "face": "left" }
+      ]
+    },
+    {
+      "set": "station",
+      "mood": "positive",
+      "dur": 4.4,
+      "narration": "From underneath, Wesley shouted up that both men were alive.",
+      "camera": { "shot": "medium", "subject": "wesley" },
+      "actors": [
+        { "id": "wesley", "action": "shout_call", "expr": "terrified", "react": { "at": 20.6, "expr": "relieved" }, "face": "front", "mouth": "talk" },
+        { "id": "cameron", "action": "talk_plead", "expr": "terrified", "face": "front" },
+        { "id": "daughter", "action": "cheer", "expr": "worried", "face": "front" }
+      ]
+    },
+    {
+      "set": "station",
+      "mood": "positive",
+      "dur": 4.6,
+      "narration": "They climbed out unharmed, making Wesley New York's true Subway Hero.",
+      "camera": { "shot": "hero", "subject": "wesley" },
+      "actors": [
+        { "id": "wesley", "action": "climb_up", "expr": "relieved", "react": { "at": 25.4, "expr": "happy", "action": "celebrate_jump" }, "face": "front" },
+        { "id": "cameron", "action": "climb_up", "expr": "terrified", "react": { "at": 25.8, "action": "wave_hello" }, "face": "front" },
+        { "id": "daughter", "action": "celebrate_jump", "expr": "worried", "face": "front" },
+        { "id": "commuter", "action": "cheer", "expr": "neutral", "face": "left" }
+      ]
+    }
+  ]
+}

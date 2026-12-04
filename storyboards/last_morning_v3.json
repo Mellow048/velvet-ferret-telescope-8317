@@ -1,0 +1,86 @@
+{
+  "version": 3,
+  "title": "The Last Morning Broadcast (v3)",
+  "idea": "A man sleeps horizontally in bed, wakes up stretching, shuffles groggily into the living room, clicks the remote to power on his TV, and freezes in shock at an end-of-the-world asteroid broadcast.",
+  "sets": {
+    "bedroom": { "template": "bedroom", "extras": 0 },
+    "living": { "template": "living_room", "extras": 0 }
+  },
+  "cast": {
+    "alex": { "archetype": "ref_guy", "start": "bedroom:on_bed", "face": "right" }
+  },
+  "props": [
+    { "id": "hand_remote", "type": "remote", "on": "coffee_table" }
+  ],
+  "beats": [
+    {
+      "set": "bedroom",
+      "mood": "neutral",
+      "dur": 2.0,
+      "narration": "He was fast asleep in his quiet bedroom.",
+      "camera": { "shot": "establishing", "subject": "alex" },
+      "actors": [
+        { "id": "alex", "action": "sleep_bed", "expr": "asleep", "to": "on_bed", "face": "right" }
+      ]
+    },
+    {
+      "set": "bedroom",
+      "mood": "neutral",
+      "dur": 2.0,
+      "narration": "He woke up and stretched on the bed.",
+      "camera": { "shot": "medium", "subject": "alex" },
+      "actors": [
+        { "id": "alex", "action": "wake_stretch", "expr": "sleepy", "to": "on_bed", "face": "right" }
+      ]
+    },
+    {
+      "set": "living",
+      "mood": "neutral",
+      "dur": 6.4,
+      "narration": "Still groggy, he shuffled into the living room.",
+      "actors": [
+        { "id": "alex", "action": "walk_groggy", "expr": "sleepy", "to": "living:center", "face": "prop:tv" }
+      ]
+    },
+    {
+      "set": "living",
+      "mood": "fear",
+      "dur": 4.4,
+      "narration": "He picked up the remote and turned on the TV.",
+      "props": [
+        { "id": "hand_remote", "type": "remote", "heldBy": "alex", "hand": "R" }
+      ],
+      "screens": {
+        "tv": {
+          "mode": "tv_broadcast",
+          "theme": "apocalypse",
+          "onAt": 1.6,
+          "headline": "PLANETARY EMERGENCY",
+          "ticker": "ASTEROID IMPACT IMMINENT — SEEK SHELTER IMMEDIATELY"
+        }
+      },
+      "actors": [
+        { "id": "alex", "action": "click_remote", "expr": "confused", "face": "prop:tv", "lookAt": "prop:tv" }
+      ]
+    },
+    {
+      "set": "living",
+      "mood": "fear",
+      "dur": 3.0,
+      "narration": "The anchor warned the world was ending tonight.",
+      "camera": { "shot": "closeup", "subject": "alex" },
+      "screens": {
+        "tv": {
+          "mode": "tv_broadcast",
+          "theme": "apocalypse",
+          "onAt": 0.0,
+          "headline": "PLANETARY EMERGENCY",
+          "ticker": "ASTEROID IMPACT IMMINENT — SEEK SHELTER IMMEDIATELY"
+        }
+      },
+      "actors": [
+        { "id": "alex", "action": "gasp_recoil", "expr": "shock", "face": "prop:tv", "lookAt": "prop:tv" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "version": 3,
+  "title": "Open Ocean Rescue (v24)",
+  "idea": "Two fishermen row across a hand-sketched watercolor ocean in a wooden boat, then one swims in open water clear of the boat toward a floating buoy.",
+  "sets": {
+    "sea": { "template": "open_ocean", "extras": 0 }
+  },
+  "cast": {
+    "sailor_a": { "archetype": "hiker_jacket", "start": { "set": "sea", "x": -1.4, "z": -4.0 }, "face": "front" },
+    "sailor_b": { "archetype": "bystander_cap", "start": { "set": "sea", "x": 1.6, "z": -4.0 }, "face": "front" },
+    "swimmer": { "archetype": "beach_friend", "start": { "set": "sea", "x": 2.6, "z": 2.5 }, "face": "front", "visibleFrom": 3.6, "visibleUntil": 8.0 }
+  },
+  "beats": [
+    {
+      "set": "sea",
+      "mood": "positive",
+      "lighting": "daylight",
+      "dur": 3.6,
+      "narration": "Out on the open sea, two fishermen rowed their wooden boat.",
+      "camera": [
+        { "shot": "establishing", "subject": "sailor_a", "dur": 1.8 },
+        { "shot": "two_shot", "subject": "sailor_b", "dur": 1.8 }
+      ],
+      "actors": [
+        { "id": "sailor_a", "action": "row_boat", "expr": "happy", "face": "front" },
+        { "id": "sailor_b", "action": "sit_boat", "expr": "neutral", "react": { "at": 2.0, "expr": "focused", "action": "point_explain" }, "face": "front", "lookAt": "prop:buoy" }
+      ]
+    },
+    {
+      "set": "sea",
+      "mood": "fear",
+      "lighting": "daylight",
+      "dur": 4.2,
+      "narration": "Spotting a drifting buoy nearby, a diver swam through the waves.",
+      "camera": { "shot": "medium", "subject": "swimmer" },
+      "actors": [
+        { "id": "sailor_a", "action": "shout_call", "expr": "happy", "face": "right" },
+        { "id": "swimmer", "action": "swim", "to": { "set": "sea", "x": 5.2, "z": 2.5 }, "expr": "focused", "react": { "at": 2.0, "expr": "determined" }, "face": "front" }
+      ]
+    }
+  ]
+}

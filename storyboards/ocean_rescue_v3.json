@@ -1,0 +1,45 @@
+{
+  "version": 3,
+  "title": "Distant Ocean Rescue (v24)",
+  "idea": "A lifeguard on the sandy shore spots a boy drowning far out in the ocean; the camera sweeps cinematically across the water to reveal him chest-deep thrashing with animated water ripples.",
+  "sets": {
+    "coast": { "template": "beach", "extras": 0 }
+  },
+  "cast": {
+    "lifeguard": { "archetype": "beach_friend", "start": "coast:shore", "face": "front" },
+    "boy": { "archetype": "kid_striped", "start": "coast:far_water", "face": "front" }
+  },
+  "beats": [
+    {
+      "set": "coast",
+      "mood": "neutral",
+      "dur": 2.4,
+      "narration": "On the quiet shore, Dan scanned the distant waves.",
+      "camera": { "shot": "establishing", "subject": "lifeguard" },
+      "setPieces": {
+        "ripples": { "anim": "ripple", "at": 0.0, "dur": 2.4 }
+      },
+      "actors": [
+        { "id": "lifeguard", "action": "think_chin", "expr": "focused", "react": { "at": 1.1, "expr": "shock", "action": "point_explain" }, "face": "front" },
+        { "id": "boy", "action": "drown_thrash", "expr": "terrified", "face": "front" }
+      ]
+    },
+    {
+      "set": "coast",
+      "mood": "fear",
+      "dur": 3.4,
+      "narration": "Far out past the breakers, a boy was drowning.",
+      "camera": [
+        { "shot": "spot_distant", "subject": "boy", "dur": 1.8 },
+        { "shot": "closeup", "subject": "boy", "dur": 1.6 }
+      ],
+      "setPieces": {
+        "ripples": { "anim": "ripple", "at": 0.0, "dur": 3.4 }
+      },
+      "actors": [
+        { "id": "lifeguard", "action": "shout_call", "expr": "shock", "face": "front", "lookAt": "boy" },
+        { "id": "boy", "action": "drown_thrash", "expr": "terrified", "face": "front" }
+      ]
+    }
+  ]
+}

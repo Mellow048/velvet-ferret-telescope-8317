@@ -1,0 +1,1106 @@
+{
+  "version": 2,
+  "title": "The Last Lighthouse Keeper",
+  "fps": 24,
+  "duration": 26.0,
+  "aspect": "9:16",
+  "allowRepeatedWords": [
+    "light",
+    "storm",
+    "ship",
+    "the",
+    "he",
+    "a"
+  ],
+  "idea": {
+    "premise": "During a violent coastal storm, an aging lighthouse keeper refuses to abandon a jammed beacon lamp while a passenger ship nears the rocks\u2014remembering the shipwreck he survived decades ago before cranking the lamp back on at dawn.",
+    "world": "A vaulted stone lighthouse lantern room with dual storm-view windows and a brass beacon spotlight, fading to a 1900s retro-TV monochrome rocky coastline shipwreck and returning to blazing golden-hour dawn.",
+    "signature": "Zelva-grade close-ups, noir-to-golden-hour lighting contrast, multi-action acting, and 1900s retro-TV coastal shipwreck flashback"
+  },
+  "sets": {
+    "lantern_room": {
+      "label": "Lighthouse Lantern Room",
+      "room": {
+        "size": [
+          18,
+          11.5,
+          18
+        ],
+        "wall": "#3c4b64",
+        "floor": "#545d6b",
+        "ceiling": "#2a3548",
+        "trim": "#232c3d",
+        "arch": "vault",
+        "floorPattern": "concrete",
+        "windows": "both",
+        "windowSky": "#4b6996",
+        "windowTrees": "#24344c",
+        "lighting": "noir_night",
+        "sunbeam": true
+      },
+      "extras": 0,
+      "props": [
+        {
+          "type": "spotlight",
+          "at": [
+            0.0,
+            0,
+            -5.8
+          ],
+          "rot": 0,
+          "id": "beacon_lamp"
+        },
+        {
+          "type": "clock",
+          "at": [
+            0.0,
+            0,
+            -8.65
+          ],
+          "id": "tower_clock"
+        },
+        {
+          "type": "table",
+          "at": [
+            -5.6,
+            0,
+            -3.4
+          ],
+          "rot": 90,
+          "id": "log_table"
+        },
+        {
+          "type": "books",
+          "on": "log_table",
+          "offset": [
+            0.0,
+            0.2
+          ]
+        },
+        {
+          "type": "crate",
+          "at": [
+            5.8,
+            0,
+            -4.4
+          ]
+        },
+        {
+          "type": "barrel",
+          "at": [
+            5.8,
+            0,
+            2.2
+          ]
+        }
+      ]
+    },
+    "wreck_coast": {
+      "label": "1924 Shipwreck Rocks",
+      "room": {
+        "size": [
+          34,
+          12.0,
+          34
+        ],
+        "exterior": true,
+        "floor": "#7f8286",
+        "ground": "#365c7a",
+        "horizon": "coast"
+      },
+      "door": false,
+      "fx": "ocean_waves",
+      "extras": [
+        {
+          "archetype": "beach_girlfriend",
+          "x": -4.6,
+          "z": -9.4,
+          "action": "gasp_recoil",
+          "expr": "shock",
+          "forward": [
+            0.4,
+            0,
+            0.92
+          ]
+        }
+      ],
+      "props": [
+        {
+          "type": "rock",
+          "at": [
+            -6.4,
+            0,
+            -11.4
+          ]
+        },
+        {
+          "type": "rock",
+          "at": [
+            6.4,
+            0,
+            -10.8
+          ]
+        },
+        {
+          "type": "buoy",
+          "at": [
+            4.4,
+            0,
+            -13.6
+          ]
+        },
+        {
+          "type": "boat",
+          "at": [
+            0.4,
+            0,
+            -13.2
+          ],
+          "id": "wreck_boat"
+        }
+      ]
+    }
+  },
+  "cast": {
+    "keeper": {
+      "archetype": "parent_tall",
+      "build": "broad_hero",
+      "start": {
+        "set": "lantern_room",
+        "x": -1.4,
+        "z": -1.6
+      },
+      "forward": [
+        0.25,
+        0,
+        0.97
+      ],
+      "visibility": [
+        {
+          "from": 0.0,
+          "to": 12.0
+        },
+        {
+          "from": 18.0,
+          "to": 26.0
+        }
+      ]
+    },
+    "apprentice": {
+      "archetype": "beach_friend",
+      "start": {
+        "set": "lantern_room",
+        "x": 2.0,
+        "z": -1.2
+      },
+      "forward": [
+        -0.35,
+        0,
+        0.94
+      ],
+      "visibility": [
+        {
+          "from": 0.0,
+          "to": 12.0
+        },
+        {
+          "from": 18.0,
+          "to": 26.0
+        }
+      ]
+    },
+    "young_keeper": {
+      "archetype": "young_dan",
+      "build": "broad_hero",
+      "start": {
+        "set": "wreck_coast",
+        "x": -0.4,
+        "z": -8.4
+      },
+      "forward": [
+        0.15,
+        0,
+        0.99
+      ],
+      "visibility": [
+        {
+          "from": 11.8,
+          "to": 18.4
+        }
+      ]
+    },
+    "sailor": {
+      "archetype": "drowning_man",
+      "start": {
+        "set": "wreck_coast",
+        "x": 2.4,
+        "z": -9.8
+      },
+      "forward": [
+        -0.3,
+        0,
+        0.95
+      ],
+      "visibility": [
+        {
+          "from": 11.8,
+          "to": 18.4
+        }
+      ]
+    }
+  },
+  "beats": [
+    {
+      "start": 0.0,
+      "end": 3.6,
+      "set": "lantern_room",
+      "label": "The Beacon Dies",
+      "mood": "fear",
+      "lighting": "noir_night",
+      "words": [
+        "IN",
+        "THE",
+        "STORM",
+        "THE",
+        "BEACON",
+        "DIED"
+      ],
+      "wordTimings": [
+        {
+          "word": "IN",
+          "start": 0.08,
+          "end": 0.473
+        },
+        {
+          "word": "THE",
+          "start": 0.473,
+          "end": 0.965
+        },
+        {
+          "word": "STORM",
+          "start": 0.965,
+          "end": 1.653
+        },
+        {
+          "word": "THE",
+          "start": 1.653,
+          "end": 2.144
+        },
+        {
+          "word": "BEACON",
+          "start": 2.144,
+          "end": 2.93
+        },
+        {
+          "word": "DIED",
+          "start": 2.93,
+          "end": 3.52
+        }
+      ],
+      "camera": [
+        {
+          "move": "push",
+          "subject": "face:keeper",
+          "azimuth": -12,
+          "azimuthTo": 10,
+          "elevation": 2,
+          "elevationTo": 0,
+          "size": "medium",
+          "sizeTo": "medium",
+          "fov": 42,
+          "fovTo": 36,
+          "headroom": 0.22,
+          "dur": 1.8,
+          "blend": 0.45
+        },
+        {
+          "move": "orbit",
+          "subject": {
+            "set": "lantern_room",
+            "x": 0.0,
+            "z": -2.4,
+            "h": 5.6
+          },
+          "azimuth": 12,
+          "azimuthTo": -18,
+          "elevation": 5,
+          "elevationTo": 4,
+          "size": "wide",
+          "sizeTo": "full",
+          "fov": 54,
+          "fovTo": 50,
+          "headroom": 0.26,
+          "dur": 1.8,
+          "blend": 0.65
+        }
+      ],
+      "actors": [
+        {
+          "id": "keeper",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "gasp_recoil",
+              "expr": "shock",
+              "forward": [
+                0.25,
+                0,
+                0.97
+              ]
+            },
+            {
+              "at": 1.8,
+              "action": "shout_call",
+              "expr": "angry_vein",
+              "mouth": "talk",
+              "forward": [
+                0.25,
+                0,
+                0.97
+              ]
+            }
+          ]
+        },
+        {
+          "id": "apprentice",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "gasp_recoil",
+              "expr": "shock",
+              "forward": [
+                -0.35,
+                0,
+                0.94
+              ]
+            },
+            {
+              "at": 1.8,
+              "action": "talk_plead",
+              "expr": "sad",
+              "mouth": "talk",
+              "forward": [
+                -0.35,
+                0,
+                0.94
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "start": 3.6,
+      "end": 8.2,
+      "set": "lantern_room",
+      "label": "Hold the Tower",
+      "mood": "fear",
+      "lighting": "noir_night",
+      "words": [
+        "HIS",
+        "BOY",
+        "BEGGED",
+        "LEAVE",
+        "NOW",
+        "BUT",
+        "HE",
+        "SHOUTED",
+        "NO"
+      ],
+      "wordTimings": [
+        {
+          "word": "HIS",
+          "start": 3.68,
+          "end": 4.107
+        },
+        {
+          "word": "BOY",
+          "start": 4.107,
+          "end": 4.534
+        },
+        {
+          "word": "BEGGED",
+          "start": 4.534,
+          "end": 5.217
+        },
+        {
+          "word": "LEAVE",
+          "start": 5.217,
+          "end": 5.815
+        },
+        {
+          "word": "NOW",
+          "start": 5.815,
+          "end": 6.242
+        },
+        {
+          "word": "BUT",
+          "start": 6.242,
+          "end": 6.668
+        },
+        {
+          "word": "HE",
+          "start": 6.668,
+          "end": 7.01
+        },
+        {
+          "word": "SHOUTED",
+          "start": 7.01,
+          "end": 7.778
+        },
+        {
+          "word": "NO",
+          "start": 7.778,
+          "end": 8.12
+        }
+      ],
+      "camera": [
+        {
+          "move": "orbit",
+          "subject": "face:apprentice",
+          "azimuth": 14,
+          "azimuthTo": -12,
+          "elevation": 2,
+          "elevationTo": 1,
+          "size": "medium",
+          "sizeTo": "medium",
+          "fov": 42,
+          "fovTo": 38,
+          "headroom": 0.22,
+          "dur": 1.8,
+          "blend": 0.65
+        },
+        {
+          "move": "orbit",
+          "subject": "face:keeper",
+          "azimuth": -14,
+          "azimuthTo": 14,
+          "elevation": 2,
+          "elevationTo": 0,
+          "size": "medium",
+          "sizeTo": "medium",
+          "fov": 40,
+          "fovTo": 36,
+          "headroom": 0.22,
+          "dur": 2.8,
+          "blend": 0.65
+        }
+      ],
+      "actors": [
+        {
+          "id": "apprentice",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "talk_plead",
+              "expr": "sad",
+              "mouth": "talk",
+              "forward": [
+                -0.35,
+                0,
+                0.94
+              ]
+            },
+            {
+              "at": 2.4,
+              "action": "hands_up",
+              "expr": "shock",
+              "forward": [
+                -0.35,
+                0,
+                0.94
+              ]
+            }
+          ]
+        },
+        {
+          "id": "keeper",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "point_explain",
+              "expr": "angry_vein",
+              "mouth": "talk",
+              "forward": [
+                0.25,
+                0,
+                0.97
+              ]
+            },
+            {
+              "at": 2.2,
+              "action": "shout_call",
+              "expr": "angry_vein",
+              "mouth": "talk",
+              "forward": [
+                0.25,
+                0,
+                0.97
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "start": 8.2,
+      "end": 12.0,
+      "set": "lantern_room",
+      "label": "Fighting the Gear",
+      "mood": "fear",
+      "lighting": "noir_night",
+      "words": [
+        "A",
+        "SHIP",
+        "WAS",
+        "HEADING",
+        "FOR",
+        "THE",
+        "ROCKS"
+      ],
+      "wordTimings": [
+        {
+          "word": "A",
+          "start": 8.28,
+          "end": 8.635
+        },
+        {
+          "word": "SHIP",
+          "start": 8.635,
+          "end": 9.168
+        },
+        {
+          "word": "WAS",
+          "start": 9.168,
+          "end": 9.612
+        },
+        {
+          "word": "HEADING",
+          "start": 9.612,
+          "end": 10.411
+        },
+        {
+          "word": "FOR",
+          "start": 10.411,
+          "end": 10.855
+        },
+        {
+          "word": "THE",
+          "start": 10.855,
+          "end": 11.299
+        },
+        {
+          "word": "ROCKS",
+          "start": 11.299,
+          "end": 11.92
+        }
+      ],
+      "camera": [
+        {
+          "move": "orbit",
+          "subject": {
+            "set": "lantern_room",
+            "x": -0.4,
+            "z": -2.0,
+            "h": 5.6
+          },
+          "azimuth": 18,
+          "azimuthTo": -16,
+          "elevation": 4,
+          "elevationTo": 3,
+          "size": "full",
+          "sizeTo": "wide",
+          "fov": 50,
+          "fovTo": 54,
+          "headroom": 0.26,
+          "dur": 3.8,
+          "blend": 0.75
+        }
+      ],
+      "actors": [
+        {
+          "id": "keeper",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "pull_rope",
+              "expr": "angry_vein",
+              "forward": [
+                0.2,
+                0,
+                0.98
+              ]
+            },
+            {
+              "at": 2.0,
+              "action": "shout_call",
+              "expr": "shock",
+              "mouth": "talk",
+              "forward": [
+                0.2,
+                0,
+                0.98
+              ]
+            }
+          ]
+        },
+        {
+          "id": "apprentice",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "point_explain",
+              "expr": "shock",
+              "forward": [
+                -0.35,
+                0,
+                0.94
+              ]
+            },
+            {
+              "at": 2.0,
+              "action": "pull_rope",
+              "expr": "angry_vein",
+              "forward": [
+                -0.35,
+                0,
+                0.94
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "start": 12.0,
+      "end": 18.2,
+      "set": "wreck_coast",
+      "label": "The 1924 Wreck",
+      "mood": "sadness",
+      "filter": "retro_tv",
+      "words": [
+        "DECADES",
+        "AGO",
+        "HIS",
+        "OWN",
+        "BOAT",
+        "SANK",
+        "HERE",
+        "AND",
+        "HE",
+        "SWORE",
+        "NEVER",
+        "AGAIN"
+      ],
+      "wordTimings": [
+        {
+          "word": "DECADES",
+          "start": 12.08,
+          "end": 12.835
+        },
+        {
+          "word": "AGO",
+          "start": 12.835,
+          "end": 13.254
+        },
+        {
+          "word": "HIS",
+          "start": 13.254,
+          "end": 13.674
+        },
+        {
+          "word": "OWN",
+          "start": 13.674,
+          "end": 14.093
+        },
+        {
+          "word": "BOAT",
+          "start": 14.093,
+          "end": 14.597
+        },
+        {
+          "word": "SANK",
+          "start": 14.597,
+          "end": 15.1
+        },
+        {
+          "word": "HERE",
+          "start": 15.1,
+          "end": 15.603
+        },
+        {
+          "word": "AND",
+          "start": 15.603,
+          "end": 16.023
+        },
+        {
+          "word": "HE",
+          "start": 16.023,
+          "end": 16.358
+        },
+        {
+          "word": "SWORE",
+          "start": 16.358,
+          "end": 16.946
+        },
+        {
+          "word": "NEVER",
+          "start": 16.946,
+          "end": 17.533
+        },
+        {
+          "word": "AGAIN",
+          "start": 17.533,
+          "end": 18.12
+        }
+      ],
+      "camera": [
+        {
+          "move": "fade",
+          "subject": {
+            "set": "wreck_coast",
+            "x": 0.6,
+            "z": -9.2,
+            "h": 5.4
+          },
+          "azimuth": 18,
+          "elevation": 6,
+          "size": "wide",
+          "fov": 54,
+          "headroom": 0.26,
+          "dur": 0.5
+        },
+        {
+          "move": "orbit",
+          "subject": {
+            "set": "wreck_coast",
+            "x": 0.6,
+            "z": -9.2,
+            "h": 5.4
+          },
+          "azimuth": 18,
+          "azimuthTo": -16,
+          "elevation": 6,
+          "elevationTo": 5,
+          "size": "wide",
+          "sizeTo": "full",
+          "fov": 54,
+          "fovTo": 50,
+          "headroom": 0.26,
+          "dur": 3.0,
+          "blend": 0.75
+        },
+        {
+          "move": "orbit",
+          "subject": "face:young_keeper",
+          "azimuth": -14,
+          "azimuthTo": 14,
+          "elevation": 2,
+          "elevationTo": 1,
+          "size": "medium",
+          "sizeTo": "medium",
+          "fov": 42,
+          "fovTo": 38,
+          "headroom": 0.22,
+          "dur": 2.7,
+          "blend": 0.75
+        }
+      ],
+      "actors": [
+        {
+          "id": "young_keeper",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "pull_rope",
+              "expr": "angry_vein",
+              "forward": [
+                0.15,
+                0,
+                0.99
+              ]
+            },
+            {
+              "at": 3.2,
+              "action": "shout_call",
+              "expr": "shock",
+              "mouth": "talk",
+              "forward": [
+                0.15,
+                0,
+                0.99
+              ]
+            }
+          ]
+        },
+        {
+          "id": "sailor",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "hands_up",
+              "expr": "shock",
+              "forward": [
+                -0.3,
+                0,
+                0.95
+              ]
+            },
+            {
+              "at": 3.0,
+              "action": "talk_plead",
+              "expr": "sad",
+              "forward": [
+                -0.3,
+                0,
+                0.95
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "start": 18.2,
+      "end": 23.0,
+      "set": "lantern_room",
+      "label": "Light Restored",
+      "mood": "positive",
+      "lighting": "golden_hour",
+      "flashAt": 21.35,
+      "words": [
+        "THE",
+        "LIGHT",
+        "ROARED",
+        "BACK",
+        "EVERY",
+        "SOUL",
+        "SAVED!"
+      ],
+      "highlight": "SAVED!",
+      "wordTimings": [
+        {
+          "word": "THE",
+          "start": 18.4,
+          "end": 18.75
+        },
+        {
+          "word": "LIGHT",
+          "start": 18.75,
+          "end": 19.25
+        },
+        {
+          "word": "ROARED",
+          "start": 19.25,
+          "end": 19.8
+        },
+        {
+          "word": "BACK",
+          "start": 19.8,
+          "end": 20.3
+        },
+        {
+          "word": "EVERY",
+          "start": 20.3,
+          "end": 20.8
+        },
+        {
+          "word": "SOUL",
+          "start": 20.8,
+          "end": 21.25
+        },
+        {
+          "word": "SAVED!",
+          "start": 21.4,
+          "end": 22.9
+        }
+      ],
+      "reveal": {
+        "word": "SAVED!",
+        "subject": "face:keeper",
+        "lead": 0.45,
+        "camera": {
+          "size": "medium",
+          "sizeTo": "medium",
+          "azimuth": 14,
+          "azimuthTo": 4,
+          "elevation": 2,
+          "elevationTo": 0,
+          "fov": 42,
+          "fovTo": 35,
+          "headroom": 0.22,
+          "duration": 0.45
+        }
+      },
+      "camera": [
+        {
+          "move": "fade",
+          "subject": {
+            "set": "lantern_room",
+            "x": 0.0,
+            "z": -2.0,
+            "h": 5.6
+          },
+          "azimuth": -16,
+          "elevation": 5,
+          "size": "wide",
+          "fov": 54,
+          "headroom": 0.26,
+          "dur": 0.5
+        },
+        {
+          "move": "orbit",
+          "subject": {
+            "set": "lantern_room",
+            "x": 0.0,
+            "z": -2.0,
+            "h": 5.6
+          },
+          "azimuth": -16,
+          "azimuthTo": 14,
+          "elevation": 5,
+          "elevationTo": 3,
+          "size": "wide",
+          "sizeTo": "full",
+          "fov": 54,
+          "fovTo": 48,
+          "headroom": 0.26,
+          "dur": 4.3,
+          "blend": 0.75
+        }
+      ],
+      "actors": [
+        {
+          "id": "keeper",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "pull_rope",
+              "expr": "excited",
+              "forward": [
+                0.2,
+                0,
+                0.98
+              ]
+            },
+            {
+              "at": 2.4,
+              "action": "cheer",
+              "expr": "happy",
+              "forward": [
+                0.2,
+                0,
+                0.98
+              ]
+            }
+          ]
+        },
+        {
+          "id": "apprentice",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "point_explain",
+              "expr": "excited",
+              "forward": [
+                -0.3,
+                0,
+                0.95
+              ]
+            },
+            {
+              "at": 2.4,
+              "action": "cheer",
+              "expr": "happy",
+              "forward": [
+                -0.3,
+                0,
+                0.95
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "start": 23.0,
+      "end": 26.0,
+      "set": "lantern_room",
+      "label": "Dawn Over the Coast",
+      "mood": "positive",
+      "lighting": "golden_hour",
+      "words": [
+        "HE",
+        "HELD",
+        "HIS",
+        "POST"
+      ],
+      "wordTimings": [
+        {
+          "word": "HE",
+          "start": 23.08,
+          "end": 23.621
+        },
+        {
+          "word": "HELD",
+          "start": 23.621,
+          "end": 24.432
+        },
+        {
+          "word": "HIS",
+          "start": 24.432,
+          "end": 25.109
+        },
+        {
+          "word": "POST",
+          "start": 25.109,
+          "end": 25.92
+        }
+      ],
+      "camera": [
+        {
+          "move": "pull_back",
+          "subject": {
+            "set": "lantern_room",
+            "x": 0.0,
+            "z": -2.0,
+            "h": 5.8
+          },
+          "azimuth": 6,
+          "azimuthTo": -22,
+          "elevation": 2,
+          "elevationTo": 6,
+          "size": "full",
+          "sizeTo": "wide",
+          "fov": 44,
+          "fovTo": 56,
+          "headroom": 0.28,
+          "dur": 3.0,
+          "blend": 0.85
+        }
+      ],
+      "actors": [
+        {
+          "id": "keeper",
+          "action": "point_explain",
+          "expr": "happy",
+          "forward": [
+            0.15,
+            0,
+            0.99
+          ]
+        },
+        {
+          "id": "apprentice",
+          "action": "cheer",
+          "expr": "happy",
+          "forward": [
+            -0.25,
+            0,
+            0.97
+          ]
+        }
+      ]
+    }
+  ]
+}

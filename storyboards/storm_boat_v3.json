@@ -1,0 +1,91 @@
+{
+  "version": 3,
+  "title": "Struck at Sea — Storm Boat Survival (v24)",
+  "idea": "Two fishermen sit aboard a wooden boat on the open ocean when a storm rolls in, a jagged lightning bolt strikes, the boat capsizes throwing a sailor mid-air into the waves, and he swims freestyle through the water to reach shore.",
+  "allowRepeatedWords": ["boat", "storm", "waves", "water", "swam", "shore"],
+  "sets": {
+    "sea": { "template": "open_ocean", "extras": 0 },
+    "shore": { "template": "beach", "extras": 0 }
+  },
+  "cast": {
+    "sailor": { "archetype": "hiker_jacket", "start": { "set": "sea", "x": -1.2, "z": -3.8 }, "face": "front", "visibleFrom": 0, "visibleUntil": 15.4 },
+    "mate": { "archetype": "bystander_cap", "start": { "set": "sea", "x": 1.6, "z": -3.8 }, "face": "front", "visibleFrom": 0, "visibleUntil": 15.4 },
+    "survivor": { "archetype": "hiker_jacket", "start": "shore:center", "face": "front", "visibleFrom": 15.4, "visibleUntil": 22.0 }
+  },
+  "beats": [
+    {
+      "set": "sea",
+      "mood": "neutral",
+      "dur": 3.6,
+      "narration": "Out on the ocean, two fishermen sat calmly inside their boat.",
+      "camera": [
+        { "shot": "macro_wide", "subject": "prop:boat", "dur": 1.8 },
+        { "shot": "two_shot", "subject": "sailor", "dur": 1.8 }
+      ],
+      "actors": [
+        { "id": "sailor", "action": "sit_sofa", "expr": "happy", "react": { "at": 2.0, "action": "point_explain" }, "face": "front", "lookAt": "mate" },
+        { "id": "mate", "action": "sit_sofa", "expr": "happy", "face": "front", "lookAt": "sailor" }
+      ]
+    },
+    {
+      "set": "sea",
+      "mood": "fear",
+      "fx": "storm",
+      "lightningAt": 4.8,
+      "dur": 3.8,
+      "narration": "Without warning, a sudden storm unleashed blinding lightning above the waves.",
+      "camera": [
+        { "shot": "macro_spectacle", "subject": "prop:boat", "dur": 1.9 },
+        { "shot": "reaction_closeup", "subject": "sailor", "dur": 1.9 }
+      ],
+      "actors": [
+        { "id": "sailor", "action": "sit_sofa", "expr": "happy", "react": { "at": 2.3, "expr": "terrified", "action": "shield_face" }, "face": "front" },
+        { "id": "mate", "action": "shield_face", "expr": "happy", "react": { "at": 0.8, "expr": "worried" }, "face": "front" }
+      ]
+    },
+    {
+      "set": "sea",
+      "mood": "fear",
+      "fx": "storm",
+      "lightningAt": 8.4,
+      "dur": 3.6,
+      "narration": "A massive swell capsized the boat and threw him flying overboard.",
+      "camera": { "shot": "macro_spectacle", "subject": "prop:boat" },
+      "setPieces": {
+        "boat": { "anim": "capsize", "at": 0.3, "dur": 3.4 }
+      },
+      "actors": [
+        { "id": "sailor", "action": "fall_air", "expr": "terrified", "face": "front" },
+        { "id": "mate", "action": "fall_air", "expr": "worried", "face": "front" }
+      ]
+    },
+    {
+      "set": "sea",
+      "mood": "fear",
+      "fx": "storm",
+      "dur": 4.4,
+      "narration": "Plunged into freezing water, he swam hard toward the distant buoy.",
+      "camera": { "shot": "medium", "subject": "sailor" },
+      "setPieces": {
+        "boat": { "anim": "capsize", "at": 0.0, "dur": 0.2 }
+      },
+      "actors": [
+        { "id": "sailor", "action": "swim", "to": { "set": "sea", "x": 5.2, "z": 1.8 }, "expr": "terrified", "react": { "at": 1.6, "expr": "determined" }, "face": "front" },
+        { "id": "mate", "action": "swim", "to": { "set": "sea", "x": 3.0, "z": -4.5 }, "expr": "determined", "face": "front" }
+      ]
+    },
+    {
+      "set": "shore",
+      "mood": "positive",
+      "dur": 4.2,
+      "narration": "Exhausted but alive, he finally reached the sunlit beach safely.",
+      "camera": [
+        { "move": "fade", "subject": "shore", "size": "wide", "dur": 0.6 },
+        { "shot": "hero", "subject": "survivor", "dur": 3.6 }
+      ],
+      "actors": [
+        { "id": "survivor", "action": "gasp_recoil", "expr": "worried", "react": { "at": 1.8, "expr": "relieved", "action": "celebrate_jump" }, "face": "front" }
+      ]
+    }
+  ]
+}

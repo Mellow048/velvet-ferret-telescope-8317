@@ -1,0 +1,65 @@
+{
+  "version": 3,
+  "title": "Big 3D Set-Pieces Showcase (v21)",
+  "idea": "Demonstrates macro 3D storytelling: people visible inside a cutaway house, a wrecking ball demolishing a house, and a locomotive plunging off a cliff.",
+  "allowRepeatedWords": ["house", "inside", "cliff"],
+  "sets": {
+    "suburb": { "template": "suburb_street", "extras": 0 },
+    "canyon": { "template": "cliff_railway", "extras": 0 }
+  },
+  "cast": {
+    "resident_a": { "archetype": "parent_tall", "start": { "set": "suburb", "x": -9.8, "z": -7.8 }, "face": "front", "visibleFrom": 0, "visibleUntil": 8.4 },
+    "resident_b": { "archetype": "parent_curly", "start": { "set": "suburb", "x": -5.2, "z": -7.8 }, "face": "front", "visibleFrom": 0, "visibleUntil": 8.4 },
+    "witness": { "archetype": "bystander_cap", "start": { "set": "canyon", "x": 10.5, "z": 1.0 }, "face": "left", "visibleFrom": 8.4, "visibleUntil": 14.0 }
+  },
+  "beats": [
+    {
+      "set": "suburb",
+      "mood": "neutral",
+      "dur": 3.6,
+      "narration": "Inside this quiet house, two neighbors talked calmly.",
+      "setPieces": { "cutaway_house": { "anim": "reveal_interior", "at": 0.7, "dur": 0.9, "closeAt": 2.6, "closeDur": 0.8 } },
+      "camera": [
+        { "shot": "macro_wide", "subject": "prop:cutaway_house", "dur": 1.8 },
+        { "shot": "macro_spectacle", "subject": "prop:cutaway_house", "dur": 1.8 }
+      ],
+      "actors": [
+        { "id": "resident_a", "action": "talk_plead", "expr": "happy", "face": "front", "lookAt": "resident_b" },
+        { "id": "resident_b", "action": "point_explain", "expr": "neutral", "react": { "at": 2.2, "expr": "confused" }, "face": "front", "lookAt": "resident_a" }
+      ]
+    },
+    {
+      "set": "suburb",
+      "mood": "fear",
+      "dur": 3.8,
+      "narration": "Next door, a giant wrecking ball demolished the house.",
+      "flashAt": 5.6,
+      "camera": { "shot": "macro_spectacle", "subject": "prop:target_house" },
+      "setPieces": {
+        "crane": { "anim": "swing_hit", "at": 0.2, "dur": 2.4 },
+        "target_house": { "anim": "demolish", "at": 1.1, "dur": 2.8 }
+      },
+      "actors": [
+        { "id": "resident_a", "action": "gasp_recoil", "expr": "happy", "face": "right" },
+        { "id": "resident_b", "action": "shield_face", "expr": "confused", "face": "right" }
+      ]
+    },
+    {
+      "set": "canyon",
+      "mood": "fear",
+      "dur": 5.0,
+      "narration": "Miles away, a runaway train plunged straight off the cliff.",
+      "speedLines": true,
+      "camera": [
+        { "move": "fade", "subject": "prop:cliff", "size": "wide", "dur": 0.6 },
+        { "shot": "macro_spectacle", "subject": "prop:cliff", "dur": 4.4 }
+      ],
+      "setPieces": {
+        "train": { "anim": "fall_cliff", "at": 0.8, "dur": 3.6 }
+      },
+      "actors": [
+        { "id": "witness", "action": "gasp_recoil", "expr": "worried", "face": "left" }
+      ]
+    }
+  ]
+}

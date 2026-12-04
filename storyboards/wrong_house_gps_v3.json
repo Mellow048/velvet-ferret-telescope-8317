@@ -1,0 +1,147 @@
+{
+  "version": 3,
+  "title": "GPS Glitch Demolished the Wrong House (2016)",
+  "idea": "In March 2016 in Rowlett, Texas, homeowner Lindsay Diaz was repairing her tornado-damaged duplex on Calypso Drive when a demolition crew followed a GPS pin to the wrong street, swung a wrecking ball through her home, and texted that it was not a big deal before local TV news exposed the blunder.",
+  "allowRepeatedWords": ["house", "wrong", "street", "texas", "demolished", "rubble", "crew", "gps", "home", "phone", "tv"],
+  "sets": {
+    "suburb": { "template": "suburb_street", "extras": 0 },
+    "living": { "template": "living_room", "extras": 0 }
+  },
+  "cast": {
+    "lindsay": { "archetype": "girlfriend", "start": { "set": "suburb", "x": -9.2, "z": -6.2 }, "face": "front", "visibleFrom": 0, "visibleUntil": 21.8 },
+    "neighbor": { "archetype": "parent_curly", "start": { "set": "suburb", "x": -5.6, "z": -8.8 }, "face": "front", "visibleFrom": 0, "visibleUntil": 21.8 },
+    "foreman": { "archetype": "bystander_cap", "start": { "set": "suburb", "x": 3.5, "z": 1.2 }, "face": "front", "visibleFrom": 0, "visibleUntil": 21.8 },
+    "lindsay_tv": { "archetype": "girlfriend", "start": "living:center", "face": "prop:tv", "visibleFrom": 21.8, "visibleUntil": 34.0 }
+  },
+  "beats": [
+    {
+      "set": "suburb",
+      "mood": "neutral",
+      "dur": 3.8,
+      "narration": "In Texas, Lindsay planned repairs inside her quiet house.",
+      "camera": [
+        { "shot": "macro_wide", "subject": "prop:cutaway_house", "dur": 1.9 },
+        { "shot": "macro_spectacle", "subject": "prop:cutaway_house", "dur": 1.9 }
+      ],
+      "setPieces": {
+        "cutaway_house": { "anim": "reveal_interior", "at": 0.6, "dur": 0.9, "closeAt": 2.9, "closeDur": 0.75 }
+      },
+      "actors": [
+        { "id": "lindsay", "action": "talk_plead", "expr": "happy", "react": { "at": 2.1, "expr": "determined", "action": "point_explain" }, "face": "front", "lookAt": "neighbor" },
+        { "id": "neighbor", "action": "point_explain", "expr": "happy", "react": { "at": 2.2, "action": "talk_plead" }, "face": "front", "lookAt": "lindsay" },
+        { "id": "foreman", "action": "check_phone", "expr": "neutral", "face": "front" }
+      ]
+    },
+    {
+      "set": "suburb",
+      "mood": "neutral",
+      "dur": 3.8,
+      "narration": "Down the block, a demolition foreman checked his phone.",
+      "screens": {
+        "phone": {
+          "mode": "lockscreen",
+          "onAt": 0.5,
+          "time": "8:15 AM",
+          "date": "MARCH 22, 2016",
+          "bannerTitle": "GPS PIN",
+          "banner": "7601 Cousteau -> Calypso Dr"
+        }
+      },
+      "actors": [
+        { "id": "foreman", "action": "check_phone", "expr": "neutral", "react": { "at": 0.9, "expr": "smug" }, "face": "front", "lookAt": "prop:phone" }
+      ]
+    },
+    {
+      "set": "suburb",
+      "mood": "fear",
+      "dur": 4.4,
+      "narration": "The GPS sent the wrecking crew to the wrong house.",
+      "flashAt": 9.2,
+      "camera": [
+        { "shot": "macro_wide", "subject": "prop:target_house", "dur": 2.0 },
+        { "shot": "macro_spectacle", "subject": "prop:target_house", "dur": 2.4 }
+      ],
+      "setPieces": {
+        "crane": { "anim": "swing_hit", "at": 0.3, "dur": 2.4 },
+        "target_house": { "anim": "demolish", "at": 1.1, "dur": 3.0 }
+      },
+      "actors": [
+        { "id": "foreman", "action": "point_explain", "expr": "smug", "face": "right" },
+        { "id": "lindsay", "action": "gasp_recoil", "expr": "determined", "face": "right" },
+        { "id": "neighbor", "action": "shield_face", "expr": "happy", "face": "right" }
+      ]
+    },
+    {
+      "set": "suburb",
+      "mood": "sadness",
+      "dur": 4.4,
+      "narration": "Lindsay arrived home to find nothing left but rubble.",
+      "camera": [
+        { "shot": "medium", "subject": "lindsay", "dur": 2.0 },
+        { "shot": "reaction_closeup", "subject": "lindsay", "dur": 2.4 }
+      ],
+      "setPieces": {
+        "target_house": { "anim": "demolish", "at": 0.0, "dur": 0.2 }
+      },
+      "actors": [
+        { "id": "lindsay", "action": "walk", "to": { "set": "suburb", "x": 2.4, "z": -1.6 }, "arriveAt": 14.0, "actionAfter": "gasp_recoil", "expr": "determined", "exprAfter": "shock", "exprAt": 14.2, "face": "front" }
+      ]
+    },
+    {
+      "set": "suburb",
+      "mood": "fear",
+      "dur": 4.4,
+      "narration": "Her neighbor cried while the crew texted not a big deal.",
+      "camera": [
+        { "shot": "medium", "subject": "neighbor", "dur": 2.2 },
+        { "shot": "reaction_closeup", "subject": "lindsay", "dur": 2.2 }
+      ],
+      "setPieces": {
+        "target_house": { "anim": "demolish", "at": 0.0, "dur": 0.2 }
+      },
+      "actors": [
+        { "id": "neighbor", "action": "talk_plead", "expr": "happy", "react": { "at": 0.9, "expr": "crying_hard", "action": "head_shake" }, "face": "front" },
+        { "id": "lindsay", "action": "head_shake", "expr": "shock", "react": { "at": 2.9, "expr": "angry_steam", "action": "shout_call" }, "face": "front" }
+      ]
+    },
+    {
+      "set": "living",
+      "mood": "fear",
+      "dur": 4.4,
+      "narration": "That night, local TV exposed the bizarre GPS blunder.",
+      "camera": [
+        { "move": "fade", "subject": "living", "size": "wide", "dur": 0.6 },
+        { "shot": "prop_closeup", "subject": "prop:tv", "dur": 3.8 }
+      ],
+      "screens": {
+        "tv": {
+          "mode": "tv_broadcast",
+          "onAt": 0.9,
+          "headline": "WRONG HOUSE DEMOLISHED!",
+          "ticker": "TEXAS CREW BLAMES GPS GLITCH FOR TEARING DOWN CALYPSO DR HOME"
+        }
+      },
+      "actors": [
+        { "id": "lindsay_tv", "action": "sit_sofa", "expr": "confused", "face": "prop:tv", "lookAt": "prop:tv" }
+      ]
+    },
+    {
+      "set": "living",
+      "mood": "positive",
+      "dur": 4.0,
+      "narration": "After nationwide outrage, the company finally apologized.",
+      "camera": { "shot": "reaction_closeup", "subject": "lindsay_tv" },
+      "screens": {
+        "tv": {
+          "mode": "tv_broadcast",
+          "onAt": 0.0,
+          "headline": "DEMOLITION FIRM APOLOGIZES",
+          "ticker": "COMPANY PROMISES FULL COMPENSATION AFTER VIRAL OUTRAGE"
+        }
+      },
+      "actors": [
+        { "id": "lindsay_tv", "action": "head_shake", "expr": "confused", "react": { "at": 1.6, "expr": "relieved", "action": "talk_plead" }, "face": "front" }
+      ]
+    }
+  ]
+}

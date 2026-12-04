@@ -1,0 +1,167 @@
+{
+  "version": 3,
+  "title": "Hit by a Meteorite on Her Own Couch (1954)",
+  "idea": "On November 30, 1954 in Sylacauga, Alabama, Ann Hodges was napping on her couch when an 8.5-pound meteorite crashed through her roof, bounced off her radio, and hit her hip — making her the only person in recorded history confirmed struck by a space rock.",
+  "allowRepeatedWords": ["ann", "house", "roof", "rock", "meteorite", "space", "history", "couch", "alabama"],
+  "sets": {
+    "street": { "template": "suburb_street", "extras": 0 },
+    "living": {
+      "template": "living_room",
+      "extras": 0,
+      "props": [
+        { "id": "space_rock", "type": "rock", "at": [1.4, 0, 1.2], "scale": 0.55, "color": "#444248" }
+      ]
+    },
+    "museum": {
+      "template": "gallery",
+      "extras": 0,
+      "props": [
+        { "id": "museum_rock", "type": "rock", "on": "case", "scale": 0.42, "color": "#444248" }
+      ]
+    }
+  },
+  "cast": {
+    "ann_ext": { "archetype": "parent_curly", "start": { "set": "street", "x": -9.8, "z": -7.8 }, "face": "front", "visibleFrom": 0, "visibleUntil": 7.4 },
+    "mother": { "archetype": "aunt", "start": { "set": "street", "x": -5.2, "z": -7.8 }, "face": "front", "visibleFrom": 0, "visibleUntil": 7.4 },
+    "ann": { "archetype": "parent_curly", "start": "living:center", "face": "front", "visibleFrom": 7.4, "visibleUntil": 24.8 },
+    "chief": { "archetype": "police_chief", "start": { "set": "living", "x": 2.4, "z": 6.8 }, "face": "front", "visibleFrom": 11.4, "visibleUntil": 24.8 },
+    "geologist": { "archetype": "expert", "start": { "set": "living", "x": 2.2, "z": -2.5 }, "face": "left", "visibleFrom": 11.4, "visibleUntil": 24.8 },
+    "ann_mus": { "archetype": "parent_curly", "start": "museum:left", "face": "front", "visibleFrom": 24.8, "visibleUntil": 31.0 },
+    "curator": { "archetype": "reporter_mic", "start": "museum:right", "face": "front", "visibleFrom": 24.8, "visibleUntil": 31.0 }
+  },
+  "props": [
+    {
+      "id": "falling_meteor",
+      "type": "rock",
+      "scale": 0.55,
+      "color": "#4a3c38",
+      "drop": {
+        "from": { "set": "street", "x": -12.5, "y": 14.5, "z": -7.8 },
+        "to": { "set": "street", "x": -9.2, "y": 4.2, "z": -7.8 },
+        "at": 4.0,
+        "dur": 1.1,
+        "arc": 0.4
+      }
+    }
+  ],
+  "beats": [
+    {
+      "set": "street",
+      "mood": "neutral",
+      "dur": 3.6,
+      "narration": "November nineteen fifty-four: Ann napped inside her quiet Alabama house.",
+      "setPieces": {
+        "cutaway_house": { "anim": "reveal_interior", "at": 0.7, "dur": 0.9, "closeAt": 2.7, "closeDur": 0.8 }
+      },
+      "camera": [
+        { "shot": "macro_wide", "subject": "prop:cutaway_house", "dur": 1.8 },
+        { "shot": "macro_spectacle", "subject": "prop:cutaway_house", "dur": 1.8 }
+      ],
+      "actors": [
+        { "id": "ann_ext", "action": "sleep_bed", "expr": "asleep", "face": "front" },
+        { "id": "mother", "action": "drink_cup", "expr": "happy", "face": "front", "lookAt": "ann_ext" }
+      ]
+    },
+    {
+      "set": "street",
+      "mood": "fear",
+      "dur": 3.8,
+      "narration": "Without warning, a blazing meteorite slammed straight through her roof.",
+      "flashAt": 5.1,
+      "speedLines": true,
+      "camera": [
+        { "shot": "macro_wide", "subject": "prop:cutaway_house", "dur": 1.9 },
+        { "shot": "macro_spectacle", "subject": "prop:cutaway_house", "dur": 1.9 }
+      ],
+      "actors": [
+        { "id": "ann_ext", "action": "gasp_recoil", "expr": "asleep", "face": "front" },
+        { "id": "mother", "action": "shield_face", "expr": "happy", "face": "left" }
+      ]
+    },
+    {
+      "set": "living",
+      "mood": "fear",
+      "dur": 4.0,
+      "narration": "An eight-pound space rock ricocheted off the cabinet and hit her hip.",
+      "camera": [
+        { "move": "fade", "subject": "ann", "size": "full", "dur": 0.6 },
+        { "shot": "prop_closeup", "subject": "prop:space_rock", "dur": 1.3 },
+        { "shot": "reaction_closeup", "subject": "ann", "dur": 2.1 }
+      ],
+      "actors": [
+        { "id": "ann", "action": "gasp_recoil", "expr": "confused", "react": { "at": 2.5, "expr": "terrified", "action": "shield_face" }, "face": "front", "lookAt": "prop:space_rock" }
+      ]
+    },
+    {
+      "set": "living",
+      "mood": "neutral",
+      "dur": 4.4,
+      "narration": "Police and a geologist rushed over to examine the scorching rock.",
+      "camera": [
+        { "shot": "medium", "subject": "geologist", "dur": 2.2 },
+        { "shot": "medium", "subject": "chief", "dur": 2.2 }
+      ],
+      "actors": [
+        { "id": "geologist", "action": "inspect_magnifier", "expr": "focused", "react": { "at": 1.1, "expr": "shock", "action": "point_explain" }, "face": "front", "lookAt": "prop:space_rock" },
+        { "id": "chief", "action": "run", "to": { "set": "living", "x": 2.4, "z": 2.0 }, "arriveAt": 13.6, "actionAfter": "talk_plead", "expr": "neutral", "react": { "at": 3.0, "expr": "confused" }, "face": "front", "lookAt": "geologist" },
+        { "id": "ann", "action": "sit_sofa", "expr": "terrified", "face": "front" }
+      ]
+    },
+    {
+      "set": "living",
+      "mood": "fear",
+      "dur": 4.6,
+      "narration": "Soon, television news broadcast the bizarre strike across America.",
+      "screens": {
+        "tv": {
+          "mode": "tv_broadcast",
+          "theme": "apocalypse",
+          "onAt": 1.1,
+          "headline": "SPACE ROCK HITS WOMAN",
+          "ticker": "ALABAMA RESIDENT SURVIVES DIRECT METEORITE IMPACT"
+        }
+      },
+      "actors": [
+        { "id": "ann", "action": "point_explain", "expr": "terrified", "react": { "at": 1.0, "expr": "awkward" }, "face": "prop:tv", "lookAt": "prop:tv" },
+        { "id": "chief", "action": "talk_plead", "expr": "confused", "face": "prop:tv" },
+        { "id": "geologist", "action": "point_explain", "expr": "shock", "face": "prop:tv" }
+      ]
+    },
+    {
+      "set": "living",
+      "mood": "positive",
+      "dur": 4.4,
+      "narration": "Doctors confirmed she only suffered a massive bruise and survived.",
+      "camera": { "shot": "closeup", "subject": "ann" },
+      "screens": {
+        "tv": {
+          "mode": "tv_broadcast",
+          "theme": "apocalypse",
+          "onAt": 0.0,
+          "headline": "SPACE ROCK HITS WOMAN",
+          "ticker": "ALABAMA RESIDENT SURVIVES DIRECT METEORITE IMPACT"
+        }
+      },
+      "actors": [
+        { "id": "ann", "action": "head_shake", "expr": "awkward", "react": { "at": 1.6, "expr": "relieved", "action": "talk_plead" }, "face": "front" },
+        { "id": "chief", "action": "cheer", "expr": "confused", "face": "front" },
+        { "id": "geologist", "action": "talk_plead", "expr": "shock", "face": "front" }
+      ]
+    },
+    {
+      "set": "museum",
+      "mood": "positive",
+      "dur": 5.0,
+      "narration": "Today, that meteorite sits in a museum — history's only confirmed strike.",
+      "camera": [
+        { "move": "fade", "subject": "museum", "size": "wide", "dur": 0.6 },
+        { "shot": "two_shot", "subject": "ann_mus", "dur": 2.2 },
+        { "shot": "hero", "subject": "ann_mus", "dur": 2.2 }
+      ],
+      "actors": [
+        { "id": "ann_mus", "action": "wave_hello", "expr": "relieved", "react": { "at": 2.0, "expr": "happy", "action": "celebrate_jump" }, "face": "front", "lookAt": "curator" },
+        { "id": "curator", "action": "point_explain", "expr": "excited", "face": "front", "lookAt": "prop:museum_rock" }
+      ]
+    }
+  ]
+}

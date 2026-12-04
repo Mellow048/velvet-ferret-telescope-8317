@@ -1,0 +1,1545 @@
+{
+  "version": 3,
+  "title": "Dan Stockwell \u2014 Twice a Carnegie Hero (1:1 Zelva Recreation)",
+  "fps": 24,
+  "aspect": "9:16",
+  "idea": {
+    "premise": "1:1 recreation of Zelva's 85-second Dan Stockwell story: Principal Dan Stockwell walks toward a 16-year-old school gunman, trades himself for 15 hostages, talks for 40 minutes until police disarm the boy, flashes back 28 years to his college ocean rope rescue, and receives his second Carnegie Hero medal.",
+    "world": "Blue locker-lined school hallway, golden-hour sunlit classroom with chalkboard and wall clock, autumn exterior school lawn, sunset rocky 1970s beach, deep underwater rescue zone, rocky shore aftermath, and dramatic spotlight award stage.",
+    "signature": "Full 85-second 1:1 Zelva recreation on Framework v23 with 16 distinct archetypes (zero clones), on-camera elastic head-bounce expression transitions, side eye-gaze lookAt, and dual-medal Dan Stockwell finale"
+  },
+  "allowRepeatedWords": [
+    "he",
+    "the",
+    "a",
+    "to",
+    "in",
+    "of",
+    "and",
+    "his",
+    "for",
+    "it",
+    "is",
+    "with",
+    "on",
+    "that",
+    "principal",
+    "gunman",
+    "rifle",
+    "kids",
+    "classroom",
+    "boy",
+    "man",
+    "student",
+    "boombox",
+    "friend",
+    "go",
+    "fifteen",
+    "medal",
+    "two",
+    "twice",
+    "him",
+    "her",
+    "them",
+    "now",
+    "one",
+    "out",
+    "wants",
+    "away",
+    "yet",
+    "while"
+  ],
+  "sets": {
+    "hallway": {
+      "label": "School Hallway",
+      "room": {
+        "size": [
+          14,
+          9.5,
+          26
+        ],
+        "wall": "#3c5b82",
+        "floor": "#35475e",
+        "ceiling": "#27374c",
+        "arch": "industrial",
+        "floorPattern": "checker",
+        "lighting": "noir_night",
+        "sunbeam": false
+      },
+      "extras": 0,
+      "props": [
+        {
+          "id": "locker_l1",
+          "type": "locker",
+          "at": [
+            -5.8,
+            0,
+            5.5
+          ]
+        },
+        {
+          "id": "locker_l2",
+          "type": "locker",
+          "at": [
+            -5.8,
+            0,
+            -2.5
+          ]
+        },
+        {
+          "id": "locker_r1",
+          "type": "locker",
+          "at": [
+            5.8,
+            0,
+            5.5
+          ],
+          "rot": 180
+        },
+        {
+          "id": "locker_r2",
+          "type": "locker",
+          "at": [
+            5.8,
+            0,
+            -2.5
+          ],
+          "rot": 180
+        },
+        {
+          "id": "hall_sign",
+          "type": "sign",
+          "at": [
+            5.4,
+            0,
+            -8.5
+          ],
+          "rot": -90
+        }
+      ]
+    },
+    "classroom": {
+      "label": "Golden-Hour Classroom",
+      "room": {
+        "size": [
+          22,
+          10.0,
+          22
+        ],
+        "wall": "#4f6f96",
+        "floor": "#8d7254",
+        "ceiling": "#3b5270",
+        "arch": "studio",
+        "floorPattern": "planks",
+        "windows": "left",
+        "windowSky": "#f2b872",
+        "windowTrees": "#d46a32",
+        "lighting": "golden_hour",
+        "sunbeam": true
+      },
+      "door": {
+        "width": 3.6,
+        "leafColor": "#8c6342"
+      },
+      "extras": 0,
+      "props": [
+        {
+          "id": "board",
+          "type": "board",
+          "at": [
+            -4.2,
+            0,
+            -10.5
+          ]
+        },
+        {
+          "id": "clock",
+          "type": "clock",
+          "at": [
+            2.8,
+            0,
+            -10.5
+          ]
+        },
+        {
+          "id": "desk_1",
+          "type": "desk",
+          "at": [
+            -7.4,
+            0,
+            4.5
+          ]
+        },
+        {
+          "id": "desk_2",
+          "type": "desk",
+          "at": [
+            7.4,
+            0,
+            4.5
+          ]
+        },
+        {
+          "id": "desk_3",
+          "type": "desk",
+          "at": [
+            7.4,
+            0,
+            -3.5
+          ]
+        },
+        {
+          "id": "teacher_chair",
+          "type": "chair",
+          "at": [
+            -4.8,
+            0,
+            -6.8
+          ]
+        }
+      ]
+    },
+    "school_lawn": {
+      "label": "Autumn School Lawn",
+      "room": {
+        "size": [
+          36,
+          13.0,
+          26
+        ],
+        "exterior": true,
+        "horizon": "campus",
+        "ground": "#5c7a4e",
+        "lighting": "golden_hour",
+        "sunbeam": false
+      },
+      "extras": 0,
+      "props": [
+        {
+          "id": "school_bldg",
+          "type": "house",
+          "at": [
+            -9.5,
+            0,
+            -10.5
+          ],
+          "color": "#c97a4e"
+        },
+        {
+          "id": "autumn_1",
+          "type": "tree",
+          "at": [
+            -12.5,
+            0,
+            -6.5
+          ],
+          "color": "#d96528"
+        },
+        {
+          "id": "autumn_2",
+          "type": "tree",
+          "at": [
+            12.5,
+            0,
+            -6.5
+          ],
+          "color": "#e0842c"
+        },
+        {
+          "id": "patrol_car",
+          "type": "car",
+          "at": [
+            -10.5,
+            0,
+            2.5
+          ],
+          "rot": 70,
+          "color": "#2b4670"
+        },
+        {
+          "id": "flagpole",
+          "type": "flag",
+          "at": [
+            10.0,
+            0,
+            -3.5
+          ]
+        }
+      ]
+    },
+    "beach_1970s": {
+      "label": "Sunset Rocky Coast (28 Years Earlier)",
+      "room": {
+        "size": [
+          38,
+          13.0,
+          28
+        ],
+        "exterior": true,
+        "horizon": "coast",
+        "ground": "#9c8d7a",
+        "lighting": "golden_hour",
+        "sunbeam": false
+      },
+      "fx": "ocean_waves",
+      "extras": 0,
+      "props": [
+        {
+          "id": "sea_rock_1",
+          "type": "rock",
+          "at": [
+            -11.5,
+            0,
+            -7.5
+          ]
+        },
+        {
+          "id": "sea_rock_2",
+          "type": "rock",
+          "at": [
+            11.0,
+            0,
+            -6.5
+          ]
+        },
+        {
+          "id": "drift_bench",
+          "type": "bench",
+          "at": [
+            0,
+            0,
+            -6.8
+          ],
+          "color": "#6e553e"
+        },
+        {
+          "id": "coast_buoy",
+          "type": "buoy",
+          "at": [
+            -8.5,
+            0,
+            5.5
+          ]
+        },
+        {
+          "id": "coast_tree",
+          "type": "tree",
+          "at": [
+            13.0,
+            0,
+            6.0
+          ]
+        }
+      ]
+    },
+    "underwater_rescue": {
+      "label": "Deep Ocean Rescue",
+      "room": {
+        "size": [
+          34,
+          13.0,
+          26
+        ],
+        "exterior": true,
+        "horizon": "coast",
+        "ground": "#1c4a5e",
+        "lighting": "noir_night",
+        "sunbeam": true
+      },
+      "fx": "underwater",
+      "extras": 0,
+      "props": [
+        {
+          "id": "reef_1",
+          "type": "rock",
+          "at": [
+            -10.5,
+            0,
+            -6.5
+          ],
+          "color": "#264652"
+        },
+        {
+          "id": "reef_2",
+          "type": "rock",
+          "at": [
+            10.5,
+            0,
+            -6.5
+          ],
+          "color": "#264652"
+        },
+        {
+          "id": "reef_3",
+          "type": "rock",
+          "at": [
+            -9.5,
+            0,
+            6.0
+          ],
+          "color": "#2c505e"
+        },
+        {
+          "id": "reef_4",
+          "type": "rock",
+          "at": [
+            9.5,
+            0,
+            6.0
+          ],
+          "color": "#2c505e"
+        }
+      ]
+    },
+    "beach_after": {
+      "label": "Rocky Shore Aftermath",
+      "room": {
+        "size": [
+          36,
+          13.0,
+          26
+        ],
+        "exterior": true,
+        "horizon": "coast",
+        "ground": "#9c8d7a",
+        "lighting": "golden_hour",
+        "sunbeam": false
+      },
+      "fx": "ocean_waves",
+      "extras": 0,
+      "props": [
+        {
+          "id": "aft_rock_1",
+          "type": "rock",
+          "at": [
+            -11.0,
+            0,
+            -7.0
+          ]
+        },
+        {
+          "id": "aft_rock_2",
+          "type": "rock",
+          "at": [
+            11.0,
+            0,
+            -6.5
+          ]
+        },
+        {
+          "id": "aft_bench",
+          "type": "bench",
+          "at": [
+            0,
+            0,
+            -6.5
+          ],
+          "color": "#6e553e"
+        },
+        {
+          "id": "aft_buoy",
+          "type": "buoy",
+          "at": [
+            9.5,
+            0,
+            5.5
+          ]
+        }
+      ]
+    },
+    "stage_award": {
+      "label": "Carnegie Hero Award Stage",
+      "room": {
+        "size": [
+          24,
+          11.5,
+          22
+        ],
+        "wall": "#2c3e5c",
+        "floor": "#7a5b3e",
+        "ceiling": "#1e2a40",
+        "arch": "gallery",
+        "floorPattern": "planks",
+        "lighting": "dramatic_stage",
+        "sunbeam": true
+      },
+      "extras": 0,
+      "props": [
+        {
+          "id": "podium",
+          "type": "podium",
+          "at": [
+            0,
+            0,
+            -5.8
+          ]
+        },
+        {
+          "id": "stage_flag_l",
+          "type": "flag",
+          "at": [
+            -8.5,
+            0,
+            -7.5
+          ]
+        },
+        {
+          "id": "stage_flag_r",
+          "type": "flag",
+          "at": [
+            8.5,
+            0,
+            -7.5
+          ]
+        },
+        {
+          "id": "spot_l",
+          "type": "spotlight",
+          "at": [
+            -8.5,
+            0,
+            5.5
+          ]
+        },
+        {
+          "id": "spot_r",
+          "type": "spotlight",
+          "at": [
+            8.5,
+            0,
+            5.5
+          ]
+        }
+      ]
+    }
+  },
+  "cast": {
+    "dan_hall": {
+      "archetype": "principal",
+      "start": {
+        "set": "hallway",
+        "x": 0.0,
+        "z": 8.0
+      },
+      "face": "back",
+      "visibleFrom": 0,
+      "visibleUntil": 3.4
+    },
+    "runner_1": {
+      "archetype": "kid_spiky",
+      "start": {
+        "set": "hallway",
+        "x": -2.4,
+        "z": -6.0
+      },
+      "face": "front",
+      "visibleFrom": 0,
+      "visibleUntil": 3.4
+    },
+    "runner_2": {
+      "archetype": "kid_pigtails",
+      "start": {
+        "set": "hallway",
+        "x": 2.4,
+        "z": -4.0
+      },
+      "face": "front",
+      "visibleFrom": 0,
+      "visibleUntil": 3.4
+    },
+    "dan_class": {
+      "archetype": "principal",
+      "start": {
+        "set": "classroom",
+        "x": -1.4,
+        "z": -3.2
+      },
+      "face": "front",
+      "visibleFrom": 8.7,
+      "visibleUntil": 46.7
+    },
+    "gunman": {
+      "archetype": "gunman_plaid",
+      "start": {
+        "set": "classroom",
+        "x": 3.4,
+        "z": -4.2
+      },
+      "face": "front",
+      "visibleFrom": 3.4,
+      "visibleUntil": 46.7
+    },
+    "hostage_1": {
+      "archetype": "kid_striped",
+      "start": {
+        "set": "classroom",
+        "x": -3.2,
+        "z": -5.2
+      },
+      "face": "front",
+      "visibleFrom": 3.4,
+      "visibleUntil": 28.7
+    },
+    "hostage_2": {
+      "archetype": "kid_redhead",
+      "start": {
+        "set": "classroom",
+        "x": -5.0,
+        "z": -4.5
+      },
+      "face": "front",
+      "visibleFrom": 3.4,
+      "visibleUntil": 28.7
+    },
+    "chief": {
+      "archetype": "police_chief",
+      "start": {
+        "set": "classroom",
+        "x": 1.2,
+        "z": 6.5
+      },
+      "face": "front",
+      "visibleFrom": 40.7,
+      "visibleUntil": 46.7
+    },
+    "dan_lawn": {
+      "archetype": "principal",
+      "start": {
+        "set": "school_lawn",
+        "x": 0.0,
+        "z": 0.5
+      },
+      "face": "front",
+      "visibleFrom": 46.7,
+      "visibleUntil": 52.7
+    },
+    "officer": {
+      "archetype": "officer_young",
+      "start": {
+        "set": "school_lawn",
+        "x": -4.2,
+        "z": 0.0
+      },
+      "face": "front",
+      "visibleFrom": 46.7,
+      "visibleUntil": 52.7
+    },
+    "parent_1": {
+      "archetype": "parent_tall",
+      "start": {
+        "set": "school_lawn",
+        "x": 4.2,
+        "z": 0.0
+      },
+      "face": "front",
+      "visibleFrom": 46.7,
+      "visibleUntil": 52.7
+    },
+    "young_dan": {
+      "archetype": "young_dan",
+      "start": {
+        "set": "beach_1970s",
+        "x": -1.8,
+        "z": 0.5
+      },
+      "face": "front",
+      "visibleFrom": 52.7,
+      "visibleUntil": 64.7
+    },
+    "drowning": {
+      "archetype": "drowning_man",
+      "start": {
+        "set": "beach_1970s",
+        "x": 4.2,
+        "z": -2.0
+      },
+      "face": "front",
+      "visibleFrom": 52.7,
+      "visibleUntil": 64.7
+    },
+    "girlfriend": {
+      "archetype": "beach_girlfriend",
+      "start": {
+        "set": "beach_1970s",
+        "x": -4.2,
+        "z": 0.8
+      },
+      "face": "front",
+      "visibleFrom": 52.7,
+      "visibleUntil": 64.7
+    },
+    "dan_water": {
+      "archetype": "young_dan",
+      "start": {
+        "set": "underwater_rescue",
+        "x": -2.0,
+        "z": 0.0
+      },
+      "face": "front",
+      "visibleFrom": 64.7,
+      "visibleUntil": 71.7
+    },
+    "man_water": {
+      "archetype": "drowning_man",
+      "start": {
+        "set": "underwater_rescue",
+        "x": 2.4,
+        "z": -0.5
+      },
+      "face": "front",
+      "visibleFrom": 64.7,
+      "visibleUntil": 71.7
+    },
+    "dan_shore": {
+      "archetype": "young_dan",
+      "start": {
+        "set": "beach_after",
+        "x": -2.4,
+        "z": -3.2
+      },
+      "face": "front",
+      "visibleFrom": 71.7,
+      "visibleUntil": 75.7
+    },
+    "man_shore": {
+      "archetype": "drowning_man",
+      "start": {
+        "set": "beach_after",
+        "x": 0.0,
+        "z": -3.2
+      },
+      "face": "front",
+      "visibleFrom": 71.7,
+      "visibleUntil": 75.7
+    },
+    "gf_shore": {
+      "archetype": "beach_girlfriend",
+      "start": {
+        "set": "beach_after",
+        "x": 2.4,
+        "z": -3.2
+      },
+      "face": "front",
+      "visibleFrom": 71.7,
+      "visibleUntil": 75.7
+    },
+    "dan_medals": {
+      "archetype": "dan_medals",
+      "start": {
+        "set": "stage_award",
+        "x": 0.0,
+        "z": -3.2
+      },
+      "face": "front",
+      "visibleFrom": 75.7,
+      "visibleUntil": 85.0
+    },
+    "mayor": {
+      "archetype": "mayor_presenter",
+      "start": {
+        "set": "stage_award",
+        "x": 3.4,
+        "z": -3.2
+      },
+      "face": "front",
+      "visibleFrom": 75.7,
+      "visibleUntil": 85.0
+    }
+  },
+  "beats": [
+    {
+      "set": "hallway",
+      "mood": "fear",
+      "dur": 3.4,
+      "narration": "He walks straight toward a gunman while everyone else runs away.",
+      "camera": [
+        {
+          "shot": "closeup",
+          "subject": "dan_hall",
+          "dur": 1.7
+        },
+        {
+          "shot": "medium",
+          "subject": "dan_hall",
+          "dur": 1.7
+        }
+      ],
+      "actors": [
+        {
+          "id": "dan_hall",
+          "action": "walk",
+          "to": {
+            "set": "hallway",
+            "x": 0.0,
+            "z": -3.5
+          },
+          "expr": "focused",
+          "react": {
+            "at": 1.4,
+            "expr": "determined"
+          },
+          "face": "back"
+        },
+        {
+          "id": "runner_1",
+          "action": "run",
+          "to": {
+            "set": "hallway",
+            "x": -2.4,
+            "z": 8.0
+          },
+          "expr": "terrified"
+        },
+        {
+          "id": "runner_2",
+          "action": "run",
+          "to": {
+            "set": "hallway",
+            "x": 2.4,
+            "z": 8.0
+          },
+          "expr": "terrified"
+        }
+      ]
+    },
+    {
+      "set": "classroom",
+      "mood": "fear",
+      "dur": 5.3,
+      "narration": "Inside a classroom, a sixteen-year-old with a rifle holds fifteen kids.",
+      "camera": [
+        {
+          "move": "fade",
+          "subject": "gunman",
+          "size": "wide",
+          "dur": 0.6
+        },
+        {
+          "shot": "medium",
+          "subject": "gunman",
+          "dur": 2.2
+        },
+        {
+          "shot": "two_shot",
+          "subject": "hostage_1",
+          "dur": 2.5
+        }
+      ],
+      "actors": [
+        {
+          "id": "gunman",
+          "action": "aim_pistol",
+          "expr": "angry_vein",
+          "react": {
+            "at": 1.8,
+            "expr": "focused",
+            "action": "point_explain"
+          },
+          "face": "front",
+          "lookAt": "hostage_1"
+        },
+        {
+          "id": "hostage_1",
+          "action": "kneel_hostage",
+          "expr": "terrified",
+          "react": {
+            "at": 3.8,
+            "expr": "worried",
+            "action": "hands_up"
+          },
+          "face": "front",
+          "lookAt": "gunman"
+        },
+        {
+          "id": "hostage_2",
+          "action": "kneel_hostage",
+          "expr": "terrified",
+          "react": {
+            "at": 3.9,
+            "action": "shield_face"
+          },
+          "face": "front",
+          "lookAt": "gunman"
+        }
+      ]
+    },
+    {
+      "set": "classroom",
+      "mood": "fear",
+      "dur": 5.0,
+      "narration": "The boy already shot two students. The man walking in is the principal.",
+      "camera": [
+        {
+          "shot": "medium",
+          "subject": "dan_class",
+          "dur": 2.5
+        },
+        {
+          "shot": "closeup",
+          "subject": "dan_class",
+          "dur": 2.5
+        }
+      ],
+      "actors": [
+        {
+          "id": "dan_class",
+          "action": "walk",
+          "to": {
+            "set": "classroom",
+            "x": -1.4,
+            "z": -1.6
+          },
+          "expr": "determined",
+          "face": "front"
+        },
+        {
+          "id": "gunman",
+          "action": "aim_pistol",
+          "expr": "focused",
+          "face": "front",
+          "lookAt": "dan_class"
+        },
+        {
+          "id": "hostage_1",
+          "action": "shield_face",
+          "expr": "worried",
+          "face": "front",
+          "react": {
+            "at": 2.2,
+            "action": "kneel_hostage"
+          }
+        },
+        {
+          "id": "hostage_2",
+          "action": "hands_up",
+          "expr": "worried",
+          "face": "front"
+        }
+      ]
+    },
+    {
+      "set": "classroom",
+      "mood": "fear",
+      "dur": 4.5,
+      "narration": "No plan and no weapon. The rifle points right at his head.",
+      "camera": [
+        {
+          "shot": "closeup",
+          "subject": "dan_class",
+          "dur": 2.2
+        },
+        {
+          "shot": "two_shot",
+          "subject": "dan_class",
+          "dur": 2.3
+        }
+      ],
+      "actors": [
+        {
+          "id": "dan_class",
+          "action": "hands_up",
+          "expr": "determined",
+          "react": {
+            "at": 1.6,
+            "expr": "worried",
+            "action": "talk_plead"
+          },
+          "face": "front",
+          "lookAt": "gunman"
+        },
+        {
+          "id": "gunman",
+          "action": "aim_pistol",
+          "expr": "focused",
+          "face": "front",
+          "lookAt": "dan_class"
+        },
+        {
+          "id": "hostage_1",
+          "action": "kneel_hostage",
+          "expr": "sad",
+          "face": "front",
+          "react": {
+            "at": 2.0,
+            "action": "shield_face"
+          }
+        },
+        {
+          "id": "hostage_2",
+          "action": "kneel_hostage",
+          "expr": "worried",
+          "face": "front"
+        }
+      ]
+    },
+    {
+      "set": "classroom",
+      "mood": "sadness",
+      "dur": 6.0,
+      "narration": "If you need a hostage, you have the principal. Please let the kids go.",
+      "camera": [
+        {
+          "shot": "closeup",
+          "subject": "dan_class",
+          "dur": 3.4
+        },
+        {
+          "shot": "closeup",
+          "subject": "gunman",
+          "dur": 2.6
+        }
+      ],
+      "actors": [
+        {
+          "id": "dan_class",
+          "action": "hands_up",
+          "mouth": "talk",
+          "expr": "worried",
+          "react": {
+            "at": 1.8,
+            "expr": "sad",
+            "action": "talk_plead"
+          },
+          "face": "front",
+          "lookAt": "gunman"
+        },
+        {
+          "id": "gunman",
+          "action": "aim_pistol",
+          "expr": "focused",
+          "react": {
+            "at": 4.4,
+            "expr": "angry_vein",
+            "action": "shout_call"
+          },
+          "mouth": "talk",
+          "face": "front",
+          "lookAt": "dan_class"
+        },
+        {
+          "id": "hostage_1",
+          "action": "hands_up",
+          "expr": "worried",
+          "face": "front"
+        },
+        {
+          "id": "hostage_2",
+          "action": "hands_up",
+          "expr": "worried",
+          "face": "front"
+        }
+      ]
+    },
+    {
+      "set": "classroom",
+      "mood": "fear",
+      "dur": 4.5,
+      "narration": "Fine, go! Now it is just him and the gunman.",
+      "camera": [
+        {
+          "shot": "medium",
+          "subject": "hostage_1",
+          "dur": 2.3
+        },
+        {
+          "shot": "two_shot",
+          "subject": "dan_class",
+          "dur": 2.2
+        }
+      ],
+      "actors": [
+        {
+          "id": "hostage_1",
+          "action": "run",
+          "to": {
+            "set": "classroom",
+            "x": -4.0,
+            "z": 8.0
+          },
+          "expr": "worried",
+          "react": {
+            "at": 1.0,
+            "expr": "relieved"
+          }
+        },
+        {
+          "id": "hostage_2",
+          "action": "run",
+          "to": {
+            "set": "classroom",
+            "x": -5.5,
+            "z": 8.0
+          },
+          "expr": "worried",
+          "react": {
+            "at": 1.1,
+            "expr": "relieved"
+          }
+        },
+        {
+          "id": "dan_class",
+          "action": "talk_plead",
+          "expr": "sad",
+          "react": {
+            "at": 3.0,
+            "expr": "determined",
+            "action": "sit_chair"
+          },
+          "face": "front",
+          "lookAt": "gunman"
+        },
+        {
+          "id": "gunman",
+          "action": "aim_pistol",
+          "expr": "angry_vein",
+          "face": "front",
+          "lookAt": "dan_class"
+        }
+      ]
+    },
+    {
+      "set": "classroom",
+      "mood": "neutral",
+      "dur": 6.0,
+      "narration": "For forty minutes, the principal talks. I want a boombox and my friend!",
+      "camera": [
+        {
+          "shot": "prop_closeup",
+          "subject": "prop:clock",
+          "dur": 1.6
+        },
+        {
+          "shot": "medium",
+          "subject": "dan_class",
+          "dur": 2.2
+        },
+        {
+          "shot": "closeup",
+          "subject": "gunman",
+          "dur": 2.2
+        }
+      ],
+      "actors": [
+        {
+          "id": "dan_class",
+          "action": "sit_chair",
+          "mouth": "talk",
+          "expr": "determined",
+          "react": {
+            "at": 2.4,
+            "expr": "focused",
+            "action": "talk_plead"
+          },
+          "face": "front",
+          "lookAt": "gunman"
+        },
+        {
+          "id": "gunman",
+          "action": "aim_pistol",
+          "mouth": "talk",
+          "expr": "angry_vein",
+          "react": {
+            "at": 4.4,
+            "expr": "shock",
+            "action": "shout_call"
+          },
+          "face": "front",
+          "lookAt": "dan_class"
+        }
+      ]
+    },
+    {
+      "set": "classroom",
+      "mood": "fear",
+      "dur": 6.0,
+      "narration": "He shouts out the window: he wants a boombox and his friend!",
+      "camera": [
+        {
+          "shot": "medium",
+          "subject": "dan_class",
+          "dur": 3.4
+        },
+        {
+          "shot": "closeup",
+          "subject": "gunman",
+          "dur": 2.6
+        }
+      ],
+      "actors": [
+        {
+          "id": "dan_class",
+          "action": "shout_call",
+          "mouth": "talk",
+          "expr": "focused",
+          "react": {
+            "at": 1.6,
+            "expr": "determined",
+            "action": "point_explain"
+          },
+          "face": "front",
+          "lookAt": "left"
+        },
+        {
+          "id": "gunman",
+          "action": "aim_pistol",
+          "expr": "shock",
+          "react": {
+            "at": 4.2,
+            "expr": "confused",
+            "action": "point_explain"
+          },
+          "face": "front",
+          "lookAt": "dan_class"
+        }
+      ]
+    },
+    {
+      "set": "classroom",
+      "mood": "fear",
+      "dur": 6.0,
+      "narration": "The boy turns to watch, and the police chief crawls in and rips the rifle away.",
+      "camera": [
+        {
+          "shot": "medium",
+          "subject": "chief",
+          "dur": 2.8
+        },
+        {
+          "shot": "reaction_closeup",
+          "subject": "gunman",
+          "dur": 3.2
+        }
+      ],
+      "actors": [
+        {
+          "id": "chief",
+          "action": "crawl_floor",
+          "expr": "focused",
+          "react": {
+            "at": 1.4,
+            "expr": "determined",
+            "action": "reach_grab"
+          },
+          "face": "front"
+        },
+        {
+          "id": "gunman",
+          "action": "gasp_recoil",
+          "expr": "confused",
+          "react": {
+            "at": 3.6,
+            "expr": "terrified",
+            "action": "hands_up"
+          },
+          "face": "front"
+        }
+      ]
+    },
+    {
+      "set": "school_lawn",
+      "mood": "positive",
+      "dur": 6.0,
+      "narration": "All fifteen kids are safe, yet it is not his first rescue.",
+      "camera": [
+        {
+          "move": "fade",
+          "subject": "parent_1",
+          "size": "wide",
+          "dur": 0.6
+        },
+        {
+          "shot": "two_shot",
+          "subject": "officer",
+          "dur": 2.4
+        },
+        {
+          "shot": "closeup",
+          "subject": "dan_lawn",
+          "dur": 3.0
+        }
+      ],
+      "actors": [
+        {
+          "id": "officer",
+          "action": "cheer",
+          "expr": "happy",
+          "face": "front"
+        },
+        {
+          "id": "parent_1",
+          "action": "wave_hello",
+          "expr": "excited",
+          "face": "front"
+        },
+        {
+          "id": "dan_lawn",
+          "action": "think_chin",
+          "expr": "relieved",
+          "react": {
+            "at": 4.0,
+            "expr": "determined",
+            "action": "talk_plead"
+          },
+          "face": "front"
+        }
+      ]
+    },
+    {
+      "set": "beach_1970s",
+      "mood": "fear",
+      "dur": 6.0,
+      "narration": "Twenty-eight years earlier in college, a wave drags a man out to sea.",
+      "camera": [
+        {
+          "move": "fade",
+          "subject": "young_dan",
+          "size": "wide",
+          "dur": 0.6
+        },
+        {
+          "shot": "medium",
+          "subject": "young_dan",
+          "dur": 2.4
+        },
+        {
+          "shot": "medium",
+          "subject": "drowning",
+          "dur": 3.0
+        }
+      ],
+      "actors": [
+        {
+          "id": "young_dan",
+          "action": "wave_hello",
+          "expr": "happy",
+          "react": {
+            "at": 1.6,
+            "expr": "shock",
+            "action": "gasp_recoil"
+          },
+          "face": "front",
+          "lookAt": "drowning"
+        },
+        {
+          "id": "drowning",
+          "action": "gasp_recoil",
+          "expr": "worried",
+          "react": {
+            "at": 3.8,
+            "expr": "terrified",
+            "action": "blown_away"
+          },
+          "face": "front"
+        },
+        {
+          "id": "girlfriend",
+          "action": "gasp_recoil",
+          "expr": "worried",
+          "face": "front",
+          "lookAt": "young_dan"
+        }
+      ]
+    },
+    {
+      "set": "beach_1970s",
+      "mood": "sadness",
+      "dur": 6.0,
+      "narration": "His girlfriend begs him to stop, yet he ties a rope and dives in.",
+      "camera": [
+        {
+          "shot": "closeup",
+          "subject": "girlfriend",
+          "dur": 3.0
+        },
+        {
+          "shot": "medium",
+          "subject": "young_dan",
+          "dur": 3.0
+        }
+      ],
+      "actors": [
+        {
+          "id": "girlfriend",
+          "action": "talk_plead",
+          "mouth": "talk",
+          "expr": "worried",
+          "react": {
+            "at": 1.2,
+            "expr": "crying_hard",
+            "action": "hands_up"
+          },
+          "face": "front",
+          "lookAt": "young_dan"
+        },
+        {
+          "id": "young_dan",
+          "action": "pull_rope",
+          "expr": "shock",
+          "react": {
+            "at": 3.8,
+            "expr": "determined",
+            "action": "shout_call"
+          },
+          "face": "front"
+        }
+      ]
+    },
+    {
+      "set": "underwater_rescue",
+      "mood": "fear",
+      "dur": 7.0,
+      "narration": "He grabs the man while friends drag them back over sharp rocks.",
+      "camera": [
+        {
+          "move": "fade",
+          "subject": "dan_water",
+          "size": "wide",
+          "dur": 0.6
+        },
+        {
+          "shot": "medium",
+          "subject": "dan_water",
+          "dur": 3.2
+        },
+        {
+          "shot": "two_shot",
+          "subject": "dan_water",
+          "dur": 3.2
+        }
+      ],
+      "actors": [
+        {
+          "id": "dan_water",
+          "action": "swim",
+          "expr": "focused",
+          "react": {
+            "at": 3.6,
+            "expr": "determined",
+            "action": "pull_rope"
+          },
+          "face": "front",
+          "lookAt": "man_water"
+        },
+        {
+          "id": "man_water",
+          "action": "faint_drop",
+          "expr": "dizzy",
+          "face": "front"
+        }
+      ]
+    },
+    {
+      "set": "beach_after",
+      "mood": "sadness",
+      "dur": 4.0,
+      "narration": "The man lives. The other student does not.",
+      "camera": [
+        {
+          "move": "fade",
+          "subject": "man_shore",
+          "size": "wide",
+          "dur": 0.6
+        },
+        {
+          "shot": "two_shot",
+          "subject": "man_shore",
+          "dur": 3.4
+        }
+      ],
+      "actors": [
+        {
+          "id": "dan_shore",
+          "action": "sit_sofa",
+          "expr": "sad",
+          "face": "front",
+          "lookAt": "man_shore"
+        },
+        {
+          "id": "man_shore",
+          "action": "sit_sofa",
+          "expr": "relieved",
+          "react": {
+            "at": 1.8,
+            "expr": "sad"
+          },
+          "face": "front"
+        },
+        {
+          "id": "gf_shore",
+          "action": "sit_sofa",
+          "expr": "sad",
+          "face": "front",
+          "lookAt": "man_shore"
+        }
+      ]
+    },
+    {
+      "set": "stage_award",
+      "mood": "positive",
+      "dur": 5.0,
+      "narration": "For that, he wins a hero medal. For the classroom, a second one.",
+      "camera": [
+        {
+          "move": "fade",
+          "subject": "dan_medals",
+          "size": "wide",
+          "dur": 0.6
+        },
+        {
+          "shot": "two_shot",
+          "subject": "dan_medals",
+          "dur": 4.4
+        }
+      ],
+      "actors": [
+        {
+          "id": "mayor",
+          "action": "point_explain",
+          "expr": "happy",
+          "face": "front",
+          "lookAt": "dan_medals"
+        },
+        {
+          "id": "dan_medals",
+          "action": "salute",
+          "expr": "determined",
+          "react": {
+            "at": 2.4,
+            "expr": "happy",
+            "action": "talk_plead"
+          },
+          "face": "front"
+        }
+      ]
+    },
+    {
+      "set": "stage_award",
+      "mood": "positive",
+      "dur": 3.9,
+      "narration": "Only six people ever won it twice. His name was Dan Stockwell.",
+      "camera": {
+        "shot": "hero",
+        "subject": "dan_medals"
+      },
+      "actors": [
+        {
+          "id": "dan_medals",
+          "action": "wave_hello",
+          "expr": "happy",
+          "react": {
+            "at": 1.6,
+            "expr": "determined",
+            "action": "salute"
+          },
+          "face": "front"
+        },
+        {
+          "id": "mayor",
+          "action": "cheer",
+          "expr": "happy",
+          "face": "front"
+        }
+      ]
+    }
+  ]
+}

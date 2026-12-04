@@ -1,0 +1,56 @@
+{
+  "version": 3,
+  "title": "10 PM Alert (v3 Semantic)",
+  "idea": "A man wakes up groggy on his bed, checks the slim phone in his hand over his shoulder, rushes through the bedroom door into the living room, and sees breaking news on his sketched TV.",
+  "sets": {
+    "bedroom": { "template": "bedroom", "extras": 0 },
+    "living": { "template": "living_room", "extras": 0 }
+  },
+  "cast": {
+    "alex": { "archetype": "ref_guy", "start": "bedroom:on_bed", "face": "right" }
+  },
+  "beats": [
+    {
+      "set": "bedroom",
+      "mood": "neutral",
+      "narration": "He woke up groggy and checked his phone.",
+      "camera": { "shot": "establishing", "subject": "alex" },
+      "actors": [
+        { "id": "alex", "action": "wake_up", "expr": "sleepy", "to": "on_bed", "face": "right", "lookAt": "prop:phone" }
+      ],
+      "screens": {
+        "phone": { "mode": "lockscreen", "onAt": 1.6, "time": "10:00 PM", "date": "THURSDAY, DEC 3", "bannerTitle": "MESSAGES", "banner": "Turn on the TV right now!" }
+      }
+    },
+    {
+      "set": "bedroom",
+      "mood": "fear",
+      "narration": "The screen showed a missed text at ten.",
+      "screens": {
+        "phone": { "mode": "lockscreen", "onAt": 0.0, "time": "10:00 PM", "date": "THURSDAY, DEC 3", "bannerTitle": "MESSAGES", "banner": "Turn on the TV right now!" }
+      },
+      "actors": [
+        { "id": "alex", "action": "check_phone", "expr": "confused", "to": "on_bed", "face": "right", "lookAt": "prop:phone" }
+      ]
+    },
+    {
+      "set": "living",
+      "mood": "fear",
+      "narration": "He rushed through the door into the living room.",
+      "actors": [
+        { "id": "alex", "action": "run", "expr": "confused", "react": { "at": 1.2, "expr": "worried" }, "to": "living:by_sofa", "face": "prop:tv" }
+      ]
+    },
+    {
+      "set": "living",
+      "mood": "positive",
+      "narration": "And saw the breaking news on TV.",
+      "screens": {
+        "tv": { "mode": "tv_broadcast", "onAt": 0.2, "headline": "CITY POWER GRID RESTORED", "ticker": "LIGHTS RETURNING ACROSS DOWNTOWN" }
+      },
+      "actors": [
+        { "id": "alex", "action": "sit_sofa", "expr": "relieved", "face": "prop:tv", "lookAt": "prop:tv" }
+      ]
+    }
+  ]
+}

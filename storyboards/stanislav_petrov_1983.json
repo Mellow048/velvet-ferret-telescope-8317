@@ -1,0 +1,986 @@
+{
+  "version": 2,
+  "title": "Stanislav Petrov \u2014 The Man Who Saved the World (1983)",
+  "fps": 24,
+  "duration": 24.5,
+  "aspect": "9:16",
+  "allowRepeatedWords": [
+    "the",
+    "a",
+    "he",
+    "it",
+    "to",
+    "was",
+    "petrov"
+  ],
+  "idea": {
+    "premise": "On September 26, 1983, Soviet duty officer Stanislav Petrov saw his bunker radar screen report five incoming missiles\u2014against protocol and his panicked junior officer's pleas, he refused to trigger nuclear retaliation and called it a false alarm, saving the world.",
+    "world": "A vaulted concrete Soviet early-warning bunker lined with server racks, a glowing radar screen, wall clock, control desk, laptop, and red hotline phone\u2014shifting from tense noir_night to warm golden_hour relief.",
+    "signature": "single unmistakable protagonist (same archetype from frame 0 to 24.5s) in a richly furnished command bunker with 100% literal word-to-screen sync and noir_night-to-golden_hour emotional shift"
+  },
+  "sets": {
+    "bunker_ops": {
+      "label": "Serpukhov-15 Command Bunker (1983)",
+      "room": {
+        "size": [
+          22,
+          11.0,
+          20
+        ],
+        "wall": "#3c485c",
+        "floor": "#545d6a",
+        "ceiling": "#2a3342",
+        "trim": "#232b38",
+        "arch": "vault",
+        "floorPattern": "concrete",
+        "lighting": "noir_night",
+        "sunbeam": true
+      },
+      "extras": 0,
+      "props": [
+        {
+          "type": "screen",
+          "at": [
+            0.0,
+            0,
+            -9.6
+          ],
+          "id": "radar_screen"
+        },
+        {
+          "type": "clock",
+          "at": [
+            -4.4,
+            0,
+            -9.6
+          ],
+          "id": "bunker_clock"
+        },
+        {
+          "type": "desk",
+          "at": [
+            0.0,
+            0,
+            -5.0
+          ],
+          "id": "ops_desk"
+        },
+        {
+          "type": "laptop",
+          "on": "ops_desk",
+          "offset": [
+            -1.0,
+            0.1
+          ]
+        },
+        {
+          "type": "phone",
+          "on": "ops_desk",
+          "offset": [
+            1.1,
+            0.1
+          ],
+          "id": "red_phone"
+        },
+        {
+          "type": "server_rack",
+          "at": [
+            -8.8,
+            0,
+            -5.6
+          ],
+          "rot": 90
+        },
+        {
+          "type": "server_rack",
+          "at": [
+            -8.8,
+            0,
+            1.2
+          ],
+          "rot": 90
+        },
+        {
+          "type": "server_rack",
+          "at": [
+            8.8,
+            0,
+            -5.6
+          ],
+          "rot": -90
+        },
+        {
+          "type": "server_rack",
+          "at": [
+            8.8,
+            0,
+            1.2
+          ],
+          "rot": -90
+        },
+        {
+          "type": "chair",
+          "at": [
+            -5.2,
+            0,
+            -2.4
+          ],
+          "rot": 30
+        },
+        {
+          "type": "cabinet",
+          "at": [
+            6.4,
+            0,
+            -8.4
+          ]
+        }
+      ]
+    }
+  },
+  "cast": {
+    "petrov": {
+      "archetype": "detective",
+      "build": "broad_hero",
+      "start": {
+        "set": "bunker_ops",
+        "x": -0.6,
+        "z": -2.8
+      },
+      "forward": [
+        0.15,
+        0,
+        0.99
+      ]
+    },
+    "officer": {
+      "archetype": "officer_young",
+      "start": {
+        "set": "bunker_ops",
+        "x": 2.8,
+        "z": -3.2
+      },
+      "forward": [
+        -0.35,
+        0,
+        0.94
+      ]
+    }
+  },
+  "beats": [
+    {
+      "start": 0.0,
+      "end": 3.8,
+      "set": "bunker_ops",
+      "label": "Midnight Warning",
+      "mood": "fear",
+      "lighting": "noir_night",
+      "words": [
+        "AT",
+        "MIDNIGHT",
+        "BY",
+        "THE",
+        "CLOCK",
+        "THE",
+        "SCREEN",
+        "FLASHED",
+        "RED"
+      ],
+      "wordTimings": [
+        {
+          "word": "AT",
+          "start": 0.08,
+          "end": 0.335
+        },
+        {
+          "word": "MIDNIGHT",
+          "start": 0.335,
+          "end": 0.974
+        },
+        {
+          "word": "BY",
+          "start": 0.974,
+          "end": 1.229
+        },
+        {
+          "word": "THE",
+          "start": 1.229,
+          "end": 1.549
+        },
+        {
+          "word": "CLOCK",
+          "start": 1.549,
+          "end": 1.996
+        },
+        {
+          "word": "THE",
+          "start": 1.996,
+          "end": 2.315
+        },
+        {
+          "word": "SCREEN",
+          "start": 2.315,
+          "end": 2.826
+        },
+        {
+          "word": "FLASHED",
+          "start": 2.826,
+          "end": 3.401
+        },
+        {
+          "word": "RED",
+          "start": 3.401,
+          "end": 3.72
+        }
+      ],
+      "camera": [
+        {
+          "move": "push",
+          "subject": {
+            "set": "bunker_ops",
+            "x": -0.8,
+            "z": -3.6,
+            "h": 5.6
+          },
+          "azimuth": -14,
+          "azimuthTo": 10,
+          "elevation": 5,
+          "elevationTo": 4,
+          "size": "wide",
+          "sizeTo": "full",
+          "fov": 56,
+          "fovTo": 50,
+          "headroom": 0.26,
+          "dur": 1.9,
+          "blend": 0.45
+        },
+        {
+          "move": "orbit",
+          "subject": "face:petrov",
+          "azimuth": 10,
+          "azimuthTo": -12,
+          "elevation": 2,
+          "elevationTo": 0,
+          "size": "medium",
+          "sizeTo": "medium",
+          "fov": 42,
+          "fovTo": 36,
+          "headroom": 0.22,
+          "dur": 1.9,
+          "blend": 0.65
+        }
+      ],
+      "actors": [
+        {
+          "id": "petrov",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "inspect_table",
+              "expr": "neutral",
+              "forward": [
+                0.15,
+                0,
+                0.99
+              ]
+            },
+            {
+              "at": 1.8,
+              "action": "gasp_recoil",
+              "expr": "shock",
+              "forward": [
+                0.15,
+                0,
+                0.99
+              ]
+            }
+          ]
+        },
+        {
+          "id": "officer",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "inspect_table",
+              "expr": "neutral",
+              "forward": [
+                -0.35,
+                0,
+                0.94
+              ]
+            },
+            {
+              "at": 1.9,
+              "action": "gasp_recoil",
+              "expr": "shock",
+              "forward": [
+                -0.35,
+                0,
+                0.94
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "start": 3.8,
+      "end": 8.2,
+      "set": "bunker_ops",
+      "label": "Five Incoming Missiles",
+      "mood": "fear",
+      "lighting": "noir_night",
+      "words": [
+        "IT",
+        "SAID",
+        "FIVE",
+        "MISSILES",
+        "WERE",
+        "COMING",
+        "STRAIGHT",
+        "HERE"
+      ],
+      "wordTimings": [
+        {
+          "word": "IT",
+          "start": 3.88,
+          "end": 4.183
+        },
+        {
+          "word": "SAID",
+          "start": 4.183,
+          "end": 4.637
+        },
+        {
+          "word": "FIVE",
+          "start": 4.637,
+          "end": 5.091
+        },
+        {
+          "word": "MISSILES",
+          "start": 5.091,
+          "end": 5.849
+        },
+        {
+          "word": "WERE",
+          "start": 5.849,
+          "end": 6.303
+        },
+        {
+          "word": "COMING",
+          "start": 6.303,
+          "end": 6.909
+        },
+        {
+          "word": "STRAIGHT",
+          "start": 6.909,
+          "end": 7.666
+        },
+        {
+          "word": "HERE",
+          "start": 7.666,
+          "end": 8.12
+        }
+      ],
+      "camera": [
+        {
+          "move": "orbit",
+          "subject": {
+            "set": "bunker_ops",
+            "x": 0.6,
+            "z": -3.2,
+            "h": 5.6
+          },
+          "azimuth": -12,
+          "azimuthTo": 18,
+          "elevation": 5,
+          "elevationTo": 4,
+          "size": "wide",
+          "sizeTo": "full",
+          "fov": 54,
+          "fovTo": 50,
+          "headroom": 0.26,
+          "dur": 2.2,
+          "blend": 0.65
+        },
+        {
+          "move": "orbit",
+          "subject": "face:officer",
+          "azimuth": 14,
+          "azimuthTo": -10,
+          "elevation": 2,
+          "elevationTo": 1,
+          "size": "medium",
+          "sizeTo": "medium",
+          "fov": 42,
+          "fovTo": 38,
+          "headroom": 0.22,
+          "dur": 2.2,
+          "blend": 0.65
+        }
+      ],
+      "actors": [
+        {
+          "id": "petrov",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "point_explain",
+              "expr": "shock",
+              "forward": [
+                0.2,
+                0,
+                0.98
+              ]
+            },
+            {
+              "at": 2.2,
+              "action": "hands_up",
+              "expr": "neutral",
+              "forward": [
+                0.25,
+                0,
+                0.97
+              ]
+            }
+          ]
+        },
+        {
+          "id": "officer",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "point_explain",
+              "expr": "shock",
+              "forward": [
+                -0.35,
+                0,
+                0.94
+              ]
+            },
+            {
+              "at": 2.0,
+              "action": "shout_call",
+              "expr": "angry_vein",
+              "mouth": "talk",
+              "forward": [
+                -0.35,
+                0,
+                0.94
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "start": 8.2,
+      "end": 13.0,
+      "set": "bunker_ops",
+      "label": "Protocol vs. Instinct",
+      "mood": "fear",
+      "lighting": "noir_night",
+      "words": [
+        "THE",
+        "OFFICER",
+        "BEGGED",
+        "HIM",
+        "TO",
+        "STRIKE",
+        "BACK",
+        "NOW"
+      ],
+      "wordTimings": [
+        {
+          "word": "THE",
+          "start": 8.28,
+          "end": 8.744
+        },
+        {
+          "word": "OFFICER",
+          "start": 8.744,
+          "end": 9.579
+        },
+        {
+          "word": "BEGGED",
+          "start": 9.579,
+          "end": 10.322
+        },
+        {
+          "word": "HIM",
+          "start": 10.322,
+          "end": 10.786
+        },
+        {
+          "word": "TO",
+          "start": 10.786,
+          "end": 11.157
+        },
+        {
+          "word": "STRIKE",
+          "start": 11.157,
+          "end": 11.899
+        },
+        {
+          "word": "BACK",
+          "start": 11.899,
+          "end": 12.456
+        },
+        {
+          "word": "NOW",
+          "start": 12.456,
+          "end": 12.92
+        }
+      ],
+      "camera": [
+        {
+          "move": "orbit",
+          "subject": "officer",
+          "azimuth": -10,
+          "azimuthTo": 16,
+          "elevation": 4,
+          "elevationTo": 3,
+          "size": "full",
+          "sizeTo": "full",
+          "fov": 48,
+          "fovTo": 46,
+          "headroom": 0.24,
+          "dur": 2.4,
+          "blend": 0.75
+        },
+        {
+          "move": "orbit",
+          "subject": "face:petrov",
+          "azimuth": 14,
+          "azimuthTo": -12,
+          "elevation": 2,
+          "elevationTo": 0,
+          "size": "medium",
+          "sizeTo": "medium",
+          "fov": 42,
+          "fovTo": 36,
+          "headroom": 0.22,
+          "dur": 2.4,
+          "blend": 0.75
+        }
+      ],
+      "actors": [
+        {
+          "id": "officer",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "talk_plead",
+              "expr": "sad",
+              "mouth": "talk",
+              "forward": [
+                -0.35,
+                0,
+                0.94
+              ]
+            },
+            {
+              "at": 2.6,
+              "action": "hands_up",
+              "expr": "shock",
+              "forward": [
+                -0.35,
+                0,
+                0.94
+              ]
+            }
+          ]
+        },
+        {
+          "id": "petrov",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "hands_up",
+              "expr": "neutral",
+              "forward": [
+                0.2,
+                0,
+                0.98
+              ]
+            },
+            {
+              "at": 2.4,
+              "action": "talk_plead",
+              "expr": "neutral",
+              "mouth": "talk",
+              "forward": [
+                0.2,
+                0,
+                0.98
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "start": 13.0,
+      "end": 17.6,
+      "set": "bunker_ops",
+      "label": "The Gut Call",
+      "mood": "neutral",
+      "lighting": "noir_night",
+      "words": [
+        "BY",
+        "THE",
+        "DESK",
+        "AND",
+        "PHONE",
+        "PETROV",
+        "CALLED",
+        "IT",
+        "FALSE"
+      ],
+      "wordTimings": [
+        {
+          "word": "BY",
+          "start": 13.08,
+          "end": 13.409
+        },
+        {
+          "word": "THE",
+          "start": 13.409,
+          "end": 13.82
+        },
+        {
+          "word": "DESK",
+          "start": 13.82,
+          "end": 14.313
+        },
+        {
+          "word": "AND",
+          "start": 14.313,
+          "end": 14.724
+        },
+        {
+          "word": "PHONE",
+          "start": 14.724,
+          "end": 15.3
+        },
+        {
+          "word": "PETROV",
+          "start": 15.3,
+          "end": 15.958
+        },
+        {
+          "word": "CALLED",
+          "start": 15.958,
+          "end": 16.616
+        },
+        {
+          "word": "IT",
+          "start": 16.616,
+          "end": 16.944
+        },
+        {
+          "word": "FALSE",
+          "start": 16.944,
+          "end": 17.52
+        }
+      ],
+      "camera": [
+        {
+          "move": "orbit",
+          "subject": {
+            "set": "bunker_ops",
+            "x": 0.0,
+            "z": -3.8,
+            "h": 5.4
+          },
+          "azimuth": -12,
+          "azimuthTo": 18,
+          "elevation": 5,
+          "elevationTo": 4,
+          "size": "full",
+          "sizeTo": "full",
+          "fov": 50,
+          "fovTo": 46,
+          "headroom": 0.26,
+          "dur": 4.6,
+          "blend": 0.75
+        }
+      ],
+      "actors": [
+        {
+          "id": "petrov",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "point_explain",
+              "expr": "neutral",
+              "mouth": "talk",
+              "forward": [
+                0.15,
+                0,
+                0.99
+              ]
+            },
+            {
+              "at": 2.4,
+              "action": "shout_call",
+              "expr": "excited",
+              "mouth": "talk",
+              "forward": [
+                0.15,
+                0,
+                0.99
+              ]
+            }
+          ]
+        },
+        {
+          "id": "officer",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "gasp_recoil",
+              "expr": "shock",
+              "forward": [
+                -0.35,
+                0,
+                0.94
+              ]
+            },
+            {
+              "at": 2.4,
+              "action": "talk_plead",
+              "expr": "neutral",
+              "forward": [
+                -0.35,
+                0,
+                0.94
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "start": 17.6,
+      "end": 21.4,
+      "set": "bunker_ops",
+      "label": "False Alarm Confirmed",
+      "mood": "positive",
+      "lighting": "golden_hour",
+      "flashAt": 19.65,
+      "words": [
+        "MINUTES",
+        "LATER",
+        "HE",
+        "WAS",
+        "RIGHT!"
+      ],
+      "highlight": "RIGHT!",
+      "wordTimings": [
+        {
+          "word": "MINUTES",
+          "start": 17.75,
+          "end": 18.25
+        },
+        {
+          "word": "LATER",
+          "start": 18.25,
+          "end": 18.75
+        },
+        {
+          "word": "HE",
+          "start": 18.75,
+          "end": 19.05
+        },
+        {
+          "word": "WAS",
+          "start": 19.05,
+          "end": 19.55
+        },
+        {
+          "word": "RIGHT!",
+          "start": 19.7,
+          "end": 21.3
+        }
+      ],
+      "reveal": {
+        "word": "RIGHT!",
+        "subject": "face:petrov",
+        "lead": 0.45,
+        "camera": {
+          "size": "medium",
+          "sizeTo": "medium",
+          "azimuth": 14,
+          "azimuthTo": 4,
+          "elevation": 2,
+          "elevationTo": 0,
+          "fov": 42,
+          "fovTo": 35,
+          "headroom": 0.22,
+          "duration": 0.45
+        }
+      },
+      "camera": [
+        {
+          "move": "orbit",
+          "subject": {
+            "set": "bunker_ops",
+            "x": 0.4,
+            "z": -3.2,
+            "h": 5.6
+          },
+          "azimuth": 18,
+          "azimuthTo": -10,
+          "elevation": 4,
+          "elevationTo": 3,
+          "size": "full",
+          "sizeTo": "full",
+          "fov": 48,
+          "fovTo": 46,
+          "headroom": 0.26,
+          "dur": 3.8,
+          "blend": 0.75
+        }
+      ],
+      "actors": [
+        {
+          "id": "petrov",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "talk_plead",
+              "expr": "happy",
+              "forward": [
+                0.15,
+                0,
+                0.99
+              ]
+            },
+            {
+              "at": 1.9,
+              "action": "cheer",
+              "expr": "excited",
+              "forward": [
+                0.15,
+                0,
+                0.99
+              ]
+            }
+          ]
+        },
+        {
+          "id": "officer",
+          "actions": [
+            {
+              "at": 0.0,
+              "action": "talk_plead",
+              "expr": "happy",
+              "forward": [
+                -0.35,
+                0,
+                0.94
+              ]
+            },
+            {
+              "at": 1.9,
+              "action": "cheer",
+              "expr": "happy",
+              "forward": [
+                -0.35,
+                0,
+                0.94
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "start": 21.4,
+      "end": 24.5,
+      "set": "bunker_ops",
+      "label": "Stanislav Petrov (1983)",
+      "mood": "positive",
+      "lighting": "golden_hour",
+      "words": [
+        "STANISLAV",
+        "PETROV",
+        "SAVED",
+        "THE",
+        "WORLD"
+      ],
+      "wordTimings": [
+        {
+          "word": "STANISLAV",
+          "start": 21.48,
+          "end": 22.331
+        },
+        {
+          "word": "PETROV",
+          "start": 22.331,
+          "end": 22.95
+        },
+        {
+          "word": "SAVED",
+          "start": 22.95,
+          "end": 23.492
+        },
+        {
+          "word": "THE",
+          "start": 23.492,
+          "end": 23.878
+        },
+        {
+          "word": "WORLD",
+          "start": 23.878,
+          "end": 24.42
+        }
+      ],
+      "camera": [
+        {
+          "move": "pull_back",
+          "subject": {
+            "set": "bunker_ops",
+            "x": 0.4,
+            "z": -3.2,
+            "h": 5.8
+          },
+          "azimuth": 4,
+          "azimuthTo": -22,
+          "elevation": 2,
+          "elevationTo": 6,
+          "size": "full",
+          "sizeTo": "wide",
+          "fov": 44,
+          "fovTo": 56,
+          "headroom": 0.28,
+          "dur": 3.1,
+          "blend": 0.85
+        }
+      ],
+      "actors": [
+        {
+          "id": "petrov",
+          "action": "point_explain",
+          "expr": "happy",
+          "forward": [
+            0.1,
+            0,
+            0.99
+          ]
+        },
+        {
+          "id": "officer",
+          "action": "cheer",
+          "expr": "happy",
+          "forward": [
+            -0.3,
+            0,
+            0.95
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "version": 3,
+  "title": "The Animal Squad Alert (v24)",
+  "idea": "In a sunlit living room, a lookout meerkat alerts a golden dog, tabby cat, and white duck, who rally their owner under golden-hour and teal-amber lighting.",
+  "allowRepeatedWords": ["meerkat", "dog", "cat", "duck", "squad"],
+  "sets": {
+    "lounge": {
+      "template": "living_room",
+      "room": { "lighting": "golden_hour", "wall": "#346974", "floor": "#7a5b3e" },
+      "extras": 0
+    }
+  },
+  "cast": {
+    "meerkat": { "archetype": "animal_meerkat", "start": { "set": "lounge", "x": -0.6, "z": -3.4 }, "face": "front" },
+    "dog": { "archetype": "animal_dog", "start": { "set": "lounge", "x": 2.0, "z": -3.2 }, "face": "front" },
+    "cat": { "archetype": "animal_cat", "start": { "set": "lounge", "x": -2.4, "z": -2.2 }, "face": "front" },
+    "duck": { "archetype": "animal_duck", "start": { "set": "lounge", "x": 4.2, "z": -1.8 }, "face": "front" },
+    "owner": { "archetype": "ref_guy", "start": { "set": "lounge", "x": 0.6, "z": 1.6 }, "face": "front", "visibleFrom": 11.4 }
+  },
+  "beats": [
+    {
+      "set": "lounge",
+      "mood": "neutral",
+      "lighting": "golden_hour",
+      "dur": 3.6,
+      "narration": "A watchful meerkat spotted trouble through the window.",
+      "camera": [
+        { "shot": "establishing", "subject": "meerkat", "dur": 1.8 },
+        { "shot": "reaction_closeup", "subject": "meerkat", "dur": 1.8 }
+      ],
+      "actors": [
+        { "id": "meerkat", "action": "idle", "expr": "focused", "react": { "at": 2.2, "expr": "shock", "action": "gasp_recoil" }, "face": "front" },
+        { "id": "dog", "action": "sit_sofa", "expr": "happy", "face": "front" },
+        { "id": "cat", "action": "sleep_bed", "expr": "asleep", "face": "front" },
+        { "id": "duck", "action": "idle", "expr": "neutral", "face": "front" }
+      ]
+    },
+    {
+      "set": "lounge",
+      "mood": "fear",
+      "lighting": "teal_amber",
+      "dur": 4.0,
+      "narration": "The golden dog barked and woke the tabby cat.",
+      "camera": [
+        { "shot": "medium", "subject": "dog", "dur": 2.0 },
+        { "shot": "medium", "subject": "cat", "dur": 2.0 }
+      ],
+      "actors": [
+        { "id": "dog", "action": "talk_plead", "expr": "happy", "react": { "at": 1.2, "expr": "worried", "action": "shout_call" }, "face": "front", "lookAt": "cat" },
+        { "id": "cat", "action": "wake_up", "expr": "asleep", "react": { "at": 3.0, "expr": "shock" }, "face": "front", "lookAt": "dog" },
+        { "id": "meerkat", "action": "point_explain", "expr": "shock", "face": "front" }
+      ]
+    },
+    {
+      "set": "lounge",
+      "mood": "positive",
+      "lighting": "teal_amber",
+      "dur": 3.8,
+      "narration": "Even the white duck waddled in flapping loudly.",
+      "camera": { "shot": "medium", "subject": "duck" },
+      "actors": [
+        { "id": "duck", "action": "celebrate_jump", "expr": "neutral", "react": { "at": 1.6, "expr": "excited" }, "face": "front" },
+        { "id": "meerkat", "action": "talk_plead", "expr": "shock", "face": "front" }
+      ]
+    },
+    {
+      "set": "lounge",
+      "mood": "positive",
+      "lighting": "golden_hour",
+      "dur": 4.2,
+      "narration": "Their owner rushed over and praised the whole squad.",
+      "camera": [
+        { "shot": "medium", "subject": "owner", "dur": 1.3 },
+        { "shot": "wide", "subject": "dog", "dur": 2.9 }
+      ],
+      "actors": [
+        { "id": "owner", "action": "talk_plead", "expr": "confused", "react": { "at": 1.1, "expr": "happy", "action": "cheer" }, "face": "front" },
+        { "id": "meerkat", "action": "celebrate_jump", "expr": "shock", "react": { "at": 2.0, "expr": "happy" }, "face": "front" },
+        { "id": "dog", "action": "celebrate_jump", "expr": "worried", "react": { "at": 2.0, "expr": "happy" }, "face": "front" },
+        { "id": "cat", "action": "cheer", "expr": "shock", "face": "front" }
+      ]
+    }
+  ]
+}

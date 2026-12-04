@@ -1,0 +1,72 @@
+{
+  "version": 3,
+  "title": "60 Hours Trapped Underwater (2013)",
+  "idea": "In May 2013, ship's cook Harrison Okene survived 60 hours trapped inside an air pocket 100 feet underwater after a rogue wave capsized the tugboat Jascon-4 off Nigeria, until a deep-sea rescue diver found him alive.",
+  "allowRepeatedWords": ["harrison", "boat", "tugboat", "underwater", "diver", "water", "hours", "alive", "air", "pocket"],
+  "sets": {
+    "sea": { "template": "ocean_storm", "extras": 0 },
+    "hull": { "template": "sunken_cabin", "extras": 0 }
+  },
+  "cast": {
+    "harrison_sea": { "archetype": "chef_apron", "start": { "set": "sea", "x": -11.5, "z": 3.5 }, "face": "front", "visibleFrom": 0, "visibleUntil": 3.7 },
+    "harrison": { "archetype": "chef_apron", "start": "hull:on_air_bed", "face": "right", "visibleFrom": 3.7, "visibleUntil": 22.0 },
+    "diver": { "archetype": "diver_suit", "start": "hull:front", "face": "left", "visibleFrom": 8.1, "visibleUntil": 22.0 }
+  },
+  "beats": [
+    {
+      "set": "sea",
+      "mood": "fear",
+      "dur": 3.7,
+      "narration": "At four thirty A.M., a rogue wave capsized the tugboat.",
+      "flashAt": 1.0,
+      "camera": [
+        { "shot": "macro_wide", "subject": "prop:tugboat", "dur": 1.8 },
+        { "shot": "macro_spectacle", "subject": "prop:tugboat", "dur": 1.9 }
+      ],
+      "setPieces": {
+        "tugboat": { "anim": "capsize", "at": 0.9, "dur": 2.6 }
+      },
+      "actors": [
+        { "id": "harrison_sea", "action": "shield_face", "expr": "terrified", "face": "front" }
+      ]
+    },
+    {
+      "set": "hull",
+      "mood": "sadness",
+      "dur": 4.4,
+      "narration": "One hundred feet underwater, Harrison survived inside a dark air pocket.",
+      "camera": [
+        { "move": "fade", "subject": "hull", "size": "wide", "dur": 0.6 },
+        { "shot": "medium", "subject": "harrison", "dur": 3.8 }
+      ],
+      "actors": [
+        { "id": "harrison", "action": "crouch_reach", "expr": "terrified", "react": { "at": 1.8, "expr": "worried", "action": "think_chin" }, "face": "right" }
+      ]
+    },
+    {
+      "set": "hull",
+      "mood": "fear",
+      "dur": 4.4,
+      "narration": "Sixty freezing hours later, a rescue diver swam into the wreckage.",
+      "camera": { "shot": "medium", "subject": "diver" },
+      "actors": [
+        { "id": "diver", "action": "swim", "to": "hull:center", "expr": "focused", "react": { "at": 2.2, "expr": "shock" }, "face": "harrison", "lookAt": "harrison" },
+        { "id": "harrison", "action": "wave_hello", "expr": "worried", "face": "diver", "lookAt": "diver" }
+      ]
+    },
+    {
+      "set": "hull",
+      "mood": "positive",
+      "dur": 4.6,
+      "narration": "Startled at first, the diver grabbed Harrison and brought him out alive.",
+      "camera": [
+        { "shot": "closeup", "subject": "harrison", "dur": 2.3 },
+        { "shot": "two_shot", "subject": "diver", "dur": 2.3 }
+      ],
+      "actors": [
+        { "id": "harrison", "action": "talk_plead", "expr": "worried", "react": { "at": 1.1, "expr": "relieved", "action": "celebrate_jump" }, "face": "front", "lookAt": "diver" },
+        { "id": "diver", "action": "point_explain", "expr": "shock", "react": { "at": 2.9, "expr": "determined", "action": "cheer" }, "face": "front", "lookAt": "harrison" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,383 @@
+{
+  "voice": "en-US-ChristopherNeural",
+  "rate": "+8%",
+  "text": "In nineteen forty-four, a detective slipped his gold watch into his coat and stepped into London. Suddenly, gunfire erupted, and everyone bolted for cover. One bullet struck his chest, until he pulled out a shattered gold watch! The heavy brass case had stopped the lead slug cold, saving his life by millimeters. Decades later, museum experts examined the dented timepiece under magnification, and proved the wartime miracle was now worth two hundred fifty thousand dollars!",
+  "duration": 29.141,
+  "words": [
+    {
+      "word": "In",
+      "start": 0.0963,
+      "end": 0.2583
+    },
+    {
+      "word": "nineteen",
+      "start": 0.2699,
+      "end": 0.6634
+    },
+    {
+      "word": "forty-four",
+      "start": 0.675,
+      "end": 1.2768
+    },
+    {
+      "word": "a",
+      "start": 1.5315,
+      "end": 1.5778
+    },
+    {
+      "word": "detective",
+      "start": 1.5893,
+      "end": 2.0755
+    },
+    {
+      "word": "slipped",
+      "start": 2.087,
+      "end": 2.388
+    },
+    {
+      "word": "his",
+      "start": 2.3995,
+      "end": 2.5153
+    },
+    {
+      "word": "gold",
+      "start": 2.5268,
+      "end": 2.7815
+    },
+    {
+      "word": "watch",
+      "start": 2.793,
+      "end": 3.0824
+    },
+    {
+      "word": "into",
+      "start": 3.094,
+      "end": 3.3023
+    },
+    {
+      "word": "his",
+      "start": 3.3139,
+      "end": 3.4412
+    },
+    {
+      "word": "coat",
+      "start": 3.4528,
+      "end": 3.7769
+    },
+    {
+      "word": "and",
+      "start": 3.7884,
+      "end": 3.9042
+    },
+    {
+      "word": "stepped",
+      "start": 3.9158,
+      "end": 4.2514
+    },
+    {
+      "word": "into",
+      "start": 4.263,
+      "end": 4.425
+    },
+    {
+      "word": "London",
+      "start": 4.4366,
+      "end": 4.888
+    },
+    {
+      "word": "Suddenly",
+      "start": 5.6829,
+      "end": 6.2732
+    },
+    {
+      "word": "gunfire",
+      "start": 6.4583,
+      "end": 6.9907
+    },
+    {
+      "word": "erupted",
+      "start": 7.0023,
+      "end": 7.4769
+    },
+    {
+      "word": "and",
+      "start": 7.6736,
+      "end": 7.8473
+    },
+    {
+      "word": "everyone",
+      "start": 7.8588,
+      "end": 8.2176
+    },
+    {
+      "word": "bolted",
+      "start": 8.2292,
+      "end": 8.5648
+    },
+    {
+      "word": "for",
+      "start": 8.5764,
+      "end": 8.7153
+    },
+    {
+      "word": "cover",
+      "start": 8.7268,
+      "end": 9.1435
+    },
+    {
+      "word": "One",
+      "start": 9.9421,
+      "end": 10.243
+    },
+    {
+      "word": "bullet",
+      "start": 10.2546,
+      "end": 10.5555
+    },
+    {
+      "word": "struck",
+      "start": 10.5671,
+      "end": 10.8565
+    },
+    {
+      "word": "his",
+      "start": 10.868,
+      "end": 11.0185
+    },
+    {
+      "word": "chest",
+      "start": 11.0301,
+      "end": 11.4467
+    },
+    {
+      "word": "until",
+      "start": 11.6667,
+      "end": 11.9213
+    },
+    {
+      "word": "he",
+      "start": 11.9329,
+      "end": 12.0139
+    },
+    {
+      "word": "pulled",
+      "start": 12.0255,
+      "end": 12.3148
+    },
+    {
+      "word": "out",
+      "start": 12.3264,
+      "end": 12.4653
+    },
+    {
+      "word": "a",
+      "start": 12.4768,
+      "end": 12.5115
+    },
+    {
+      "word": "shattered",
+      "start": 12.5232,
+      "end": 12.9514
+    },
+    {
+      "word": "gold",
+      "start": 12.963,
+      "end": 13.2292
+    },
+    {
+      "word": "watch",
+      "start": 13.2408,
+      "end": 13.7384
+    },
+    {
+      "word": "The",
+      "start": 14.537,
+      "end": 14.6644
+    },
+    {
+      "word": "heavy",
+      "start": 14.6759,
+      "end": 14.9421
+    },
+    {
+      "word": "brass",
+      "start": 14.9537,
+      "end": 15.2778
+    },
+    {
+      "word": "case",
+      "start": 15.2893,
+      "end": 15.5787
+    },
+    {
+      "word": "had",
+      "start": 15.5903,
+      "end": 15.7176
+    },
+    {
+      "word": "stopped",
+      "start": 15.7292,
+      "end": 16.0648
+    },
+    {
+      "word": "the",
+      "start": 16.0764,
+      "end": 16.1805
+    },
+    {
+      "word": "lead",
+      "start": 16.1921,
+      "end": 16.4468
+    },
+    {
+      "word": "slug",
+      "start": 16.4583,
+      "end": 16.7477
+    },
+    {
+      "word": "cold",
+      "start": 16.7593,
+      "end": 17.1065
+    },
+    {
+      "word": "saving",
+      "start": 17.3495,
+      "end": 17.7315
+    },
+    {
+      "word": "his",
+      "start": 17.743,
+      "end": 17.8935
+    },
+    {
+      "word": "life",
+      "start": 17.9051,
+      "end": 18.1944
+    },
+    {
+      "word": "by",
+      "start": 18.206,
+      "end": 18.3217
+    },
+    {
+      "word": "millimeters",
+      "start": 18.3333,
+      "end": 19.0509
+    },
+    {
+      "word": "Decades",
+      "start": 19.8495,
+      "end": 20.3357
+    },
+    {
+      "word": "later",
+      "start": 20.3472,
+      "end": 20.6713
+    },
+    {
+      "word": "museum",
+      "start": 20.868,
+      "end": 21.2731
+    },
+    {
+      "word": "experts",
+      "start": 21.2847,
+      "end": 21.713
+    },
+    {
+      "word": "examined",
+      "start": 21.7245,
+      "end": 22.1875
+    },
+    {
+      "word": "the",
+      "start": 22.1991,
+      "end": 22.2917
+    },
+    {
+      "word": "dented",
+      "start": 22.3032,
+      "end": 22.581
+    },
+    {
+      "word": "timepiece",
+      "start": 22.5926,
+      "end": 23.1018
+    },
+    {
+      "word": "under",
+      "start": 23.1134,
+      "end": 23.3102
+    },
+    {
+      "word": "magnification",
+      "start": 23.3218,
+      "end": 24.1319
+    },
+    {
+      "word": "and",
+      "start": 24.375,
+      "end": 24.5139
+    },
+    {
+      "word": "proved",
+      "start": 24.5255,
+      "end": 24.8264
+    },
+    {
+      "word": "the",
+      "start": 24.838,
+      "end": 24.919
+    },
+    {
+      "word": "wartime",
+      "start": 24.9305,
+      "end": 25.3935
+    },
+    {
+      "word": "miracle",
+      "start": 25.4051,
+      "end": 25.8102
+    },
+    {
+      "word": "was",
+      "start": 25.8218,
+      "end": 25.9722
+    },
+    {
+      "word": "now",
+      "start": 25.9838,
+      "end": 26.1921
+    },
+    {
+      "word": "worth",
+      "start": 26.2037,
+      "end": 26.5046
+    },
+    {
+      "word": "two",
+      "start": 26.5162,
+      "end": 26.713
+    },
+    {
+      "word": "hundred",
+      "start": 26.7245,
+      "end": 26.9907
+    },
+    {
+      "word": "fifty",
+      "start": 27.0023,
+      "end": 27.3032
+    },
+    {
+      "word": "thousand",
+      "start": 27.3148,
+      "end": 27.7199
+    },
+    {
+      "word": "dollars",
+      "start": 27.7315,
+      "end": 28.2408
+    }
+  ]
+}

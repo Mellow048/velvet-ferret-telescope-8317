@@ -1,0 +1,36 @@
+{
+  "version": 3,
+  "title": "Train Station Collapse (v24 Test)",
+  "idea": "A commuter waves goodbye at a detailed train station with tracks and passenger train, then suddenly collapses flat onto the platform floor.",
+  "sets": {
+    "station": { "template": "train_station", "extras": 0 }
+  },
+  "cast": {
+    "commuter": { "archetype": "commuter_coat", "start": "station:center", "face": "front" },
+    "bystander": { "archetype": "bystander_cap", "start": "station:right", "face": "left" }
+  },
+  "beats": [
+    {
+      "set": "station",
+      "mood": "neutral",
+      "dur": 2.4,
+      "narration": "At the train station, he waved beside the tracks.",
+      "camera": { "shot": "establishing", "subject": "commuter", "fov": 66, "azimuth": 24, "azimuthTo": 12 },
+      "actors": [
+        { "id": "commuter", "action": "wave_hello", "expr": "happy", "face": "front" },
+        { "id": "bystander", "action": "talk_plead", "expr": "shock", "face": "left", "lookAt": "commuter" }
+      ]
+    },
+    {
+      "set": "station",
+      "mood": "fear",
+      "dur": 3.4,
+      "narration": "Suddenly, he fainted and collapsed flat onto the floor.",
+      "camera": { "shot": "floor_collapse", "subject": "commuter" },
+      "actors": [
+        { "id": "commuter", "action": "faint_drop", "expr": "happy", "react": { "at": 0.4, "expr": "dizzy" }, "face": "front" },
+        { "id": "bystander", "action": "gasp_recoil", "expr": "shock", "face": "left" }
+      ]
+    }
+  ]
+}

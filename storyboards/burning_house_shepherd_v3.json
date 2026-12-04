@@ -1,0 +1,50 @@
+{
+  "version": 3,
+  "title": "Hero German Shepherd & Burning House (v24)",
+  "idea": "A brave 2.5D German Shepherd barks frantically outside a burning house engulfed in sketched 3D flames and smoke to alert the owner inside.",
+  "allowRepeatedWords": ["house", "fire", "dog"],
+  "sets": {
+    "suburb": { "template": "suburb_street", "extras": 0 }
+  },
+  "cast": {
+    "rex": { "archetype": "german_shepherd", "start": { "set": "suburb", "x": 2.8, "z": 0.5 }, "face": "front" },
+    "owner": { "archetype": "parent_tall", "start": { "set": "suburb", "x": -7.5, "z": -7.8 }, "face": "front" }
+  },
+  "beats": [
+    {
+      "set": "suburb",
+      "mood": "fear",
+      "dur": 3.6,
+      "narration": "A raging fire broke out while the German Shepherd barked.",
+      "camera": [
+        { "shot": "macro_wide", "subject": "prop:target_house", "dur": 1.8 },
+        { "shot": "medium", "subject": "rex", "dur": 1.8 }
+      ],
+      "setPieces": {
+        "target_house": { "anim": "burn", "at": 0.0, "dur": 3.6, "scale": 2.4 }
+      },
+      "actors": [
+        { "id": "rex", "action": "shout_call", "mouth": "talk", "expr": "worried", "face": "front" },
+        { "id": "owner", "action": "idle", "expr": "neutral", "face": "front" }
+      ]
+    },
+    {
+      "set": "suburb",
+      "mood": "fear",
+      "dur": 3.8,
+      "narration": "Thick smoke rose as the brave dog sprinted to warn the house.",
+      "camera": [
+        { "shot": "macro_spectacle", "subject": "prop:cutaway_house", "dur": 1.9 },
+        { "shot": "medium", "subject": "rex", "dur": 1.9 }
+      ],
+      "setPieces": {
+        "target_house": { "anim": "burn", "at": 0.0, "dur": 3.8, "scale": 2.5 },
+        "cutaway_house": { "anim": "reveal_interior", "at": 0.2, "dur": 0.8, "closeAt": 2.9, "closeDur": 0.7 }
+      },
+      "actors": [
+        { "id": "rex", "action": "run", "to": { "set": "suburb", "x": -3.2, "z": -2.0 }, "mouth": "talk", "expr": "worried", "face": "owner" },
+        { "id": "owner", "action": "gasp_recoil", "expr": "neutral", "react": { "at": 1.2, "expr": "shock" }, "face": "front" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "version": 3,
+  "title": "3-Second Beach Rescue Hook (v24)",
+  "idea": "Demonstrates the 3-second Reaction-First Hook: front view of witness on the shore, on-camera shock pop at 1.1s, then fast whip onto the swimmer struggling chest-deep inside the 3D blue ocean water.",
+  "sets": {
+    "beach": { "template": "beach", "extras": 0 }
+  },
+  "cast": {
+    "hero": { "archetype": "dan_medals", "start": "beach:shore", "face": "back" },
+    "swimmer": { "archetype": "drowning_man", "start": "beach:in_water", "face": "front" }
+  },
+  "beats": [
+    {
+      "set": "beach",
+      "mood": "neutral",
+      "dur": 2.0,
+      "narration": "He froze as he looked out.",
+      "camera": { "shot": "closeup", "subject": "hero" },
+      "actors": [
+        { "id": "hero", "action": "idle", "expr": "happy", "react": { "at": 1.1, "expr": "shock", "action": "gasp_recoil" }, "face": "back" },
+        { "id": "swimmer", "action": "drown_struggle", "expr": "terrified", "face": "front" }
+      ]
+    },
+    {
+      "set": "beach",
+      "mood": "fear",
+      "dur": 2.8,
+      "narration": "Someone out in the waves was drowning.",
+      "camera": { "shot": "medium", "subject": "swimmer" },
+      "actors": [
+        { "id": "hero", "action": "shout_call", "expr": "shock", "face": "back" },
+        { "id": "swimmer", "action": "drown_struggle", "expr": "terrified", "face": "front" }
+      ]
+    }
+  ]
+}
